@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "category": "Animaux",
+    "category_ar": "حيوانات",
+    "src": "assets/puzzles/categories/animaux.png"
+  },
+  {
+    "id": 2,
+    "category": "Fruits et Légumes",
+    "category_ar": "فواكه وخضار",
+    "src": "assets/puzzles/categories/fruits_legumes.png"
+  },
+  {
+    "id": 3,
+    "category": "Moyens de Transport",
+    "category_ar": "مركبات",
+    "src": "assets/puzzles/categories/transport.png"
+  },
+  {
+    "id": 4,
+    "category": "Objets / Maison",
+    "category_ar": "أدوات / منزل",
+    "src": "assets/puzzles/categories/maison.png"
+  },
+  {
+    "id": 5,
+    "category": "Nature",
+    "category_ar": "طبيعة",
+    "src": "assets/puzzles/categories/nature.png"
+  },
+  {
+    "id": 6,
+    "category": "Sports",
+    "category_ar": "رياضة",
+    "src": "assets/puzzles/categories/sports.png"
+  },
+  {
+    "id": 7,
+    "category": "Personnages / Métiers",
+    "category_ar": "دولة / مهن",
+    "src": "assets/puzzles/categories/personnages.png"
+  },
+    {
+    "id": 8,
+    "category": "Pays",
+    "category_ar": "دولة",
+    "src": "assets/puzzles/categories/pays.png"
+  }
+]

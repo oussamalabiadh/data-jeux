@@ -1,0 +1,2004 @@
+[
+  {
+    "id":1,
+    "title":"Médecin",
+    "title_ar":"طبيب",
+    "title_en":"Doctor",
+    "src":"assets/puzzles/personnages/metier_1.png",
+    "description":"Le médecin soigne les malades et diagnostique les maladies.",
+    "description_ar":"الطبيب يعالج المرضى ويشخص الأمراض.",
+    "description_en":"The doctor treats patients and diagnoses illnesses."
+  },
+  {
+    "id":2,
+    "title":"Infirmier",
+    "title_ar":"ممرض",
+    "title_en":"Nurse",
+    "src":"assets/puzzles/personnages/metier_2.png",
+    "description":"L'infirmier assiste le médecin et prend soin des patients.",
+    "description_ar":"الممرض يساعد الطبيب ويعتني بالمرضى.",
+    "description_en":"The nurse assists the doctor and takes care of patients."
+  },
+  {
+    "id":3,
+    "title":"Pompiers",
+    "title_ar":"رجال إطفاء",
+    "title_en":"Firefighter",
+    "src":"assets/puzzles/personnages/metier_3.png",
+    "description":"Les pompiers éteignent les incendies et sauvent des vies.",
+    "description_ar":"رجال الإطفاء يطفئون الحرائق وينقذون الأرواح.",
+    "description_en":"Firefighters extinguish fires and save lives."
+  },
+  {
+    "id":4,
+    "title":"Policier",
+    "title_ar":"شرطي",
+    "title_en":"Police Officer",
+    "src":"assets/puzzles/personnages/metier_4.png",
+    "description":"Le policier maintient la sécurité et fait respecter la loi.",
+    "description_ar":"الشرطي يحافظ على الأمن ويطبق القانون.",
+    "description_en":"The police officer maintains safety and enforces the law."
+  },
+  {
+    "id":5,
+    "title":"Professeur",
+    "title_ar":"معلم",
+    "title_en":"Teacher",
+    "src":"assets/puzzles/personnages/metier_5.png",
+    "description":"Le professeur enseigne et forme les élèves.",
+    "description_ar":"المعلم يدرس ويعلم الطلاب.",
+    "description_en":"The teacher educates and trains students."
+  },
+  {
+    "id":6,
+    "title":"Cuisinier",
+    "title_ar":"طباخ",
+    "title_en":"Chef",
+    "src":"assets/puzzles/personnages/metier_6.png",
+    "description":"Le cuisinier prépare et cuisine des plats.",
+    "description_ar":"الطباخ يحضر ويطبخ الطعام.",
+    "description_en":"The chef prepares and cooks meals."
+  },
+  {
+    "id":7,
+    "title":"Agriculteur",
+    "title_ar":"مزارع",
+    "title_en":"Farmer",
+    "src":"assets/puzzles/personnages/metier_7.png",
+    "description":"L'agriculteur cultive les champs et élève des animaux.",
+    "description_ar":"المزارع يزرع الأراضي ويرعى الحيوانات.",
+    "description_en":"The farmer cultivates fields and raises animals."
+  },
+  {
+    "id":8,
+    "title":"Musicien",
+    "title_ar":"موسيقي",
+    "title_en":"Musician",
+    "src":"assets/puzzles/personnages/metier_8.png",
+    "description":"Le musicien joue de la musique pour le divertissement.",
+    "description_ar":"الموسيقي يعزف الموسيقى للترفيه.",
+    "description_en":"The musician plays music for entertainment."
+  },
+  {
+    "id":9,
+    "title":"Peintre",
+    "title_ar":"رسام",
+    "title_en":"Painter",
+    "src":"assets/puzzles/personnages/metier_9.png",
+    "description":"Le peintre crée des œuvres d’art avec de la peinture.",
+    "description_ar":"الرسام يبدع أعمالاً فنية بالطلاء.",
+    "description_en":"The painter creates artworks using paint."
+  },
+  {
+    "id":10,
+    "title":"Chanteur",
+    "title_ar":"مغني",
+    "title_en":"Singer",
+    "src":"assets/puzzles/personnages/metier_10.png",
+    "description":"Le chanteur interprète des chansons pour un public.",
+    "description_ar":"المغني يؤدي الأغاني للجمهور.",
+    "description_en":"The singer performs songs for an audience."
+  },
+  {
+    "id":11,
+    "title":"Acteur",
+    "title_ar":"ممثل",
+    "title_en":"Actor",
+    "src":"assets/puzzles/personnages/metier_11.png",
+    "description":"L'acteur joue un rôle dans des films, séries ou théâtre.",
+    "description_ar":"الممثل يؤدي دوراً في الأفلام أو المسلسلات أو المسرحيات.",
+    "description_en":"The actor plays a role in movies, series, or theater plays."
+  },
+  {
+    "id":12,
+    "title":"Danseur",
+    "title_ar":"راقص",
+    "title_en":"Dancer",
+    "src":"assets/puzzles/personnages/metier_12.png",
+    "description":"Le danseur exécute des mouvements chorégraphiés pour divertir.",
+    "description_ar":"الراقص يؤدي حركات مصممة للترفيه.",
+    "description_en":"The dancer performs choreographed movements to entertain."
+  },
+  {
+    "id":13,
+    "title":"Athlète",
+    "title_ar":"رياضي",
+    "title_en":"Athlete",
+    "src":"assets/puzzles/personnages/metier_13.png",
+    "description":"L'athlète pratique un sport pour la compétition et la performance physique.",
+    "description_ar":"الرياضي يمارس الرياضة للتنافس وتحسين الأداء البدني.",
+    "description_en":"The athlete practices a sport for competition and physical performance."
+  },
+  {
+    "id":14,
+    "title":"Pilote",
+    "title_ar":"طيار",
+    "title_en":"Pilot",
+    "src":"assets/puzzles/personnages/metier_14.png",
+    "description":"Le pilote conduit un avion pour transporter passagers ou fret.",
+    "description_ar":"الطيار يقود الطائرة لنقل الركاب أو البضائع.",
+    "description_en":"The pilot flies an airplane to transport passengers or cargo."
+  },
+  {
+    "id":15,
+    "title":"Conducteur de train",
+    "title_ar":"سائق قطار",
+    "title_en":"Train Conductor",
+    "src":"assets/puzzles/personnages/metier_15.png",
+    "description":"Le conducteur de train dirige le train et assure la sécurité des passagers.",
+    "description_ar":"سائق القطار يقود القطار ويضمن سلامة الركاب.",
+    "description_en":"The train conductor drives the train and ensures passenger safety."
+  },
+  {
+    "id":16,
+    "title":"Marin",
+    "title_ar":"بحار",
+    "title_en":"Sailor",
+    "src":"assets/puzzles/personnages/metier_16.png",
+    "description":"Le marin travaille sur les navires pour transport ou pêche.",
+    "description_ar":"البحار يعمل على السفن للنقل أو الصيد.",
+    "description_en":"The sailor works on ships for transport or fishing."
+  },
+  {
+    "id":17,
+    "title":"Scientifique",
+    "title_ar":"عالم",
+    "title_en":"Scientist",
+    "src":"assets/puzzles/personnages/metier_17.png",
+    "description":"Le scientifique étudie et fait des recherches pour découvrir de nouvelles connaissances.",
+    "description_ar":"العالم يدرس ويبحث لاكتشاف معلومات جديدة.",
+    "description_en":"The scientist studies and researches to discover new knowledge."
+  },
+  {
+    "id":18,
+    "title":"Astronaute",
+    "title_ar":"رائد فضاء",
+    "title_en":"Astronaut",
+    "src":"assets/puzzles/personnages/metier_18.png",
+    "description":"L'astronaute explore l'espace et participe à des missions scientifiques.",
+    "description_ar":"رائد الفضاء يستكشف الفضاء ويشارك في مهمات علمية.",
+    "description_en":"The astronaut explores space and participates in scientific missions."
+  },
+  {
+    "id":19,
+    "title":"Jardinier",
+    "title_ar":"بستاني",
+    "title_en":"Gardener",
+    "src":"assets/puzzles/personnages/metier_19.png",
+    "description":"Le jardinier entretient les jardins et plante des fleurs ou légumes.",
+    "description_ar":"البستاني يعتني بالحدائق ويزرع الزهور والخضروات.",
+    "description_en":"The gardener maintains gardens and plants flowers or vegetables."
+  },
+  {
+    "id":20,
+    "title":"Livreur",
+    "title_ar":"ساعي توصيل",
+    "title_en":"Delivery Person",
+    "src":"assets/puzzles/personnages/metier_20.png",
+    "description":"Le livreur transporte et remet des colis aux clients.",
+    "description_ar":"ساعي التوصيل ينقل ويسلم الطرود للعملاء.",
+    "description_en":"The delivery person transports and delivers packages to customers."
+  },
+  
+  {
+    "id":21,
+    "title":"Coiffeur",
+    "title_ar":"حلاق",
+    "title_en":"Hairdresser",
+    "src":"assets/puzzles/personnages/metier_21.png",
+    "description":"Le coiffeur coupe, coiffe et entretient les cheveux de ses clients.",
+    "description_ar":"الحلاق يقص ويصفف ويعتني بشعر زبائنه.",
+    "description_en":"The hairdresser cuts, styles, and maintains clients' hair."
+  },
+  {
+    "id":22,
+    "title":"Esthéticienne",
+    "title_ar":"خبيرة تجميل",
+    "title_en":"Beautician",
+    "src":"assets/puzzles/personnages/metier_22.png",
+    "description":"L'esthéticienne prend soin de la peau et du visage des clients.",
+    "description_ar":"خبيرة التجميل تعتني ببشرة الوجه والجسم للزبائن.",
+    "description_en":"The beautician cares for clients' skin and facial treatments."
+  },
+  {
+    "id":23,
+    "title":"Boulanger",
+    "title_ar":"خباز",
+    "title_en":"Baker",
+    "src":"assets/puzzles/personnages/metier_23.png",
+    "description":"Le boulanger prépare et cuit le pain et les pâtisseries.",
+    "description_ar":"الخباز يحضر ويخبز الخبز والمعجنات.",
+    "description_en":"The baker prepares and bakes bread and pastries."
+  },
+  {
+    "id":24,
+    "title":"Pâtissier",
+    "title_ar":"صانع الحلويات",
+    "title_en":"Pastry Chef",
+    "src":"assets/puzzles/personnages/metier_24.png",
+    "description":"Le pâtissier réalise des gâteaux et desserts sucrés.",
+    "description_ar":"صانع الحلويات يصنع الكعك والحلويات.",
+    "description_en":"The pastry chef makes cakes and sweet desserts."
+  },
+  {
+    "id":25,
+    "title":"Chauffeur",
+    "title_ar":"سائق",
+    "title_en":"Driver",
+    "src":"assets/puzzles/personnages/metier_25.png",
+    "description":"Le chauffeur conduit un véhicule pour transporter des personnes ou marchandises.",
+    "description_ar":"السائق يقود السيارة لنقل الأشخاص أو البضائع.",
+    "description_en":"The driver operates a vehicle to transport people or goods."
+  },
+  {
+    "id":26,
+    "title":"Mécanicien",
+    "title_ar":"ميكانيكي",
+    "title_en":"Mechanic",
+    "src":"assets/puzzles/personnages/metier_26.png",
+    "description":"Le mécanicien répare et entretient les véhicules.",
+    "description_ar":"الميكانيكي يصلح ويعتني بالمركبات.",
+    "description_en":"The mechanic repairs and maintains vehicles."
+  },
+  {
+    "id":27,
+    "title":"Électricien",
+    "title_ar":"كهربائي",
+    "title_en":"Electrician",
+    "src":"assets/puzzles/personnages/metier_27.png",
+    "description":"L'électricien installe et répare les systèmes électriques.",
+    "description_ar":"الكهربائي يركب ويصلح الأنظمة الكهربائية.",
+    "description_en":"The electrician installs and repairs electrical systems."
+  },
+  {
+    "id":28,
+    "title":"Plombier",
+    "title_ar":"سباك",
+    "title_en":"Plumber",
+    "src":"assets/puzzles/personnages/metier_28.png",
+    "description":"Le plombier installe et répare les canalisations et sanitaires.",
+    "description_ar":"السباك يركب ويصلح الأنابيب والحمامات.",
+    "description_en":"The plumber installs and repairs pipes and sanitary systems."
+  },
+  {
+    "id":29,
+    "title":"Architecte",
+    "title_ar":"مهندس معماري",
+    "title_en":"Architect",
+    "src":"assets/puzzles/personnages/metier_29.png",
+    "description":"L'architecte conçoit et planifie les bâtiments.",
+    "description_ar":"المهندس المعماري يصمم ويخطط المباني.",
+    "description_en":"The architect designs and plans buildings."
+  },
+  {
+    "id":30,
+    "title":"Ingénieur",
+    "title_ar":"مهندس",
+    "title_en":"Engineer",
+    "src":"assets/puzzles/personnages/metier_30.png",
+    "description":"L'ingénieur applique les sciences pour résoudre des problèmes techniques.",
+    "description_ar":"المهندس يطبق العلوم لحل المشاكل التقنية.",
+    "description_en":"The engineer applies science to solve technical problems."
+  },
+  {
+    "id":31,
+    "title":"Juge",
+    "title_ar":"قاضي",
+    "title_en":"Judge",
+    "src":"assets/puzzles/personnages/metier_31.png",
+    "description":"Le juge rend des décisions dans les tribunaux.",
+    "description_ar":"القاضي يصدر الأحكام في المحاكم.",
+    "description_en":"The judge makes decisions in courts."
+  },
+  {
+    "id":32,
+    "title":"Avocat",
+    "title_ar":"محام",
+    "title_en":"Lawyer",
+    "src":"assets/puzzles/personnages/metier_32.png",
+    "description":"L'avocat défend et conseille ses clients devant la loi.",
+    "description_ar":"المحامي يدافع عن زبائنه ويقدم المشورة القانونية.",
+    "description_en":"The lawyer defends and advises clients in legal matters."
+  },
+  {
+    "id":33,
+    "title":"Comptable",
+    "title_ar":"محاسب",
+    "title_en":"Accountant",
+    "src":"assets/puzzles/personnages/metier_33.png",
+    "description":"Le comptable gère les finances et les comptes d'une entreprise.",
+    "description_ar":"المحاسب يدير الشؤون المالية وحسابات الشركة.",
+    "description_en":"The accountant manages a company's finances and accounts."
+  },
+  {
+    "id":34,
+    "title":"Banquier",
+    "title_ar":"مصرفي",
+    "title_en":"Banker",
+    "src":"assets/puzzles/personnages/metier_34.png",
+    "description":"Le banquier gère les opérations financières et les clients d'une banque.",
+    "description_ar":"المصرفي يدير العمليات المالية وعملاء البنك.",
+    "description_en":"The banker manages financial operations and bank clients."
+  },
+  {
+    "id":35,
+    "title":"Pharmacien",
+    "title_ar":"صيدلي",
+    "title_en":"Pharmacist",
+    "src":"assets/puzzles/personnages/metier_35.png",
+    "description":"Le pharmacien prépare et délivre des médicaments.",
+    "description_ar":"الصيدلي يحضر ويصرف الأدوية.",
+    "description_en":"The pharmacist prepares and dispenses medicines."
+  },
+  {
+    "id":36,
+    "title":"Bibliothécaire",
+    "title_ar":"أمين مكتبة",
+    "title_en":"Librarian",
+    "src":"assets/puzzles/personnages/metier_36.png",
+    "description":"Le bibliothécaire organise et gère les livres et ressources documentaires.",
+    "description_ar":"أمين المكتبة ينظم ويدير الكتب والموارد.",
+    "description_en":"The librarian organizes and manages books and resources."
+  },
+  {
+    "id":37,
+    "title":"Journaliste",
+    "title_ar":"صحفي",
+    "title_en":"Journalist",
+    "src":"assets/puzzles/personnages/metier_37.png",
+    "description":"Le journaliste informe le public à travers des articles et reportages.",
+    "description_ar":"الصحفي ينقل الأخبار للجمهور من خلال المقالات والتقارير.",
+    "description_en":"The journalist informs the public through articles and reports."
+  },
+  {
+    "id":38,
+    "title":"Photographe",
+    "title_ar":"مصوّر",
+    "title_en":"Photographer",
+    "src":"assets/puzzles/personnages/metier_38.png",
+    "description":"Le photographe capture des images pour documenter ou créer de l’art.",
+    "description_ar":"المصور يلتقط الصور لتوثيق أو إنشاء أعمال فنية.",
+    "description_en":"The photographer captures images for documentation or art."
+  },
+  {
+    "id":39,
+    "title":"Réalisateur",
+    "title_ar":"مخرج",
+    "title_en":"Director",
+    "src":"assets/puzzles/personnages/metier_39.png",
+    "description":"Le réalisateur dirige la création de films et vidéos.",
+    "description_ar":"المخرج يدير إنتاج الأفلام والفيديوهات.",
+    "description_en":"The director oversees the creation of films and videos."
+  },
+  {
+    "id":40,
+    "title":"Écrivain",
+    "title_ar":"كاتب",
+    "title_en":"Writer",
+    "src":"assets/puzzles/personnages/metier_40.png",
+    "description":"L'écrivain crée des livres, articles et histoires.",
+    "description_ar":"الكاتب يبدع الكتب والمقالات والقصص.",
+    "description_en":"The writer creates books, articles, and stories."
+  },
+  {
+    "id":41,
+    "title":"Traducteur",
+    "title_ar":"مترجم",
+    "title_en":"Translator",
+    "src":"assets/puzzles/personnages/metier_41.png",
+    "description":"Le traducteur convertit des textes d'une langue à une autre.",
+    "description_ar":"المترجم يحول النصوص من لغة إلى أخرى.",
+    "description_en":"The translator converts texts from one language to another."
+  },
+  {
+    "id":42,
+    "title":"Guide touristique",
+    "title_ar":"مرشد سياحي",
+    "title_en":"Tour Guide",
+    "src":"assets/puzzles/personnages/metier_42.png",
+    "description":"Le guide touristique accompagne et informe les visiteurs sur les sites.",
+    "description_ar":"المرشد السياحي يرافق الزوار ويشرح لهم المواقع.",
+    "description_en":"The tour guide accompanies and informs visitors about sites."
+  },
+  {
+    "id":43,
+    "title":"Coach sportif",
+    "title_ar":"مدرب رياضي",
+    "title_en":"Sports Coach",
+    "src":"assets/puzzles/personnages/metier_43.png",
+    "description":"Le coach sportif entraîne et motive les athlètes.",
+    "description_ar":"المدرب الرياضي يدرب ويحفز الرياضيين.",
+    "description_en":"The sports coach trains and motivates athletes."
+  },
+  {
+    "id":44,
+    "title":"Kinésithérapeute",
+    "title_ar":"أخصائي علاج طبيعي",
+    "title_en":"Physiotherapist",
+    "src":"assets/puzzles/personnages/metier_44.png",
+    "description":"Le kinésithérapeute soigne les patients avec des exercices et massages.",
+    "description_ar":"أخصائي العلاج الطبيعي يعالج المرضى بالتمارين والتدليك.",
+    "description_en":"The physiotherapist treats patients with exercises and massages."
+  },
+  {
+    "id":45,
+    "title":"Psychologue",
+    "title_ar":"أخصائي نفسي",
+    "title_en":"Psychologist",
+    "src":"assets/puzzles/personnages/metier_45.png",
+    "description":"Le psychologue écoute et conseille pour améliorer la santé mentale.",
+    "description_ar":"الأخصائي النفسي يستمع ويقدم النصائح لتحسين الصحة النفسية.",
+    "description_en":"The psychologist listens and advises to improve mental health."
+  },
+  {
+    "id":46,
+    "title":"Dentiste",
+    "title_ar":"طبيب أسنان",
+    "title_en":"Dentist",
+    "src":"assets/puzzles/personnages/metier_46.png",
+    "description":"Le dentiste soigne les dents et la bouche des patients.",
+    "description_ar":"طبيب الأسنان يعالج أسنان وفم المرضى.",
+    "description_en":"The dentist treats patients' teeth and oral health."
+  },
+  {
+    "id":47,
+    "title":"Vétérinaire",
+    "title_ar":"طبيب بيطري",
+    "title_en":"Veterinarian",
+    "src":"assets/puzzles/personnages/metier_47.png",
+    "description":"Le vétérinaire soigne les animaux malades ou blessés.",
+    "description_ar":"الطبيب البيطري يعالج الحيوانات المريضة أو المصابة.",
+    "description_en":"The veterinarian treats sick or injured animals."
+  },
+  {
+    "id":48,
+    "title":"Menuisier",
+    "title_ar":"نجار",
+    "title_en":"Carpenter",
+    "src":"assets/puzzles/personnages/metier_48.png",
+    "description":"Le menuisier fabrique et répare des meubles en bois.",
+    "description_ar":"النجار يصنع ويصلح الأثاث الخشبي.",
+    "description_en":"The carpenter makes and repairs wooden furniture."
+  },
+  {
+    "id":49,
+    "title":"Soudeur",
+    "title_ar":"لحام",
+    "title_en":"Welder",
+    "src":"assets/puzzles/personnages/metier_49.png",
+    "description":"Le soudeur assemble des pièces métalliques en les soudant.",
+    "description_ar":"اللحام يربط القطع المعدنية عن طريق اللحام.",
+    "description_en":"The welder joins metal parts by welding."
+  },
+  {
+    "id":50,
+    "title":"Peintre en bâtiment",
+    "title_ar":"دهان مباني",
+    "title_en":"House Painter",
+    "src":"assets/puzzles/personnages/metier_50.png",
+    "description":"Le peintre en bâtiment applique de la peinture sur les murs et bâtiments.",
+    "description_ar":"دهان المباني يضع الطلاء على الجدران والمباني.",
+    "description_en":"The house painter applies paint to walls and buildings."
+  },
+  {
+    "id":51,
+    "title":"Menuisier ébéniste",
+    "title_ar":"نجار أثاث",
+    "title_en":"Furniture Carpenter",
+    "src":"assets/puzzles/personnages/metier_51.png",
+    "description":"Le menuisier ébéniste fabrique des meubles fins et décoratifs.",
+    "description_ar":"نجار الأثاث يصنع أثاثًا دقيقًا وزخرفيًا.",
+    "description_en":"The furniture carpenter makes fine and decorative furniture."
+  },
+  {
+    "id":52,
+    "title":"Couvreur",
+    "title_ar":"عامل أسطح",
+    "title_en":"Roofer",
+    "src":"assets/puzzles/personnages/metier_52.png",
+    "description":"Le couvreur installe et répare les toitures.",
+    "description_ar":"عامل الأسطح يركب ويصلح الأسطح.",
+    "description_en":"The roofer installs and repairs roofs."
+  },
+  {
+    "id":53,
+    "title":"Chauffagiste",
+    "title_ar":"فني تدفئة",
+    "title_en":"Heating Technician",
+    "src":"assets/puzzles/personnages/metier_53.png",
+    "description":"Le chauffagiste installe et entretient les systèmes de chauffage.",
+    "description_ar":"فني التدفئة يركب ويصون أنظمة التدفئة.",
+    "description_en":"The heating technician installs and maintains heating systems."
+  },
+  {
+    "id":54,
+    "title":"Menuisier métallier",
+    "title_ar":"حداد نجار",
+    "title_en":"Metal Carpenter",
+    "src":"assets/puzzles/personnages/metier_54.png",
+    "description":"Le menuisier métallier fabrique des structures métalliques.",
+    "description_ar":"الحداد النجّار يصنع الهياكل المعدنية.",
+    "description_en":"The metal carpenter makes metal structures."
+  },
+  {
+    "id":55,
+    "title":"Serrurier",
+    "title_ar":"صانع أقفال",
+    "title_en":"Locksmith",
+    "src":"assets/puzzles/personnages/metier_55.png",
+    "description":"Le serrurier installe et répare serrures et clés.",
+    "description_ar":"صانع الأقفال يركب ويصلح الأقفال والمفاتيح.",
+    "description_en":"The locksmith installs and repairs locks and keys."
+  },
+  {
+    "id":56,
+    "title":"Peintre artiste",
+    "title_ar":"رسام فنان",
+    "title_en":"Artist Painter",
+    "src":"assets/puzzles/personnages/metier_56.png",
+    "description":"Le peintre artiste crée des œuvres sur toile ou autres supports.",
+    "description_ar":"الرسام الفنان يبدع أعمالًا على القماش أو وسائل أخرى.",
+    "description_en":"The artist painter creates artworks on canvas or other media."
+  },
+  {
+    "id":57,
+    "title":"Sculpteur",
+    "title_ar":"نحات",
+    "title_en":"Sculptor",
+    "src":"assets/puzzles/personnages/metier_57.png",
+    "description":"Le sculpteur crée des œuvres en bois, pierre ou métal.",
+    "description_ar":"النحات يصنع أعمالًا من الخشب أو الحجر أو المعدن.",
+    "description_en":"The sculptor creates works in wood, stone, or metal."
+  },
+  {
+    "id":58,
+    "title":"Floriste",
+    "title_ar":"بائع زهور",
+    "title_en":"Florist",
+    "src":"assets/puzzles/personnages/metier_58.png",
+    "description":"Le floriste compose des bouquets et arrangements floraux.",
+    "description_ar":"بائع الزهور يرتب باقات وزهور للعرض.",
+    "description_en":"The florist arranges bouquets and floral decorations."
+  },
+  {
+    "id":59,
+    "title":"Bijoutier",
+    "title_ar":"صائغ مجوهرات",
+    "title_en":"Jeweler",
+    "src":"assets/puzzles/personnages/metier_59.png",
+    "description":"Le bijoutier crée et répare des bijoux.",
+    "description_ar":"الصائغ يصنع ويصلح المجوهرات.",
+    "description_en":"The jeweler creates and repairs jewelry."
+  },
+  {
+    "id":60,
+    "title":"Horloger",
+    "title_ar":"ساعاتي",
+    "title_en":"Watchmaker",
+    "src":"assets/puzzles/personnages/metier_60.png",
+    "description":"L'horloger fabrique et répare des montres et horloges.",
+    "description_ar":"صانع الساعات يصنع ويصلح الساعات.",
+    "description_en":"The watchmaker makes and repairs watches and clocks."
+  },
+  {
+    "id":61,
+    "title":"Modeleur 3D",
+    "title_ar":"مصمم ثلاثي الأبعاد",
+    "title_en":"3D Modeler",
+    "src":"assets/puzzles/personnages/metier_61.png",
+    "description":"Le modeleur 3D crée des modèles numériques pour animation et impression 3D.",
+    "description_ar":"مصمم ثلاثي الأبعاد يصنع نماذج رقمية للرسوم المتحركة والطباعة.",
+    "description_en":"The 3D modeler creates digital models for animation and 3D printing."
+  },
+  {
+    "id":62,
+    "title":"Programmeur",
+    "title_ar":"مبرمج",
+    "title_en":"Programmer",
+    "src":"assets/puzzles/personnages/metier_62.png",
+    "description":"Le programmeur écrit du code pour créer des logiciels et applications.",
+    "description_ar":"المبرمج يكتب الشفرات لإنشاء برامج وتطبيقات.",
+    "description_en":"The programmer writes code to create software and applications."
+  },
+  {
+    "id":63,
+    "title":"Développeur web",
+    "title_ar":"مطور ويب",
+    "title_en":"Web Developer",
+    "src":"assets/puzzles/personnages/metier_63.png",
+    "description":"Le développeur web conçoit et maintient des sites internet.",
+    "description_ar":"مطور الويب يصمم ويصون مواقع الإنترنت.",
+    "description_en":"The web developer designs and maintains websites."
+  },
+  {
+    "id":64,
+    "title":"Designer graphique",
+    "title_ar":"مصمم جرافيك",
+    "title_en":"Graphic Designer",
+    "src":"assets/puzzles/personnages/metier_64.png",
+    "description":"Le designer graphique crée des visuels pour communication et publicité.",
+    "description_ar":"مصمم الجرافيك يصنع التصاميم للاتصالات والإعلانات.",
+    "description_en":"The graphic designer creates visuals for communication and advertising."
+  },
+  {
+    "id":65,
+    "title":"Monteur vidéo",
+    "title_ar":"محرر فيديو",
+    "title_en":"Video Editor",
+    "src":"assets/puzzles/personnages/metier_65.png",
+    "description":"Le monteur vidéo assemble et édite des séquences filmées.",
+    "description_ar":"محرر الفيديو يجمع ويعدل اللقطات المصورة.",
+    "description_en":"The video editor assembles and edits filmed sequences."
+  },
+  {
+    "id":66,
+    "title":"Animateur 2D/3D",
+    "title_ar":"محرّك رسوم متحركة",
+    "title_en":"2D/3D Animator",
+    "src":"assets/puzzles/personnages/metier_66.png",
+    "description":"L'animateur crée des animations pour films, jeux et vidéos.",
+    "description_ar":"المحرّك يصنع الرسوم المتحركة للأفلام والألعاب والفيديوهات.",
+    "description_en":"The animator creates animations for films, games, and videos."
+  },
+  {
+    "id":67,
+    "title":"Chef de projet",
+    "title_ar":"مدير مشروع",
+    "title_en":"Project Manager",
+    "src":"assets/puzzles/personnages/metier_67.png",
+    "description":"Le chef de projet planifie et supervise les projets.",
+    "description_ar":"مدير المشروع يخطط ويشرف على المشاريع.",
+    "description_en":"The project manager plans and oversees projects."
+  },
+  {
+    "id":68,
+    "title":"Analyste financier",
+    "title_ar":"محلل مالي",
+    "title_en":"Financial Analyst",
+    "src":"assets/puzzles/personnages/metier_68.png",
+    "description":"L'analyste financier évalue les investissements et risques économiques.",
+    "description_ar":"المحلل المالي يقيم الاستثمارات والمخاطر الاقتصادية.",
+    "description_en":"The financial analyst evaluates investments and economic risks."
+  },
+  {
+    "id":69,
+    "title":"Consultant",
+    "title_ar":"مستشار",
+    "title_en":"Consultant",
+    "src":"assets/puzzles/personnages/metier_69.png",
+    "description":"Le consultant conseille les entreprises dans leur domaine d'expertise.",
+    "description_ar":"المستشار يقدم النصائح للشركات في مجاله.",
+    "description_en":"The consultant advises companies in their field of expertise."
+  },
+  {
+    "id":70,
+    "title":"Entrepreneur",
+    "title_ar":"رائد أعمال",
+    "title_en":"Entrepreneur",
+    "src":"assets/puzzles/personnages/metier_70.png",
+    "description":"L'entrepreneur crée et développe une entreprise.",
+    "description_ar":"رائد الأعمال يؤسس ويطور شركة.",
+    "description_en":"The entrepreneur creates and develops a business."
+  },
+  {
+    "id":71,
+    "title":"Avocat",
+    "title_ar":"محامي",
+    "title_en":"Lawyer",
+    "src":"assets/puzzles/personnages/metier_71.png",
+    "description":"L'avocat défend les clients devant les tribunaux et conseille juridiquement.",
+    "description_ar":"المحامي يدافع عن العملاء أمام المحاكم ويقدم الاستشارات القانونية.",
+    "description_en":"The lawyer represents clients in court and provides legal advice."
+  },
+  {
+    "id":72,
+    "title":"Juge",
+    "title_ar":"قاضٍ",
+    "title_en":"Judge",
+    "src":"assets/puzzles/personnages/metier_72.png",
+    "description":"Le juge rend des décisions judiciaires et supervise les procès.",
+    "description_ar":"القاضي يصدر الأحكام القضائية ويشرف على المحاكمات.",
+    "description_en":"The judge makes judicial decisions and oversees trials."
+  },
+  {
+    "id":73,
+    "title":"Notaire",
+    "title_ar":"كاتب عدل",
+    "title_en":"Notary",
+    "src":"assets/puzzles/personnages/metier_73.png",
+    "description":"Le notaire rédige et authentifie des actes légaux.",
+    "description_ar":"كاتب العدل يحرر ويصدق على المستندات القانونية.",
+    "description_en":"The notary drafts and authenticates legal documents."
+  },
+  {
+    "id":74,
+    "title":"Comptable",
+    "title_ar":"محاسب",
+    "title_en":"Accountant",
+    "src":"assets/puzzles/personnages/metier_74.png",
+    "description":"Le comptable gère les comptes et finances des entreprises.",
+    "description_ar":"المحاسب يدير الحسابات والمالية للشركات.",
+    "description_en":"The accountant manages company accounts and finances."
+  },
+  {
+    "id":75,
+    "title":"Auditeur",
+    "title_ar":"مدقق حسابات",
+    "title_en":"Auditor",
+    "src":"assets/puzzles/personnages/metier_75.png",
+    "description":"L'auditeur examine les comptes et s'assure de leur conformité.",
+    "description_ar":"مدقق الحسابات يفحص الحسابات ويتأكد من دقتها.",
+    "description_en":"The auditor examines accounts and ensures their accuracy."
+  },
+  {
+    "id":76,
+    "title":"Banquier",
+    "title_ar":"مصرفي",
+    "title_en":"Banker",
+    "src":"assets/puzzles/personnages/metier_76.png",
+    "description":"Le banquier gère les opérations financières et les prêts.",
+    "description_ar":"المصرفي يدير العمليات المالية والقروض.",
+    "description_en":"The banker manages financial operations and loans."
+  },
+  {
+    "id":77,
+    "title":"Pharmacien",
+    "title_ar":"صيدلي",
+    "title_en":"Pharmacist",
+    "src":"assets/puzzles/personnages/metier_77.png",
+    "description":"Le pharmacien prépare et délivre les médicaments prescrits.",
+    "description_ar":"الصيدلي يحضر ويوزع الأدوية الموصوفة.",
+    "description_en":"The pharmacist prepares and dispenses prescribed medicines."
+  },
+  {
+    "id":78,
+    "title":"Dentiste",
+    "title_ar":"طبيب أسنان",
+    "title_en":"Dentist",
+    "src":"assets/puzzles/personnages/metier_78.png",
+    "description":"Le dentiste soigne les dents et la bouche.",
+    "description_ar":"طبيب الأسنان يعالج الأسنان والفم.",
+    "description_en":"The dentist treats teeth and oral health."
+  },
+  {
+    "id":79,
+    "title":"Vétérinaire",
+    "title_ar":"طبيب بيطري",
+    "title_en":"Veterinarian",
+    "src":"assets/puzzles/personnages/metier_79.png",
+    "description":"Le vétérinaire soigne les animaux malades ou blessés.",
+    "description_ar":"الطبيب البيطري يعالج الحيوانات المريضة أو المصابة.",
+    "description_en":"The veterinarian treats sick or injured animals."
+  },
+  {
+    "id":80,
+    "title":"Psychologue",
+    "title_ar":"أخصائي نفسي",
+    "title_en":"Psychologist",
+    "src":"assets/puzzles/personnages/metier_80.png",
+    "description":"Le psychologue accompagne les personnes pour leur bien-être mental.",
+    "description_ar":"الأخصائي النفسي يساعد الأشخاص على صحتهم النفسية.",
+    "description_en":"The psychologist supports people for their mental well-being."
+  },
+  {
+    "id":81,
+    "title":"Sociologue",
+    "title_ar":"عالم اجتماع",
+    "title_en":"Sociologist",
+    "src":"assets/puzzles/personnages/metier_81.png",
+    "description":"Le sociologue étudie les comportements et structures sociales.",
+    "description_ar":"عالم الاجتماع يدرس سلوكيات وهياكل المجتمع.",
+    "description_en":"The sociologist studies social behaviors and structures."
+  },
+  {
+    "id":82,
+    "title":"Historien",
+    "title_ar":"مؤرخ",
+    "title_en":"Historian",
+    "src":"assets/puzzles/personnages/metier_82.png",
+    "description":"L'historien étudie et analyse le passé des civilisations.",
+    "description_ar":"المؤرخ يدرس ويحلل ماضي الحضارات.",
+    "description_en":"The historian studies and analyzes the past of civilizations."
+  },
+  {
+    "id":83,
+    "title":"Archéologue",
+    "title_ar":"عالم آثار",
+    "title_en":"Archaeologist",
+    "src":"assets/puzzles/personnages/metier_83.png",
+    "description":"L'archéologue découvre et étudie des vestiges anciens.",
+    "description_ar":"عالم الآثار يكتشف ويدرس الآثار القديمة.",
+    "description_en":"The archaeologist discovers and studies ancient remains."
+  },
+  {
+    "id":84,
+    "title":"Écrivain",
+    "title_ar":"كاتب",
+    "title_en":"Writer",
+    "src":"assets/puzzles/personnages/metier_84.png",
+    "description":"L'écrivain rédige des livres, articles et essais.",
+    "description_ar":"الكاتب يكتب الكتب والمقالات والمقالات النقدية.",
+    "description_en":"The writer composes books, articles, and essays."
+  },
+  {
+    "id":85,
+    "title":"Journaliste",
+    "title_ar":"صحفي",
+    "title_en":"Journalist",
+    "src":"assets/puzzles/personnages/metier_85.png",
+    "description":"Le journaliste enquête et rapporte les informations.",
+    "description_ar":"الصحفي يحقق وينقل الأخبار.",
+    "description_en":"The journalist investigates and reports news."
+  },
+  {
+    "id":86,
+    "title":"Photographe",
+    "title_ar":"مصور",
+    "title_en":"Photographer",
+    "src":"assets/puzzles/personnages/metier_86.png",
+    "description":"Le photographe capture des images artistiques ou documentaires.",
+    "description_ar":"المصور يلتقط صورًا فنية أو وثائقية.",
+    "description_en":"The photographer captures artistic or documentary images."
+  },
+  {
+    "id":87,
+    "title":"Caméraman",
+    "title_ar":"مصور فيديو",
+    "title_en":"Cameraman",
+    "src":"assets/puzzles/personnages/metier_87.png",
+    "description":"Le caméraman filme des événements pour films et reportages.",
+    "description_ar":"مصور الفيديو يصور الأحداث للأفلام والتقارير.",
+    "description_en":"The cameraman films events for movies and reports."
+  },
+  {
+    "id":88,
+    "title":"Réalisateur",
+    "title_ar":"مخرج",
+    "title_en":"Director",
+    "src":"assets/puzzles/personnages/metier_88.png",
+    "description":"Le réalisateur coordonne et dirige la production d'un film.",
+    "description_ar":"المخرج ينسق ويدير إنتاج الفيلم.",
+    "description_en":"The director coordinates and oversees the production of a film."
+  },
+  {
+    "id":89,
+    "title":"Producteur",
+    "title_ar":"منتج",
+    "title_en":"Producer",
+    "src":"assets/puzzles/personnages/metier_89.png",
+    "description":"Le producteur finance et supervise la production de films ou spectacles.",
+    "description_ar":"المنتج يمول ويشرف على إنتاج الأفلام أو العروض.",
+    "description_en":"The producer finances and supervises film or show production."
+  },
+  {
+    "id":90,
+    "title":"Animateur radio",
+    "title_ar":"مذيع راديو",
+    "title_en":"Radio Host",
+    "src":"assets/puzzles/personnages/metier_90.png",
+    "description":"L'animateur radio présente des émissions et programmes audio.",
+    "description_ar":"مذيع الراديو يقدم البرامج والإذاعات الصوتية.",
+    "description_en":"The radio host presents shows and audio programs."
+  },
+  {
+    "id":91,
+    "title":"Animateur TV",
+    "title_ar":"مذيع تلفزيوني",
+    "title_en":"TV Host",
+    "src":"assets/puzzles/personnages/metier_91.png",
+    "description":"L'animateur TV présente des émissions télévisées et interviews.",
+    "description_ar":"مذيع التلفزيون يقدم البرامج التلفزيونية والمقابلات.",
+    "description_en":"The TV host presents TV shows and interviews."
+  },
+  {
+    "id":92,
+    "title":"Traducteur",
+    "title_ar":"مترجم",
+    "title_en":"Translator",
+    "src":"assets/puzzles/personnages/metier_92.png",
+    "description":"Le traducteur convertit des textes d'une langue à une autre.",
+    "description_ar":"المترجم يحول النصوص من لغة إلى أخرى.",
+    "description_en":"The translator converts texts from one language to another."
+  },
+  {
+    "id":93,
+    "title":"Interprète",
+    "title_ar":"مترجم شفوي",
+    "title_en":"Interpreter",
+    "src":"assets/puzzles/personnages/metier_93.png",
+    "description":"L'interprète traduit oralement les discours entre langues.",
+    "description_ar":"المترجم الشفوي يترجم الكلام بين اللغات.",
+    "description_en":"The interpreter translates spoken words between languages."
+  },
+  {
+    "id":94,
+    "title":"Guide touristique",
+    "title_ar":"مرشد سياحي",
+    "title_en":"Tour Guide",
+    "src":"assets/puzzles/personnages/metier_94.png",
+    "description":"Le guide touristique accompagne et informe les visiteurs.",
+    "description_ar":"المرشد السياحي يرافق ويطلع الزوار على المعالم.",
+    "description_en":"The tour guide accompanies and informs visitors."
+  },
+  {
+    "id":95,
+    "title":"Coach sportif",
+    "title_ar":"مدرب رياضي",
+    "title_en":"Sports Coach",
+    "src":"assets/puzzles/personnages/metier_95.png",
+    "description":"Le coach sportif entraîne et conseille les athlètes.",
+    "description_ar":"المدرب الرياضي يدرب وينصح الرياضيين.",
+    "description_en":"The sports coach trains and advises athletes."
+  },
+  {
+    "id":96,
+    "title":"Arbitre",
+    "title_ar":"حكم رياضي",
+    "title_en":"Referee",
+    "src":"assets/puzzles/personnages/metier_96.png",
+    "description":"L'arbitre supervise et fait respecter les règles d'un sport.",
+    "description_ar":"الحكم الرياضي يشرف ويطبق قواعد اللعبة.",
+    "description_en":"The referee oversees and enforces the rules of a sport."
+  },
+  {
+    "id":97,
+    "title":"Maçon",
+    "title_ar":"عامل بناء",
+    "title_en":"Bricklayer",
+    "src":"assets/puzzles/personnages/metier_97.png",
+    "description":"Le maçon construit et répare des bâtiments en briques et pierre.",
+    "description_ar":"عامل البناء يبني ويصلح المباني بالآجر والحجر.",
+    "description_en":"The bricklayer builds and repairs structures with bricks and stone."
+  },
+  {
+    "id":98,
+    "title":"Plombier",
+    "title_ar":"سباك",
+    "title_en":"Plumber",
+    "src":"assets/puzzles/personnages/metier_98.png",
+    "description":"Le plombier installe et répare les conduites d'eau et sanitaires.",
+    "description_ar":"السباك يركب ويصلح أنابيب المياه والصرف الصحي.",
+    "description_en":"The plumber installs and repairs water pipes and sanitary systems."
+  },
+  {
+    "id":99,
+    "title":"Électricien",
+    "title_ar":"كهربائي",
+    "title_en":"Electrician",
+    "src":"assets/puzzles/personnages/metier_99.png",
+    "description":"L'électricien installe et entretient les systèmes électriques.",
+    "description_ar":"الكهربائي يركب ويصون الأنظمة الكهربائية.",
+    "description_en":"The electrician installs and maintains electrical systems."
+  },
+  {
+    "id":100,
+    "title":"Chauffeur",
+    "title_ar":"سائق",
+    "title_en":"Driver",
+    "src":"assets/puzzles/personnages/metier_100.png",
+    "description":"Le chauffeur conduit des véhicules pour transporter personnes ou marchandises.",
+    "description_ar":"السائق يقود المركبات لنقل الأشخاص أو البضائع.",
+    "description_en":"The driver drives vehicles to transport people or goods."
+  },
+  {
+    "id":101,
+    "title":"Mécanicien",
+    "title_ar":"ميكانيكي",
+    "title_en":"Mechanic",
+    "src":"assets/puzzles/personnages/metier_101.png",
+    "description":"Le mécanicien répare et entretient les véhicules et machines.",
+    "description_ar":"الميكانيكي يصلح ويصون المركبات والآلات.",
+    "description_en":"The mechanic repairs and maintains vehicles and machines."
+  },
+  {
+    "id":102,
+    "title":"Menuisier",
+    "title_ar":"نجار",
+    "title_en":"Carpenter",
+    "src":"assets/puzzles/personnages/metier_102.png",
+    "description":"Le menuisier fabrique et répare des objets en bois.",
+    "description_ar":"النجار يصنع ويصلح الأشياء الخشبية.",
+    "description_en":"The carpenter makes and repairs wooden objects."
+  },
+  {
+    "id":103,
+    "title":"Peintre en bâtiment",
+    "title_ar":"دهان",
+    "title_en":"Painter",
+    "src":"assets/puzzles/personnages/metier_103.png",
+    "description":"Le peintre applique de la peinture sur les murs et bâtiments.",
+    "description_ar":"الدهان يضع الطلاء على الجدران والمباني.",
+    "description_en":"The painter applies paint on walls and buildings."
+  },
+  {
+    "id":104,
+    "title":"Coiffeur",
+    "title_ar":"حلاق",
+    "title_en":"Hairdresser",
+    "src":"assets/puzzles/personnages/metier_104.png",
+    "description":"Le coiffeur coupe, coiffe et soigne les cheveux des clients.",
+    "description_ar":"الحلاق يقص ويصفف ويعتني بشعر الزبائن.",
+    "description_en":"The hairdresser cuts, styles, and cares for clients' hair."
+  },
+  {
+    "id":105,
+    "title":"Esthéticienne",
+    "title_ar":"أخصائية تجميل",
+    "title_en":"Beautician",
+    "src":"assets/puzzles/personnages/metier_105.png",
+    "description":"L'esthéticienne réalise soins et soins esthétiques pour la peau.",
+    "description_ar":"أخصائية التجميل تقوم بالعناية بالبشرة والجمال.",
+    "description_en":"The beautician provides skin and beauty treatments."
+  },
+  {
+    "id":106,
+    "title":"Chef de cuisine",
+    "title_ar":"رئيس الطهاة",
+    "title_en":"Chef",
+    "src":"assets/puzzles/personnages/metier_106.png",
+    "description":"Le chef de cuisine crée et supervise la préparation des repas.",
+    "description_ar":"رئيس الطهاة يبتكر ويشرف على إعداد الطعام.",
+    "description_en":"The chef creates and oversees meal preparation."
+  },
+  {
+    "id":107,
+    "title":"Boulanger",
+    "title_ar":"خباز",
+    "title_en":"Baker",
+    "src":"assets/puzzles/personnages/metier_107.png",
+    "description":"Le boulanger prépare du pain et des pâtisseries.",
+    "description_ar":"الخباز يصنع الخبز والحلويات.",
+    "description_en":"The baker makes bread and pastries."
+  },
+  {
+    "id":108,
+    "title":"Pâtissier",
+    "title_ar":"صانع الحلويات",
+    "title_en":"Pastry Chef",
+    "src":"assets/puzzles/personnages/metier_108.png",
+    "description":"Le pâtissier réalise des gâteaux, tartes et desserts.",
+    "description_ar":"صانع الحلويات يصنع الكعك والفطائر والحلويات.",
+    "description_en":"The pastry chef makes cakes, pies, and desserts."
+  },
+  {
+    "id":109,
+    "title":"Boucher",
+    "title_ar":"جزار",
+    "title_en":"Butcher",
+    "src":"assets/puzzles/personnages/metier_109.png",
+    "description":"Le boucher prépare et vend la viande.",
+    "description_ar":"الجزار يجهز ويبيع اللحوم.",
+    "description_en":"The butcher prepares and sells meat."
+  },
+  {
+    "id":110,
+    "title":"Poissonnier",
+    "title_ar":"بائع سمك",
+    "title_en":"Fishmonger",
+    "src":"assets/puzzles/personnages/metier_110.png",
+    "description":"Le poissonnier prépare et vend du poisson et fruits de mer.",
+    "description_ar":"بائع السمك يجهز ويبيع الأسماك والمأكولات البحرية.",
+    "description_en":"The fishmonger prepares and sells fish and seafood."
+  },
+  {
+    "id":111,
+    "title":"Agriculteur biologique",
+    "title_ar":"مزارع عضوي",
+    "title_en":"Organic Farmer",
+    "src":"assets/puzzles/personnages/metier_111.png",
+    "description":"L'agriculteur biologique cultive des produits sans produits chimiques.",
+    "description_ar":"المزارع العضوي يزرع منتجات بدون مواد كيميائية.",
+    "description_en":"The organic farmer grows produce without chemicals."
+  },
+  {
+    "id":112,
+    "title":"Apiculteur",
+    "title_ar":"مربي نحل",
+    "title_en":"Beekeeper",
+    "src":"assets/puzzles/personnages/metier_112.png",
+    "description":"L'apiculteur élève des abeilles et produit du miel.",
+    "description_ar":"مربي النحل يربي النحل وينتج العسل.",
+    "description_en":"The beekeeper raises bees and produces honey."
+  },
+  {
+    "id":113,
+    "title":"Pêcheur",
+    "title_ar":"صياد",
+    "title_en":"Fisherman",
+    "src":"assets/puzzles/personnages/metier_113.png",
+    "description":"Le pêcheur capture poissons et fruits de mer pour la consommation.",
+    "description_ar":"الصياد يصطاد الأسماك والمأكولات البحرية للاستهلاك.",
+    "description_en":"The fisherman catches fish and seafood for consumption."
+  },
+  {
+    "id":114,
+    "title":"Charpentier naval",
+    "title_ar":"نجار سفن",
+    "title_en":"Shipwright",
+    "src":"assets/puzzles/personnages/metier_114.png",
+    "description":"Le charpentier naval construit et répare des bateaux.",
+    "description_ar":"نجار السفن يبني ويصلح القوارب.",
+    "description_en":"The shipwright builds and repairs boats."
+  },
+  {
+    "id":115,
+    "title":"Pilote de ligne",
+    "title_ar":"طيار خطوط جوية",
+    "title_en":"Airline Pilot",
+    "src":"assets/puzzles/personnages/metier_115.png",
+    "description":"Le pilote de ligne pilote des avions commerciaux.",
+    "description_ar":"طيار الخطوط الجوية يقود الطائرات التجارية.",
+    "description_en":"The airline pilot flies commercial airplanes."
+  },
+  {
+    "id":116,
+    "title":"Hôtesse de l'air",
+    "title_ar":"مضيفة طيران",
+    "title_en":"Flight Attendant",
+    "src":"assets/puzzles/personnages/metier_116.png",
+    "description":"L'hôtesse de l'air assure le confort et la sécurité des passagers.",
+    "description_ar":"مضيفة الطيران تهتم براحة وسلامة الركاب.",
+    "description_en":"The flight attendant ensures passenger comfort and safety."
+  },
+  {
+    "id":117,
+    "title":"Guide de montagne",
+    "title_ar":"مرشد جبلي",
+    "title_en":"Mountain Guide",
+    "src":"assets/puzzles/personnages/metier_117.png",
+    "description":"Le guide de montagne accompagne et sécurise les randonneurs.",
+    "description_ar":"المرشد الجبلي يرافق وينظم سلامة المتنزهين.",
+    "description_en":"The mountain guide accompanies and ensures hikers' safety."
+  },
+  {
+    "id":118,
+    "title":"Sauveteur",
+    "title_ar":"منقذ",
+    "title_en":"Lifeguard",
+    "src":"assets/puzzles/personnages/metier_118.png",
+    "description":"Le sauveteur surveille et protège les baigneurs contre les accidents.",
+    "description_ar":"المنقذ يراقب ويحمي السباحين من الحوادث.",
+    "description_en":"The lifeguard monitors and protects swimmers from accidents."
+  },
+  {
+    "id":119,
+    "title":"Ingénieur civil",
+    "title_ar":"مهندس مدني",
+    "title_en":"Civil Engineer",
+    "src":"assets/puzzles/personnages/metier_119.png",
+    "description":"L'ingénieur civil conçoit et supervise des infrastructures et bâtiments.",
+    "description_ar":"المهندس المدني يصمم ويشرف على البنى التحتية والمباني.",
+    "description_en":"The civil engineer designs and supervises infrastructure and buildings."
+  },
+  {
+    "id":120,
+    "title":"Architecte",
+    "title_ar":"مهندس معماري",
+    "title_en":"Architect",
+    "src":"assets/puzzles/personnages/metier_120.png",
+    "description":"L'architecte conçoit et planifie des bâtiments et espaces urbains.",
+    "description_ar":"المهندس المعماري يصمم ويخطط المباني والمساحات الحضرية.",
+    "description_en":"The architect designs and plans buildings and urban spaces."
+  },
+  {
+    "id":121,
+    "title":"Pharmacien",
+    "title_ar":"صيدلي",
+    "title_en":"Pharmacist",
+    "src":"assets/puzzles/personnages/metier_121.png",
+    "description":"Le pharmacien prépare et délivre des médicaments sur ordonnance et conseille les patients.",
+    "description_ar":"الصيدلي يحضر ويصرف الأدوية حسب الوصفة ويقدم النصائح للمرضى.",
+    "description_en":"The pharmacist prepares and dispenses prescription drugs and advises patients."
+  },
+  {
+    "id":122,
+    "title":"Dentiste",
+    "title_ar":"طبيب أسنان",
+    "title_en":"Dentist",
+    "src":"assets/puzzles/personnages/metier_122.png",
+    "description":"Le dentiste soigne les dents et les gencives, et prévient les maladies bucco-dentaires.",
+    "description_ar":"طبيب الأسنان يعالج الأسنان واللثة ويمنع الأمراض الفموية.",
+    "description_en":"The dentist treats teeth and gums and prevents oral diseases."
+  },
+  {
+    "id":123,
+    "title":"Opticien",
+    "title_ar":"بصريات",
+    "title_en":"Optician",
+    "src":"assets/puzzles/personnages/metier_123.png",
+    "description":"L'opticien fabrique et vend des lunettes et lentilles adaptées à la vue.",
+    "description_ar":"البصريات يصنع ويبيع النظارات والعدسات حسب النظر.",
+    "description_en":"The optician makes and sells glasses and lenses suited to vision."
+  },
+  {
+    "id":124,
+    "title":"Kinésithérapeute",
+    "title_ar":"معالج طبيعي",
+    "title_en":"Physiotherapist",
+    "src":"assets/puzzles/personnages/metier_124.png",
+    "description":"Le kinésithérapeute rééduque et soigne les patients après blessures ou maladies.",
+    "description_ar":"المعالج الطبيعي يقوم بإعادة تأهيل المرضى بعد الإصابات أو الأمراض.",
+    "description_en":"The physiotherapist rehabilitates and treats patients after injuries or illnesses."
+  },
+  {
+    "id":125,
+    "title":"Psychologue",
+    "title_ar":"أخصائي نفسي",
+    "title_en":"Psychologist",
+    "src":"assets/puzzles/personnages/metier_125.png",
+    "description":"Le psychologue écoute, conseille et aide les personnes à surmonter leurs difficultés psychologiques.",
+    "description_ar":"الأخصائي النفسي يستمع ويقدم المشورة ويساعد الأشخاص على التغلب على مشاكلهم النفسية.",
+    "description_en":"The psychologist listens, advises, and helps people overcome psychological difficulties."
+  },
+  {
+    "id":126,
+    "title":"Sociologue",
+    "title_ar":"عالم اجتماع",
+    "title_en":"Sociologist",
+    "src":"assets/puzzles/personnages/metier_126.png",
+    "description":"Le sociologue étudie les sociétés, les comportements humains et les interactions sociales.",
+    "description_ar":"عالم الاجتماع يدرس المجتمعات والسلوك البشري والتفاعلات الاجتماعية.",
+    "description_en":"The sociologist studies societies, human behavior, and social interactions."
+  },
+  {
+    "id":127,
+    "title":"Historien",
+    "title_ar":"مؤرخ",
+    "title_en":"Historian",
+    "src":"assets/puzzles/personnages/metier_127.png",
+    "description":"L'historien étudie et analyse les événements du passé et leur impact sur le présent.",
+    "description_ar":"المؤرخ يدرس ويحلل أحداث الماضي وتأثيرها على الحاضر.",
+    "description_en":"The historian studies and analyzes past events and their impact on the present."
+  },
+  {
+    "id":128,
+    "title":"Journaliste",
+    "title_ar":"صحفي",
+    "title_en":"Journalist",
+    "src":"assets/puzzles/personnages/metier_128.png",
+    "description":"Le journaliste informe le public en enquêtant et publiant des actualités et reportages.",
+    "description_ar":"الصحفي يبلغ الجمهور من خلال التحقيق ونشر الأخبار والتقارير.",
+    "description_en":"The journalist informs the public by investigating and publishing news and reports."
+  },
+  {
+    "id":129,
+    "title":"Écrivain",
+    "title_ar":"كاتب",
+    "title_en":"Writer",
+    "src":"assets/puzzles/personnages/metier_129.png",
+    "description":"L'écrivain crée des œuvres littéraires comme des romans, poèmes et essais.",
+    "description_ar":"الكاتب يبدع أعمالاً أدبية مثل الروايات والقصائد والمقالات.",
+    "description_en":"The writer creates literary works such as novels, poems, and essays."
+  },
+  {
+    "id":130,
+    "title":"Traducteur",
+    "title_ar":"مترجم",
+    "title_en":"Translator",
+    "src":"assets/puzzles/personnages/metier_130.png",
+    "description":"Le traducteur convertit des textes d'une langue à une autre de manière fidèle.",
+    "description_ar":"المترجم يحول النصوص من لغة إلى أخرى بدقة.",
+    "description_en":"The translator converts texts from one language to another accurately."
+  },
+  {
+    "id":131,
+    "title":"Interprète",
+    "title_ar":"مفسر شفوي",
+    "title_en":"Interpreter",
+    "src":"assets/puzzles/personnages/metier_131.png",
+    "description":"L'interprète traduit oralement des discours ou conversations en temps réel.",
+    "description_ar":"المفسر يترجم الخطابات أو المحادثات شفوياً في الوقت الفعلي.",
+    "description_en":"The interpreter translates speeches or conversations orally in real time."
+  },
+  {
+    "id":132,
+    "title":"Avocat",
+    "title_ar":"محامي",
+    "title_en":"Lawyer",
+    "src":"assets/puzzles/personnages/metier_132.png",
+    "description":"L'avocat défend ses clients et conseille sur les questions juridiques.",
+    "description_ar":"المحامي يدافع عن عملائه ويقدم المشورة القانونية.",
+    "description_en":"The lawyer defends clients and advises on legal matters."
+  },
+  {
+    "id":133,
+    "title":"Notaire",
+    "title_ar":"كاتب عدل",
+    "title_en":"Notary",
+    "src":"assets/puzzles/personnages/metier_133.png",
+    "description":"Le notaire authentifie des documents et transactions légales.",
+    "description_ar":"كاتب العدل يوثق المستندات والمعاملات القانونية.",
+    "description_en":"The notary authenticates legal documents and transactions."
+  },
+  {
+    "id":134,
+    "title":"Juge",
+    "title_ar":"قاضي",
+    "title_en":"Judge",
+    "src":"assets/puzzles/personnages/metier_134.png",
+    "description":"Le juge prend des décisions légales dans des affaires judiciaires.",
+    "description_ar":"القاضي يتخذ قرارات قانونية في القضايا القضائية.",
+    "description_en":"The judge makes legal decisions in court cases."
+  },
+  {
+    "id":135,
+    "title":"Policier scientifique",
+    "title_ar":"شرطي علمي",
+    "title_en":"Forensic Officer",
+    "src":"assets/puzzles/personnages/metier_135.png",
+    "description":"Le policier scientifique analyse les indices et preuves pour résoudre des crimes.",
+    "description_ar":"الشرطي العلمي يحلل الأدلة لحل الجرائم.",
+    "description_en":"The forensic officer analyzes evidence to solve crimes."
+  },
+  {
+    "id":136,
+    "title":"Détective privé",
+    "title_ar":"محقق خاص",
+    "title_en":"Private Detective",
+    "src":"assets/puzzles/personnages/metier_136.png",
+    "description":"Le détective privé enquête pour découvrir des informations confidentielles.",
+    "description_ar":"المحقق الخاص يجري تحقيقات لاكتشاف معلومات سرية.",
+    "description_en":"The private detective investigates to uncover confidential information."
+  },
+  {
+    "id":137,
+    "title":"Entrepreneur",
+    "title_ar":"رائد أعمال",
+    "title_en":"Entrepreneur",
+    "src":"assets/puzzles/personnages/metier_137.png",
+    "description":"L'entrepreneur crée et gère des entreprises pour générer des profits.",
+    "description_ar":"رائد الأعمال ينشئ ويدير الشركات لتحقيق الأرباح.",
+    "description_en":"The entrepreneur creates and manages businesses to generate profit."
+  },
+  {
+    "id":138,
+    "title":"Comptable",
+    "title_ar":"محاسب",
+    "title_en":"Accountant",
+    "src":"assets/puzzles/personnages/metier_138.png",
+    "description":"Le comptable gère les finances, budgets et déclarations fiscales.",
+    "description_ar":"المحاسب يدير الأموال والميزانيات والضرائب.",
+    "description_en":"The accountant manages finances, budgets, and tax filings."
+  },
+  {
+    "id":139,
+    "title":"Banquier",
+    "title_ar":"مصرفي",
+    "title_en":"Banker",
+    "src":"assets/puzzles/personnages/metier_139.png",
+    "description":"Le banquier gère des comptes, prêts et investissements financiers.",
+    "description_ar":"المصرفي يدير الحسابات والقروض والاستثمارات المالية.",
+    "description_en":"The banker manages accounts, loans, and financial investments."
+  },
+  {
+    "id":140,
+    "title":"Courtier en assurance",
+    "title_ar":"وسيط تأمين",
+    "title_en":"Insurance Broker",
+    "src":"assets/puzzles/personnages/metier_140.png",
+    "description":"Le courtier conseille et vend des assurances adaptées aux clients.",
+    "description_ar":"وسيط التأمين يقدم المشورة ويبيع التأمين المناسب للعملاء.",
+    "description_en":"The broker advises and sells insurance suited to clients."
+  },
+  {
+    "id":141,
+    "title":"Assureur",
+    "title_ar":"موظف تأمين",
+    "title_en":"Insurance Agent",
+    "src":"assets/puzzles/personnages/metier_141.png",
+    "description":"L'assureur vend et gère des contrats d'assurance pour protéger les biens et personnes.",
+    "description_ar":"موظف التأمين يبيع ويدير عقود التأمين لحماية الممتلكات والأشخاص.",
+    "description_en":"The insurance agent sells and manages insurance contracts to protect assets and people."
+  },
+  {
+    "id":142,
+    "title":"Conseiller financier",
+    "title_ar":"مستشار مالي",
+    "title_en":"Financial Advisor",
+    "src":"assets/puzzles/personnages/metier_142.png",
+    "description":"Le conseiller financier guide les clients dans leurs investissements et épargne.",
+    "description_ar":"المستشار المالي يوجه العملاء في استثماراتهم ومدخراتهم.",
+    "description_en":"The financial advisor guides clients in their investments and savings."
+  },
+  {
+    "id":143,
+    "title":"Ingénieur",
+    "title_ar":"مهندس",
+    "title_en":"Engineer",
+    "src":"assets/puzzles/personnages/metier_143.png",
+    "description":"L'ingénieur conçoit, développe et optimise des projets techniques et industriels.",
+    "description_ar":"المهندس يصمم ويطور ويحسن المشاريع التقنية والصناعية.",
+    "description_en":"The engineer designs, develops, and optimizes technical and industrial projects."
+  },
+  {
+    "id":144,
+    "title":"Architecte",
+    "title_ar":"مهندس معماري",
+    "title_en":"Architect",
+    "src":"assets/puzzles/personnages/metier_144.png",
+    "description":"L'architecte conçoit et supervise la construction de bâtiments et structures.",
+    "description_ar":"المهندس المعماري يصمم ويشرف على بناء المباني والهياكل.",
+    "description_en":"The architect designs and oversees the construction of buildings and structures."
+  },
+  {
+    "id":145,
+    "title":"Technicien",
+    "title_ar":"فني",
+    "title_en":"Technician",
+    "src":"assets/puzzles/personnages/metier_145.png",
+    "description":"Le technicien installe, entretient et répare des équipements techniques.",
+    "description_ar":"الفني يركب ويصون ويصلح المعدات التقنية.",
+    "description_en":"The technician installs, maintains, and repairs technical equipment."
+  },
+  {
+    "id":146,
+    "title":"Informaticien",
+    "title_ar":"خبير حاسوب",
+    "title_en":"IT Specialist",
+    "src":"assets/puzzles/personnages/metier_146.png",
+    "description":"L'informaticien développe, maintient et sécurise des systèmes informatiques.",
+    "description_ar":"خبير الحاسوب يطور ويحافظ ويؤمن أنظمة الحاسوب.",
+    "description_en":"The IT specialist develops, maintains, and secures computer systems."
+  },
+  {
+    "id":147,
+    "title":"Développeur",
+    "title_ar":"مطور برامج",
+    "title_en":"Software Developer",
+    "src":"assets/puzzles/personnages/metier_147.png",
+    "description":"Le développeur crée des applications et logiciels pour ordinateurs et mobiles.",
+    "description_ar":"مطور البرامج ينشئ تطبيقات وبرمجيات للحواسيب والهواتف.",
+    "description_en":"The developer creates applications and software for computers and mobile devices."
+  },
+  {
+    "id":148,
+    "title":"Data Scientist",
+    "title_ar":"عالم بيانات",
+    "title_en":"Data Scientist",
+    "src":"assets/puzzles/personnages/metier_148.png",
+    "description":"Le data scientist analyse de grandes quantités de données pour prendre des décisions.",
+    "description_ar":"عالم البيانات يحلل كميات كبيرة من البيانات لاتخاذ القرارات.",
+    "description_en":"The data scientist analyzes large amounts of data to make decisions."
+  },
+  {
+    "id":149,
+    "title":"Analyste financier",
+    "title_ar":"محلل مالي",
+    "title_en":"Financial Analyst",
+    "src":"assets/puzzles/personnages/metier_149.png",
+    "description":"L'analyste financier étudie les marchés pour conseiller sur les investissements.",
+    "description_ar":"المحلل المالي يدرس الأسواق لتقديم النصائح حول الاستثمارات.",
+    "description_en":"The financial analyst studies markets to advise on investments."
+  },
+  {
+    "id":150,
+    "title":"Chef de projet",
+    "title_ar":"مدير مشروع",
+    "title_en":"Project Manager",
+    "src":"assets/puzzles/personnages/metier_150.png",
+    "description":"Le chef de projet planifie, organise et supervise les projets pour atteindre les objectifs.",
+    "description_ar":"مدير المشروع يخطط وينظم ويشرف على المشاريع لتحقيق الأهداف.",
+    "description_en":"The project manager plans, organizes, and supervises projects to meet objectives."
+  },
+  {
+    "id":151,
+    "title":"Consultant",
+    "title_ar":"مستشار",
+    "title_en":"Consultant",
+    "src":"assets/puzzles/personnages/metier_151.png",
+    "description":"Le consultant conseille les entreprises sur la stratégie, organisation et optimisation.",
+    "description_ar":"المستشار يقدم المشورة للشركات حول الاستراتيجية والتنظيم والتحسين.",
+    "description_en":"The consultant advises companies on strategy, organization, and optimization."
+  },
+  {
+    "id":152,
+    "title":"Chef d’entreprise",
+    "title_ar":"رئيس شركة",
+    "title_en":"CEO",
+    "src":"assets/puzzles/personnages/metier_152.png",
+    "description":"Le chef d’entreprise dirige et prend les décisions stratégiques pour une société.",
+    "description_ar":"رئيس الشركة يقود ويتخذ القرارات الاستراتيجية للشركة.",
+    "description_en":"The CEO leads and makes strategic decisions for a company."
+  },
+  {
+    "id":153,
+    "title":"Secrétaire",
+    "title_ar":"سكرتير",
+    "title_en":"Secretary",
+    "src":"assets/puzzles/personnages/metier_153.png",
+    "description":"Le secrétaire gère l’organisation, la communication et la documentation administrative.",
+    "description_ar":"السكرتير يدير التنظيم والتواصل والوثائق الإدارية.",
+    "description_en":"The secretary manages organization, communication, and administrative documents."
+  },
+  {
+    "id":154,
+    "title":"Assistant administratif",
+    "title_ar":"مساعد إداري",
+    "title_en":"Administrative Assistant",
+    "src":"assets/puzzles/personnages/metier_154.png",
+    "description":"L’assistant administratif soutient la gestion quotidienne et les tâches de bureau.",
+    "description_ar":"المساعد الإداري يدعم الإدارة اليومية ومهام المكتب.",
+    "description_en":"The administrative assistant supports daily management and office tasks."
+  },
+  {
+    "id":155,
+    "title":"Bibliothécaire",
+    "title_ar":"أمين مكتبة",
+    "title_en":"Librarian",
+    "src":"assets/puzzles/personnages/metier_155.png",
+    "description":"Le bibliothécaire organise, conserve et met à disposition des livres et ressources.",
+    "description_ar":"أمين المكتبة ينظم ويحافظ ويتيح الكتب والموارد.",
+    "description_en":"The librarian organizes, preserves, and provides books and resources."
+  },
+  {
+    "id":156,
+    "title":"Archiviste",
+    "title_ar":"أمين أرشيف",
+    "title_en":"Archivist",
+    "src":"assets/puzzles/personnages/metier_156.png",
+    "description":"L’archiviste conserve et classe les documents historiques et administratifs.",
+    "description_ar":"أمين الأرشيف يحفظ ويصنف المستندات التاريخية والإدارية.",
+    "description_en":"The archivist preserves and organizes historical and administrative documents."
+  },
+  {
+    "id":157,
+    "title":"Chercheur",
+    "title_ar":"باحث",
+    "title_en":"Researcher",
+    "src":"assets/puzzles/personnages/metier_157.png",
+    "description":"Le chercheur étudie et explore des sujets scientifiques pour produire de nouvelles connaissances.",
+    "description_ar":"الباحث يدرس ويستكشف مواضيع علمية لإنتاج معرفة جديدة.",
+    "description_en":"The researcher studies and explores scientific topics to generate new knowledge."
+  },
+  {
+    "id":158,
+    "title":"Professeur universitaire",
+    "title_ar":"أستاذ جامعي",
+    "title_en":"University Professor",
+    "src":"assets/puzzles/personnages/metier_158.png",
+    "description":"Le professeur universitaire enseigne et publie des recherches dans son domaine académique.",
+    "description_ar":"الأستاذ الجامعي يدرس وينشر أبحاثاً في مجاله الأكاديمي.",
+    "description_en":"The university professor teaches and publishes research in their academic field."
+  },
+  {
+    "id":159,
+    "title":"Enseignant",
+    "title_ar":"معلم",
+    "title_en":"Teacher",
+    "src":"assets/puzzles/personnages/metier_159.png",
+    "description":"L’enseignant transmet des connaissances et guide l’apprentissage des élèves.",
+    "description_ar":"المعلم ينقل المعرفة ويوجه تعلم الطلاب.",
+    "description_en":"The teacher imparts knowledge and guides students' learning."
+  },
+  {
+    "id":160,
+    "title":"Formateur",
+    "title_ar":"مدرب",
+    "title_en":"Trainer",
+    "src":"assets/puzzles/personnages/metier_160.png",
+    "description":"Le formateur dispense des cours pratiques et techniques pour le développement professionnel.",
+    "description_ar":"المدرب يقدم دورات عملية وتقنية للتطوير المهني.",
+    "description_en":"The trainer provides practical and technical courses for professional development."
+  },
+  {
+    "id":161,
+    "title":"Chauffeur",
+    "title_ar":"سائق",
+    "title_en":"Driver",
+    "src":"assets/puzzles/personnages/metier_161.png",
+    "description":"Le chauffeur conduit des véhicules pour transporter des personnes ou des marchandises.",
+    "description_ar":"السائق يقود المركبات لنقل الأشخاص أو البضائع.",
+    "description_en":"The driver operates vehicles to transport people or goods."
+  },
+  {
+    "id":162,
+    "title":"Livreur",
+    "title_ar":"ساعي توصيل",
+    "title_en":"Delivery Person",
+    "src":"assets/puzzles/personnages/metier_162.png",
+    "description":"Le livreur distribue des colis et marchandises aux clients ou entreprises.",
+    "description_ar":"ساعي التوصيل يوزع الطرود والبضائع على العملاء أو الشركات.",
+    "description_en":"The delivery person distributes packages and goods to clients or businesses."
+  },
+  {
+    "id":163,
+    "title":"Facteur",
+    "title_ar":"ساعي البريد",
+    "title_en":"Mail Carrier",
+    "src":"assets/puzzles/personnages/metier_163.png",
+    "description":"Le facteur distribue le courrier aux habitants et entreprises de sa zone.",
+    "description_ar":"ساعي البريد يوزع الرسائل على السكان والشركات في منطقته.",
+    "description_en":"The mail carrier delivers mail to residents and businesses in their area."
+  },
+  {
+    "id":164,
+    "title":"Boulanger",
+    "title_ar":"خباز",
+    "title_en":"Baker",
+    "src":"assets/puzzles/personnages/metier_164.png",
+    "description":"Le boulanger prépare et cuit du pain, viennoiseries et pâtisseries.",
+    "description_ar":"الخباز يحضر ويخبز الخبز والمعجنات والحلويات.",
+    "description_en":"The baker prepares and bakes bread, pastries, and sweets."
+  },
+  {
+    "id":165,
+    "title":"Pâtissier",
+    "title_ar":"حلواني",
+    "title_en":"Pastry Chef",
+    "src":"assets/puzzles/personnages/metier_165.png",
+    "description":"Le pâtissier crée des desserts, gâteaux et spécialités sucrées.",
+    "description_ar":"الحلواني يصنع الحلويات والكعك والتخصصات السكرية.",
+    "description_en":"The pastry chef creates desserts, cakes, and sweet specialties."
+  },
+  {
+    "id":166,
+    "title":"Boucher",
+    "title_ar":"جزار",
+    "title_en":"Butcher",
+    "src":"assets/puzzles/personnages/metier_166.png",
+    "description":"Le boucher découpe et prépare la viande pour la vente.",
+    "description_ar":"الجزار يقطع ويحضر اللحوم للبيع.",
+    "description_en":"The butcher cuts and prepares meat for sale."
+  },
+  {
+    "id":167,
+    "title":"Poissonnier",
+    "title_ar":"بائع الأسماك",
+    "title_en":"Fishmonger",
+    "src":"assets/puzzles/personnages/metier_167.png",
+    "description":"Le poissonnier vend et prépare les poissons et fruits de mer.",
+    "description_ar":"بائع الأسماك يبيع ويجهز الأسماك والمأكولات البحرية.",
+    "description_en":"The fishmonger sells and prepares fish and seafood."
+  },
+  {
+    "id":168,
+    "title":"Coiffeur",
+    "title_ar":"حلاق",
+    "title_en":"Hairdresser",
+    "src":"assets/puzzles/personnages/metier_168.png",
+    "description":"Le coiffeur coupe, coiffe et entretient les cheveux de ses clients.",
+    "description_ar":"الحلاق يقص ويصفف ويعتني بشعر الزبائن.",
+    "description_en":"The hairdresser cuts, styles, and maintains clients’ hair."
+  },
+  {
+    "id":169,
+    "title":"Esthéticienne",
+    "title_ar":"أخصائية تجميل",
+    "title_en":"Beautician",
+    "src":"assets/puzzles/personnages/metier_169.png",
+    "description":"L’esthéticienne prodigue des soins esthétiques et cosmétiques.",
+    "description_ar":"أخصائية التجميل تقدم علاجات تجميلية ومستحضرات تجميلية.",
+    "description_en":"The beautician provides aesthetic and cosmetic treatments."
+  },
+  {
+    "id":170,
+    "title":"Coiffeur-barbier",
+    "title_ar":"حلاق",
+    "title_en":"Barber",
+    "src":"assets/puzzles/personnages/metier_170.png",
+    "description":"Le coiffeur-barbier coupe et rase les cheveux et la barbe des clients.",
+    "description_ar":"الحلاق يقص ويحلق شعر ولحية الزبائن.",
+    "description_en":"The barber cuts and shaves clients’ hair and beards."
+  },
+  {
+    "id":171,
+    "title":"Vétérinaire",
+    "title_ar":"طبيب بيطري",
+    "title_en":"Veterinarian",
+    "src":"assets/puzzles/personnages/metier_171.png",
+    "description":"Le vétérinaire soigne et traite les animaux malades ou blessés.",
+    "description_ar":"الطبيب البيطري يعالج الحيوانات المريضة أو المصابة.",
+    "description_en":"The veterinarian treats and cares for sick or injured animals."
+  },
+  {
+    "id":172,
+    "title":"Agriculteur",
+    "title_ar":"مزارع",
+    "title_en":"Farmer",
+    "src":"assets/puzzles/personnages/metier_172.png",
+    "description":"L’agriculteur cultive des plantes et élève des animaux pour produire des aliments.",
+    "description_ar":"المزارع يزرع النباتات ويربي الحيوانات لإنتاج الغذاء.",
+    "description_en":"The farmer cultivates plants and raises animals to produce food."
+  },
+  {
+    "id":173,
+    "title":"Éleveur",
+    "title_ar":"مربي حيوانات",
+    "title_en":"Breeder",
+    "src":"assets/puzzles/personnages/metier_173.png",
+    "description":"L’éleveur s’occupe des animaux pour la reproduction et la production.",
+    "description_ar":"مربي الحيوانات يعتني بالحيوانات للتكاثر والإنتاج.",
+    "description_en":"The breeder cares for animals for reproduction and production."
+  },
+  {
+    "id":174,
+    "title":"Pêcheur",
+    "title_ar":"صياد",
+    "title_en":"Fisherman",
+    "src":"assets/puzzles/personnages/metier_174.png",
+    "description":"Le pêcheur capture du poisson et des fruits de mer pour la consommation.",
+    "description_ar":"الصياد يصطاد الأسماك والمأكولات البحرية للاستهلاك.",
+    "description_en":"The fisherman catches fish and seafood for consumption."
+  },
+  {
+    "id":175,
+    "title":"Chasseur",
+    "title_ar":"صياد",
+    "title_en":"Hunter",
+    "src":"assets/puzzles/personnages/metier_175.png",
+    "description":"Le chasseur traque et capture des animaux dans la nature.",
+    "description_ar":"الصياد يتعقب ويصطاد الحيوانات في الطبيعة.",
+    "description_en":"The hunter tracks and captures animals in the wild."
+  },
+  {
+    "id":176,
+    "title":"Menuisier",
+    "title_ar":"نجار",
+    "title_en":"Carpenter",
+    "src":"assets/puzzles/personnages/metier_176.png",
+    "description":"Le menuisier fabrique et répare des meubles et structures en bois.",
+    "description_ar":"النجار يصنع ويصلح الأثاث والهياكل الخشبية.",
+    "description_en":"The carpenter makes and repairs furniture and wooden structures."
+  },
+  {
+    "id":177,
+    "title":"Ébéniste",
+    "title_ar":"صانع خزائن",
+    "title_en":"Cabinetmaker",
+    "src":"assets/puzzles/personnages/metier_177.png",
+    "description":"L’ébéniste conçoit et fabrique des meubles raffinés en bois.",
+    "description_ar":"صانع الخزائن يصمم ويصنع أثاثًا فاخرًا من الخشب.",
+    "description_en":"The cabinetmaker designs and makes fine wooden furniture."
+  },
+  {
+    "id":178,
+    "title":"Plombier",
+    "title_ar":"سباك",
+    "title_en":"Plumber",
+    "src":"assets/puzzles/personnages/metier_178.png",
+    "description":"Le plombier installe et répare les tuyauteries et systèmes de plomberie.",
+    "description_ar":"السباك يركب ويصلح الأنابيب وأنظمة السباكة.",
+    "description_en":"The plumber installs and repairs pipes and plumbing systems."
+  },
+  {
+    "id":179,
+    "title":"Électricien",
+    "title_ar":"كهربائي",
+    "title_en":"Electrician",
+    "src":"assets/puzzles/personnages/metier_179.png",
+    "description":"L’électricien installe et entretient les systèmes électriques.",
+    "description_ar":"الكهربائي يركب ويصون الأنظمة الكهربائية.",
+    "description_en":"The electrician installs and maintains electrical systems."
+  },
+  {
+    "id":180,
+    "title":"Mécanicien",
+    "title_ar":"ميكانيكي",
+    "title_en":"Mechanic",
+    "src":"assets/puzzles/personnages/metier_180.png",
+    "description":"Le mécanicien répare et entretient les véhicules et machines.",
+    "description_ar":"الميكانيكي يصلح ويصون المركبات والآلات.",
+    "description_en":"The mechanic repairs and maintains vehicles and machines."
+  },
+  {
+    "id":181,
+    "title":"Chauffagiste",
+    "title_ar":"فني تدفئة",
+    "title_en":"Heating Technician",
+    "src":"assets/puzzles/personnages/metier_181.png",
+    "description":"Le chauffagiste installe et entretient les systèmes de chauffage et climatisation.",
+    "description_ar":"فني التدفئة يركب ويصون أنظمة التدفئة والتكييف.",
+    "description_en":"The heating technician installs and maintains heating and air conditioning systems."
+  },
+  {
+    "id":182,
+    "title":"Peintre en bâtiment",
+    "title_ar":"دهان",
+    "title_en":"Painter",
+    "src":"assets/puzzles/personnages/metier_182.png",
+    "description":"Le peintre en bâtiment applique de la peinture sur les murs, plafonds et façades.",
+    "description_ar":"الدهان يضع الطلاء على الجدران والأسقف والواجهات.",
+    "description_en":"The painter applies paint on walls, ceilings, and facades."
+  },
+  {
+    "id":183,
+    "title":"Maçon",
+    "title_ar":"بناء",
+    "title_en":"Mason",
+    "src":"assets/puzzles/personnages/metier_183.png",
+    "description":"Le maçon construit et répare des murs, bâtiments et structures en pierre ou brique.",
+    "description_ar":"البناء يبني ويصلح الجدران والمباني والهياكل من الحجر أو الطوب.",
+    "description_en":"The mason builds and repairs walls, buildings, and structures with stone or brick."
+  },
+  {
+    "id":184,
+    "title":"Couvreur",
+    "title_ar":"سقف",
+    "title_en":"Roofer",
+    "src":"assets/puzzles/personnages/metier_184.png",
+    "description":"Le couvreur installe et répare les toitures des bâtiments.",
+    "description_ar":"عامل السقف يركب ويصلح أسطح المباني.",
+    "description_en":"The roofer installs and repairs building roofs."
+  },
+  {
+    "id":185,
+    "title":"Menuisier-agenceur",
+    "title_ar":"نجار داخلي",
+    "title_en":"Interior Carpenter",
+    "src":"assets/puzzles/personnages/metier_185.png",
+    "description":"Le menuisier-agenceur conçoit et installe des aménagements intérieurs.",
+    "description_ar":"النجار الداخلي يصمم ويركب التجهيزات الداخلية.",
+    "description_en":"The interior carpenter designs and installs interior fittings."
+  },
+  {
+    "id":186,
+    "title":"Serrurier",
+    "title_ar":"صانع الأقفال",
+    "title_en":"Locksmith",
+    "src":"assets/puzzles/personnages/metier_186.png",
+    "description":"Le serrurier fabrique, installe et répare des serrures et systèmes de sécurité.",
+    "description_ar":"صانع الأقفال يصنع ويركب ويصلح الأقفال وأنظمة الأمان.",
+    "description_en":"The locksmith makes, installs, and repairs locks and security systems."
+  },
+  {
+    "id":187,
+    "title":"Charpentier",
+    "title_ar":"نجار خشب",
+    "title_en":"Woodworker",
+    "src":"assets/puzzles/personnages/metier_187.png",
+    "description":"Le charpentier construit des structures en bois, charpentes et meubles.",
+    "description_ar":"النجار يصنع هياكل خشبية وسقوف وأثاث.",
+    "description_en":"The woodworker builds wooden structures, frameworks, and furniture."
+  },
+  {
+    "id":188,
+    "title":"Architecte",
+    "title_ar":"مهندس معماري",
+    "title_en":"Architect",
+    "src":"assets/puzzles/personnages/metier_188.png",
+    "description":"L’architecte conçoit les plans et structures de bâtiments et espaces urbains.",
+    "description_ar":"المهندس المعماري يصمم مخططات المباني والمساحات الحضرية.",
+    "description_en":"The architect designs plans and structures for buildings and urban spaces."
+  },
+  {
+    "id":189,
+    "title":"Ingénieur",
+    "title_ar":"مهندس",
+    "title_en":"Engineer",
+    "src":"assets/puzzles/personnages/metier_189.png",
+    "description":"L’ingénieur conçoit, développe et supervise des projets techniques et industriels.",
+    "description_ar":"المهندس يصمم ويطور ويشرف على المشاريع التقنية والصناعية.",
+    "description_en":"The engineer designs, develops, and supervises technical and industrial projects."
+  },
+  {
+    "id":190,
+    "title":"Technicien",
+    "title_ar":"فني",
+    "title_en":"Technician",
+    "src":"assets/puzzles/personnages/metier_190.png",
+    "description":"Le technicien exécute et maintient des systèmes techniques ou industriels.",
+    "description_ar":"الفني ينفذ ويصون الأنظمة التقنية أو الصناعية.",
+    "description_en":"The technician executes and maintains technical or industrial systems."
+  },
+  {
+    "id":191,
+    "title":"Pilote de ligne",
+    "title_ar":"طيار خطوط جوية",
+    "title_en":"Airline Pilot",
+    "src":"assets/puzzles/personnages/metier_191.png",
+    "description":"Le pilote de ligne transporte des passagers ou du fret à bord d’avions commerciaux.",
+    "description_ar":"طيار الخطوط الجوية ينقل الركاب أو البضائع على متن الطائرات التجارية.",
+    "description_en":"The airline pilot transports passengers or cargo aboard commercial aircraft."
+  },
+  {
+    "id":192,
+    "title":"Contrôleur aérien",
+    "title_ar":"مراقب جوي",
+    "title_en":"Air Traffic Controller",
+    "src":"assets/puzzles/personnages/metier_192.png",
+    "description":"Le contrôleur aérien coordonne la circulation des avions pour garantir la sécurité.",
+    "description_ar":"المراقب الجوي ينسق حركة الطائرات لضمان السلامة.",
+    "description_en":"The air traffic controller coordinates aircraft movement to ensure safety."
+  },
+  {
+    "id":193,
+    "title":"Marin-pêcheur",
+    "title_ar":"صياد بحري",
+    "title_en":"Seaman Fisherman",
+    "src":"assets/puzzles/personnages/metier_193.png",
+    "description":"Le marin-pêcheur navigue et pêche en mer pour produire du poisson et fruits de mer.",
+    "description_ar":"الصياد البحري يبحر ويصطاد في البحر لإنتاج الأسماك والمأكولات البحرية.",
+    "description_en":"The seaman fisherman sails and fishes at sea to provide fish and seafood."
+  },
+  {
+    "id":194,
+    "title":"Capitaine de navire",
+    "title_ar":"قبطان سفينة",
+    "title_en":"Ship Captain",
+    "src":"assets/puzzles/personnages/metier_194.png",
+    "description":"Le capitaine dirige le navire et assure la sécurité de l’équipage et des passagers.",
+    "description_ar":"القبطان يقود السفينة ويضمن سلامة الطاقم والركاب.",
+    "description_en":"The ship captain leads the ship and ensures the safety of crew and passengers."
+  },
+  {
+    "id":195,
+    "title":"Guide touristique",
+    "title_ar":"مرشد سياحي",
+    "title_en":"Tour Guide",
+    "src":"assets/puzzles/personnages/metier_195.png",
+    "description":"Le guide touristique accompagne les visiteurs et explique les lieux et monuments.",
+    "description_ar":"المرشد السياحي يرافق الزوار ويشرح المواقع والمعالم.",
+    "description_en":"The tour guide accompanies visitors and explains sites and landmarks."
+  },
+  {
+    "id":196,
+    "title":"Traducteur",
+    "title_ar":"مترجم",
+    "title_en":"Translator",
+    "src":"assets/puzzles/personnages/metier_196.png",
+    "description":"Le traducteur convertit des textes ou paroles d’une langue à une autre.",
+    "description_ar":"المترجم يحول النصوص أو الكلام من لغة إلى أخرى.",
+    "description_en":"The translator converts texts or speech from one language to another."
+  },
+  {
+    "id":197,
+    "title":"Interprète",
+    "title_ar":"مترجم فوري",
+    "title_en":"Interpreter",
+    "src":"assets/puzzles/personnages/metier_197.png",
+    "description":"L’interprète traduit oralement en temps réel pour des conférences ou réunions.",
+    "description_ar":"المترجم الفوري يترجم شفويًا في الوقت الفعلي للمؤتمرات أو الاجتماعات.",
+    "description_en":"The interpreter translates orally in real time for conferences or meetings."
+  },
+  {
+    "id":198,
+    "title":"Journaliste",
+    "title_ar":"صحفي",
+    "title_en":"Journalist",
+    "src":"assets/puzzles/personnages/metier_198.png",
+    "description":"Le journaliste collecte et rapporte des informations pour les médias.",
+    "description_ar":"الصحفي يجمع وينقل المعلومات لوسائل الإعلام.",
+    "description_en":"The journalist collects and reports information for the media."
+  },
+  {
+    "id":199,
+    "title":"Écrivain",
+    "title_ar":"كاتب",
+    "title_en":"Writer",
+    "src":"assets/puzzles/personnages/metier_199.png",
+    "description":"L’écrivain crée des livres, articles ou contenus écrits.",
+    "description_ar":"الكاتب ينشئ كتبًا أو مقالات أو محتوى مكتوب.",
+    "description_en":"The writer creates books, articles, or written content."
+  },
+  {
+    "id":200,
+    "title":"Photographe",
+    "title_ar":"مصوّر",
+    "title_en":"Photographer",
+    "src":"assets/puzzles/personnages/metier_200.png",
+    "description":"Le photographe capture des images pour des projets artistiques, publicitaires ou personnels.",
+    "description_ar":"المصور يلتقط الصور لمشاريع فنية أو إعلانية أو شخصية.",
+    "description_en":"The photographer captures images for artistic, advertising, or personal projects."
+  }
+]
+

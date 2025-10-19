@@ -1,0 +1,1782 @@
+[
+  {
+    "id": 1,
+    "title": "Lion",
+    "title_ar": "أسد",
+    "title_en": "Lion",
+    "src": "assets/puzzles/1/lion.png",
+    "description_fr": "Le lion est un grand félin surnommé le roi de la savane. Il vit en groupe appelé troupeau et passe beaucoup de temps à se reposer sous les arbres. Les mâles ont une grande crinière, tandis que les femelles chassent pour nourrir la famille. Il rugit très fort pour montrer sa puissance.",
+    "description_ar": "الأسد هو حيوان ضخم يُلقب بملك الغابة. يعيش في جماعات تُسمى الزمرة ويقضي الكثير من الوقت في الراحة تحت الأشجار. للذكور عرف كبير بينما الإناث تصطاد لإطعام العائلة. زئيره قوي جدًا ويُظهر به قوته.",
+    "description_en": "The lion is a large cat known as the king of the savannah. It lives in groups called prides and spends much time resting under trees. Males have big manes, while females hunt for the family. Its loud roar shows its power."
+  },
+  {
+    "id": 2,
+    "title": "Éléphant",
+    "title_ar": "فيل",
+    "title_en": "Elephant",
+    "src": "assets/puzzles/1/elephant.png",
+    "description_fr": "L’éléphant est le plus grand animal terrestre. Il utilise sa trompe pour attraper de la nourriture, boire de l’eau et se laver. Il aime vivre en groupe et protéger ses petits. Les éléphants sont très intelligents et ont une excellente mémoire.",
+    "description_ar": "الفيل هو أكبر حيوان يعيش على اليابسة. يستخدم خرطومه لالتقاط الطعام وشرب الماء والاستحمام. يحب العيش في مجموعات ويحمي صغاره جيدًا. الأفيال ذكية جدًا ولها ذاكرة قوية.",
+    "description_en": "The elephant is the largest land animal. It uses its trunk to grab food, drink water, and wash itself. Elephants live in groups and protect their young. They are very smart and have a great memory."
+  },
+  {
+    "id": 3,
+    "title": "Girafe",
+    "title_ar": "زرافة",
+    "title_en": "Giraffe",
+    "src": "assets/puzzles/1/girafe.png",
+    "description_fr": "La girafe est l’animal le plus grand du monde. Grâce à son long cou, elle peut manger les feuilles tout en haut des arbres. Elle a des taches uniques sur sa peau, comme des empreintes digitales. Les girafes sont calmes et vivent en petits groupes.",
+    "description_ar": "الزرافة هي أطول حيوان في العالم. بفضل عنقها الطويل، يمكنها أكل أوراق الأشجار العالية. لديها بقع مميزة على جلدها مثل بصمات الأصابع. الزرافات هادئة وتعيش في مجموعات صغيرة.",
+    "description_en": "The giraffe is the tallest animal in the world. Its long neck helps it reach leaves high in the trees. Its spots are unique, like fingerprints. Giraffes are gentle and live in small groups."
+  },
+  {
+    "id": 4,
+    "title": "Tigre",
+    "title_ar": "نمر",
+    "title_en": "Tiger",
+    "src": "assets/puzzles/1/tigre.png",
+    "description_fr": "Le tigre est un grand félin à fourrure orange avec des rayures noires. C’est un excellent chasseur et il aime se déplacer seul. Il vit dans les forêts et aime nager, contrairement à beaucoup d’autres chats.",
+    "description_ar": "النمر حيوان كبير ذو فرو برتقالي مخطط بالأسود. هو صياد ماهر ويحب العيش بمفرده. يعيش في الغابات ويحب السباحة، على عكس معظم القطط.",
+    "description_en": "The tiger is a big cat with orange fur and black stripes. It is a great hunter and prefers to live alone. It lives in forests and loves swimming, unlike most cats."
+  },
+  {
+    "id": 5,
+    "title": "Zèbre",
+    "title_ar": "حمار وحشي",
+    "title_en": "Zebra",
+    "src": "assets/puzzles/1/zebre.png",
+    "description_fr": "Le zèbre est un animal africain connu pour ses rayures noires et blanches. Chaque zèbre a un motif unique. Il vit en troupeaux dans la savane et mange de l’herbe. Ses rayures l’aident à se protéger des prédateurs.",
+    "description_ar": "الحمار الوحشي حيوان إفريقي معروف بخطوطه السوداء والبيضاء. كل حمار وحشي له نمط خاص. يعيش في السافانا ويأكل العشب. تساعده الخطوط على التمويه من الحيوانات المفترسة.",
+    "description_en": "The zebra is an African animal known for its black and white stripes. Each zebra has a unique pattern. It lives in herds in the savannah and eats grass. Its stripes help it hide from predators."
+  },
+  {
+    "id": 6,
+    "title": "Panthère",
+    "title_ar": "فهد",
+    "title_en": "Panther",
+    "src": "assets/puzzles/1/panthere.png",
+    "description_fr": "La panthère est un félin élégant à la démarche silencieuse. Elle chasse la nuit et se cache dans les arbres. Certaines panthères ont une fourrure noire brillante, ce qui les rend mystérieuses.",
+    "description_ar": "الفهد حيوان أنيق يسير بصمت. يصطاد ليلاً ويختبئ بين الأشجار. بعض الفهود لها فرو أسود لامع يجعلها غامضة وجميلة.",
+    "description_en": "The panther is an elegant cat that moves silently. It hunts at night and hides in trees. Some panthers have shiny black fur, which makes them mysterious and beautiful."
+  },
+  {
+    "id": 7,
+    "title": "Guépard",
+    "title_ar": "فهد سريع",
+    "title_en": "Cheetah",
+    "src": "assets/puzzles/1/guepard.png",
+    "description_fr": "Le guépard est l’animal le plus rapide du monde. Il peut courir jusqu’à 110 km/h ! Son corps léger et ses longues pattes l’aident à attraper ses proies dans la savane.",
+    "description_ar": "الفهد السريع هو أسرع حيوان في العالم. يمكنه الجري بسرعة تصل إلى 110 كيلومتر في الساعة! جسمه الخفيف وأرجله الطويلة تساعده على اصطياد فريسته.",
+    "description_en": "The cheetah is the fastest animal in the world. It can run up to 110 km/h! Its light body and long legs help it catch prey in the savannah."
+  },
+  {
+    "id": 8,
+    "title": "Léopard",
+    "title_ar": "نمر مرقط",
+    "title_en": "Leopard",
+    "src": "assets/puzzles/1/leopard.png",
+    "description_fr": "Le léopard est un félin agile et fort. Il grimpe facilement aux arbres et cache souvent sa nourriture dans les branches. Ses taches dorées le rendent magnifique.",
+    "description_ar": "النمر المرقط حيوان قوي ورشيق. يتسلق الأشجار بسهولة وغالباً ما يخبئ طعامه هناك. جلده المنقط يجعله جميلاً جداً.",
+    "description_en": "The leopard is a strong and agile cat. It climbs trees easily and often hides its food there. Its golden spots make it very beautiful."
+  },
+  {
+    "id": 9,
+    "title": "Ours brun",
+    "title_ar": "دب بني",
+    "title_en": "Brown Bear",
+    "src": "assets/puzzles/1/ours.png",
+    "description_fr": "L’ours brun vit dans les forêts et les montagnes. Il aime manger du miel, des poissons et des baies. En hiver, il hiberne dans sa tanière pour se reposer.",
+    "description_ar": "الدب البني يعيش في الغابات والجبال. يحب أكل العسل والأسماك والتوت. في الشتاء يدخل في سبات طويل ليرتاح.",
+    "description_en": "The brown bear lives in forests and mountains. It loves to eat honey, fish, and berries. In winter, it hibernates in its den to rest."
+  },
+  {
+    "id": 10,
+    "title": "Ours polaire",
+    "title_ar": "الدب القطبي",
+    "title_en": "Polar Bear",
+    "src": "assets/puzzles/1/ours_polaire.png",
+    "description_fr": "L’ours polaire vit dans les régions très froides du pôle Nord. Il a une épaisse fourrure blanche et une grande couche de graisse pour se protéger du froid. Il nage très bien et chasse les phoques.",
+    "description_ar": "الدب القطبي يعيش في المناطق الباردة جداً في القطب الشمالي. له فرو أبيض كثيف وطبقة دهنية تحميه من البرد. يسبح ببراعة ويصطاد الفقمات.",
+    "description_en": "The polar bear lives in very cold regions near the North Pole. It has thick white fur and a layer of fat to stay warm. It is a great swimmer and hunts seals."
+  },
+  {
+    "id": 11,
+    "title": "Koala",
+    "title_ar": "كوالا",
+    "title_en": "Koala",
+    "src": "assets/puzzles/1/koala.png",
+    "description_fr": "Le koala dort presque toute la journée dans les arbres. Il mange des feuilles d’eucalyptus et adore grimper.",
+    "description_ar": "الكوالا ينام تقريبًا طوال اليوم على الأشجار. يأكل أوراق الأوكالبتوس ويحب التسلق.",
+    "description_en": "The koala sleeps almost all day in the trees. It eats eucalyptus leaves and loves to climb."
+  },
+  {
+    "id": 12,
+    "title": "Panda",
+    "title_ar": "باندا",
+    "title_en": "Panda",
+    "src": "assets/puzzles/1/panda.png",
+    "description_fr": "Le panda mange surtout du bambou. Il est calme, doux et aime se reposer dans la forêt.",
+    "description_ar": "الباندا يأكل بشكل أساسي الخيزران. إنه هادئ ولطيف ويحب الراحة في الغابة.",
+    "description_en": "The panda mainly eats bamboo. It is calm, gentle, and likes to rest in the forest."
+  },
+  {
+    "id": 13,
+    "title": "Loup",
+    "title_ar": "ذئب",
+    "title_en": "Wolf",
+    "src": "assets/puzzles/1/loup.png",
+    "description_fr": "Le loup vit en groupe appelé meute. Il chasse et protège sa famille dans la forêt.",
+    "description_ar": "الذئب يعيش في مجموعة تسمى قطيع. يصطاد ويحمي عائلته في الغابة.",
+    "description_en": "The wolf lives in a group called a pack. It hunts and protects its family in the forest."
+  },
+  {
+    "id": 14,
+    "title": "Renard",
+    "title_ar": "ثعلب",
+    "title_en": "Fox",
+    "src": "assets/puzzles/1/renard.png",
+    "description_fr": "Le renard est rusé et rapide. Il aime chercher de la nourriture la nuit et se cache le jour.",
+    "description_ar": "الثعلب ماكر وسريع. يحب البحث عن الطعام في الليل ويختبئ في النهار.",
+    "description_en": "The fox is clever and fast. It likes to look for food at night and hides during the day."
+  },
+  {
+    "id": 15,
+    "title": "Fennec",
+    "title_ar": "ثعلب الصحراء",
+    "title_en": "Fennec",
+    "src": "assets/puzzles/1/fennec.png",
+    "description_fr": "Le fennec vit dans le désert. Il a de grandes oreilles pour entendre les sons et se rafraîchir.",
+    "description_ar": "الفنك يعيش في الصحراء. لديه آذان كبيرة ليسمع الأصوات ويتبرد.",
+    "description_en": "The fennec lives in the desert. It has big ears to hear sounds and stay cool."
+  },
+  {
+    "id": 16,
+    "title": "Chacal",
+    "title_ar": "ابن آوى",
+    "title_en": "Jackal",
+    "src": "assets/puzzles/1/chacal.png",
+    "description_fr": "Le chacal aime vivre près des forêts ou des déserts. Il court vite et trouve sa nourriture la nuit.",
+    "description_ar": "ابن آوى يحب العيش بالقرب من الغابات أو الصحارى. يجري بسرعة ويبحث عن طعامه في الليل.",
+    "description_en": "The jackal likes to live near forests or deserts. It runs fast and looks for food at night."
+  },
+  {
+    "id": 17,
+    "title": "Cerf",
+    "title_ar": "غزال",
+    "title_en": "Deer",
+    "src": "assets/puzzles/1/cerf.png",
+    "description_fr": "Le cerf a de grands bois sur sa tête. Il aime courir dans la forêt et manger de l’herbe.",
+    "description_ar": "الغزال لديه قرون كبيرة على رأسه. يحب الجري في الغابة وأكل العشب.",
+    "description_en": "The deer has big antlers on its head. It likes to run in the forest and eat grass."
+  },
+  {
+    "id": 18,
+    "title": "Renne",
+    "title_ar": "الرنّة",
+    "title_en": "Reindeer",
+    "src": "assets/puzzles/1/renne.png",
+    "description_fr": "Le renne vit dans les pays froids. Il marche dans la neige et tire parfois le traîneau du Père Noël.",
+    "description_ar": "الرنّة يعيش في البلدان الباردة. يمشي في الثلج وأحيانًا يجر زلاجة بابا نويل.",
+    "description_en": "The reindeer lives in cold countries. It walks in the snow and sometimes pulls Santa’s sleigh."
+  },
+  {
+    "id": 19,
+    "title": "Sanglier",
+    "title_ar": "خنزير بري",
+    "title_en": "Wild Boar",
+    "src": "assets/puzzles/1/sanglier.png",
+    "description_fr": "Le sanglier aime la forêt. Il fouille le sol avec son nez pour trouver de la nourriture.",
+    "description_ar": "الخنزير البري يحب الغابة. يحفر الأرض بأنفه ليجد الطعام.",
+    "description_en": "The wild boar loves the forest. It digs the ground with its nose to find food."
+  },
+  {
+    "id": 20,
+    "title": "Bison",
+    "title_ar": "بيسون",
+    "title_en": "Bison",
+    "src": "assets/puzzles/1/bison.png",
+    "description_fr": "Le bison est très fort et vit dans les plaines. Il mange de l’herbe et vit en groupe.",
+    "description_ar": "البيسون قوي جدًا ويعيش في السهول. يأكل العشب ويعيش في مجموعة.",
+    "description_en": "The bison is very strong and lives in the plains. It eats grass and lives in a group."
+  },
+  {
+    "id": 21,
+    "title": "Hippopotame",
+    "title_ar": "فرس النهر",
+    "title_en": "Hippopotamus",
+    "src": "assets/puzzles/1/hippopotame.png",
+    "description_fr": "L’hippopotame vit près de l’eau. Il aime se baigner pour rester au frais toute la journée.",
+    "description_ar": "فرس النهر يعيش بالقرب من الماء. يحب السباحة ليبقى بارداً طوال اليوم.",
+    "description_en": "The hippopotamus lives near water. It loves to swim to stay cool all day."
+  },
+  {
+    "id": 22,
+    "title": "Rhinocéros",
+    "title_ar": "وحيد القرن",
+    "title_en": "Rhinoceros",
+    "src": "assets/puzzles/1/rhinoceros.png",
+    "description_fr": "Le rhinocéros est grand et fort. Il a une grande corne et aime marcher près des rivières.",
+    "description_ar": "وحيد القرن كبير وقوي. لديه قرن كبير ويحب المشي بالقرب من الأنهار.",
+    "description_en": "The rhinoceros is big and strong. It has a large horn and likes to walk near rivers."
+  },
+  {
+    "id": 23,
+    "title": "Crocodile",
+    "title_ar": "تمساح",
+    "title_en": "Crocodile",
+    "src": "assets/puzzles/1/crocodile.png",
+    "description_fr": "Le crocodile vit dans l’eau chaude. Il nage vite et attend sa proie sans bouger.",
+    "description_ar": "التمساح يعيش في المياه الدافئة. يسبح بسرعة وينتظر فريسته دون حركة.",
+    "description_en": "The crocodile lives in warm water. It swims fast and waits for its prey without moving."
+  },
+  {
+    "id": 24,
+    "title": "Alligator",
+    "title_ar": "التمساح الأمريكي",
+    "title_en": "Alligator",
+    "src": "assets/puzzles/1/alligator.png",
+    "description_fr": "L’alligator ressemble au crocodile. Il vit surtout dans les marais et les rivières d’Amérique.",
+    "description_ar": "يشبه التمساح الأمريكي التمساح. يعيش في المستنقعات والأنهار في أمريكا.",
+    "description_en": "The alligator looks like a crocodile. It lives mainly in the swamps and rivers of America."
+  },
+  {
+    "id": 25,
+    "title": "Serpent",
+    "title_ar": "ثعبان",
+    "title_en": "Snake",
+    "src": "assets/puzzles/1/serpent.png",
+    "description_fr": "Le serpent rampe sur le sol. Certains sont gentils et d’autres peuvent être dangereux.",
+    "description_ar": "الثعبان يزحف على الأرض. بعضهم لطيف والبعض الآخر قد يكون خطيرًا.",
+    "description_en": "The snake crawls on the ground. Some are friendly and others can be dangerous."
+  },
+  {
+    "id": 26,
+    "title": "Cobra",
+    "title_ar": "كوبرا",
+    "title_en": "Cobra",
+    "src": "assets/puzzles/1/cobra.png",
+    "description_fr": "Le cobra a un long cou qu’il déploie quand il a peur. Il vit dans les endroits chauds.",
+    "description_ar": "الكوبرا لديها عنق طويل تفتحه عندما تخاف. تعيش في الأماكن الحارة.",
+    "description_en": "The cobra has a long neck that it opens when scared. It lives in warm places."
+  },
+  {
+    "id": 27,
+    "title": "Tortue",
+    "title_ar": "سلحفاة",
+    "title_en": "Turtle",
+    "src": "assets/puzzles/1/tortue.png",
+    "description_fr": "La tortue a une carapace dure. Elle marche lentement et vit longtemps.",
+    "description_ar": "السلحفاة لها صدفة صلبة. تمشي ببطء وتعيش لفترة طويلة.",
+    "description_en": "The turtle has a hard shell. It walks slowly and lives for a long time."
+  },
+  {
+    "id": 28,
+    "title": "Lézard",
+    "title_ar": "سحلية",
+    "title_en": "Lizard",
+    "src": "assets/puzzles/1/lezard.png",
+    "description_fr": "Le lézard aime le soleil. Il grimpe sur les rochers et peut bouger très vite.",
+    "description_ar": "السحلية تحب الشمس. تتسلق الصخور ويمكن أن تتحرك بسرعة كبيرة.",
+    "description_en": "The lizard loves the sun. It climbs on rocks and can move very fast."
+  },
+  {
+    "id": 29,
+    "title": "Caméléon",
+    "title_ar": "حرباء",
+    "title_en": "Chameleon",
+    "src": "assets/puzzles/1/cameleon.png",
+    "description_fr": "Le caméléon change de couleur pour se cacher. Il a une longue langue pour attraper les insectes.",
+    "description_ar": "الحرباء تغير لونها لتختبئ. لديها لسان طويل لاصطياد الحشرات.",
+    "description_en": "The chameleon changes color to hide. It has a long tongue to catch insects."
+  },
+  {
+    "id": 30,
+    "title": "Chien",
+    "title_ar": "كلب",
+    "title_en": "Dog",
+    "src": "assets/puzzles/1/chien.png",
+    "description_fr": "Le chien est le meilleur ami de l’homme. Il aime jouer, courir et protéger sa maison.",
+    "description_ar": "الكلب هو أفضل صديق للإنسان. يحب اللعب والجري وحماية منزله.",
+    "description_en": "The dog is man’s best friend. It loves to play, run, and protect its home."
+  },
+  {
+    "id": 31,
+    "title": "Chat",
+    "title_ar": "قط",
+    "title_en": "Cat",
+    "src": "assets/puzzles/1/chat.png",
+    "description_fr": "Le chat aime dormir et jouer. Il ronronne quand il est content et adore être caressé.",
+    "description_ar": "القط يحب النوم واللعب. يصدر صوت خرخرة عندما يكون سعيدًا ويحب أن يُداعَب.",
+    "description_en": "The cat loves to sleep and play. It purrs when happy and loves to be petted."
+  },
+  {
+    "id": 32,
+    "title": "Cheval",
+    "title_ar": "حصان",
+    "title_en": "Horse",
+    "src": "assets/puzzles/1/cheval.png",
+    "description_fr": "Le cheval court très vite. Il aide les humains à se déplacer et aime vivre dans les prés.",
+    "description_ar": "الحصان يجري بسرعة كبيرة. يساعد الإنسان على التنقل ويحب العيش في المراعي.",
+    "description_en": "The horse runs very fast. It helps people move around and loves living in fields."
+  },
+  {
+    "id": 33,
+    "title": "Vache",
+    "title_ar": "بقرة",
+    "title_en": "Cow",
+    "src": "assets/puzzles/1/vache.png",
+    "description_fr": "La vache donne du lait. Elle aime manger de l’herbe et vivre paisiblement dans la ferme.",
+    "description_ar": "البقرة تعطي الحليب. تحب أكل العشب والعيش بهدوء في المزرعة.",
+    "description_en": "The cow gives milk. It loves eating grass and living peacefully on the farm."
+  },
+  {
+    "id": 34,
+    "title": "Mouton",
+    "title_ar": "خروف",
+    "title_en": "Sheep",
+    "src": "assets/puzzles/1/mouton.png",
+    "description_fr": "Le mouton a une laine douce. Il vit en troupeau et broute l’herbe toute la journée.",
+    "description_ar": "الخروف لديه صوف ناعم. يعيش في قطيع ويرعى العشب طوال اليوم.",
+    "description_en": "The sheep has soft wool. It lives in a flock and grazes all day."
+  },
+  {
+    "id": 35,
+    "title": "Chèvre",
+    "title_ar": "ماعز",
+    "title_en": "Goat",
+    "src": "assets/puzzles/1/chevre.png",
+    "description_fr": "La chèvre aime grimper sur les rochers. Elle donne du lait et mange des plantes.",
+    "description_ar": "الماعز يحب التسلق على الصخور. يعطي الحليب ويأكل النباتات.",
+    "description_en": "The goat loves climbing on rocks. It gives milk and eats plants."
+  },
+  {
+    "id": 36,
+    "title": "Cochon",
+    "title_ar": "خنزير",
+    "title_en": "Pig",
+    "src": "assets/puzzles/1/cochon.png",
+    "description_fr": "Le cochon aime se rouler dans la boue pour se rafraîchir. Il est curieux et intelligent.",
+    "description_ar": "الخنزير يحب التدحرج في الطين ليبرد. إنه فضولي وذكي.",
+    "description_en": "The pig loves rolling in the mud to cool off. It is curious and smart."
+  },
+  {
+    "id": 37,
+    "title": "Poule",
+    "title_ar": "دجاجة",
+    "title_en": "Hen",
+    "src": "assets/puzzles/1/poule.png",
+    "description_fr": "La poule pond des œufs. Elle picore le sol à la recherche de graines.",
+    "description_ar": "الدجاجة تضع البيض. تنقر الأرض بحثًا عن الحبوب.",
+    "description_en": "The hen lays eggs. It pecks the ground looking for seeds."
+  },
+  {
+    "id": 38,
+    "title": "Dinde",
+    "title_ar": "ديك رومي",
+    "title_en": "Turkey",
+    "src": "assets/puzzles/1/dinde.png",
+    "description_fr": "La dinde est un grand oiseau de la ferme. Elle aime marcher en groupe et faire 'glou glou'.",
+    "description_ar": "الديك الرومي طائر كبير من المزرعة. يحب المشي في مجموعة ويصدر صوت 'غلو غلو'.",
+    "description_en": "The turkey is a big farm bird. It likes walking in groups and saying 'gobble gobble'."
+  },
+  {
+    "id": 39,
+    "title": "Canard",
+    "title_ar": "بط",
+    "title_en": "Duck",
+    "src": "assets/puzzles/1/canard.png",
+    "description_fr": "Le canard nage dans l’eau et dit 'coin coin'. Il aime les étangs et les rivières.",
+    "description_ar": "البط يسبح في الماء ويقول 'كواك كواك'. يحب البرك والأنهار.",
+    "description_en": "The duck swims in the water and says 'quack quack'. It loves ponds and rivers."
+  },
+  {
+    "id": 40,
+    "title": "Oie",
+    "title_ar": "إوزة",
+    "title_en": "Goose",
+    "src": "assets/puzzles/1/oie.png",
+    "description_fr": "L’oie protège sa famille et fait beaucoup de bruit pour avertir du danger.",
+    "description_ar": "الإوزة تحمي عائلتها وتصدر الكثير من الأصوات لتحذر من الخطر.",
+    "description_en": "The goose protects its family and makes noise to warn of danger."
+  },
+  {
+    "id": 41,
+    "title": "Perroquet",
+    "title_ar": "ببغاء",
+    "title_en": "Parrot",
+    "src": "assets/puzzles/1/perroquet.png",
+    "description_fr": "Le perroquet aime parler et répéter les mots. Il a des plumes colorées et joyeuses.",
+    "description_ar": "الببغاء يحب التحدث وتكرار الكلمات. لديه ريش ملون وجميل.",
+    "description_en": "The parrot loves to talk and repeat words. It has colorful and happy feathers."
+  },
+  {
+    "id": 42,
+    "title": "Aigle",
+    "title_ar": "نسر",
+    "title_en": "Eagle",
+    "src": "assets/puzzles/1/aigle.png",
+    "description_fr": "L’aigle vole haut dans le ciel. Il voit très loin grâce à sa vue puissante.",
+    "description_ar": "النسر يطير عالياً في السماء. يرى بعيدًا جدًا بفضل بصره القوي.",
+    "description_en": "The eagle flies high in the sky. It can see very far with its strong eyesight."
+  },
+  {
+    "id": 43,
+    "title": "Hibou",
+    "title_ar": "بومة",
+    "title_en": "Owl",
+    "src": "assets/puzzles/1/hibou.png",
+    "description_fr": "Le hibou sort la nuit. Il a de grands yeux pour bien voir dans le noir.",
+    "description_ar": "البومة تخرج في الليل. لديها عيون كبيرة لترى جيدًا في الظلام.",
+    "description_en": "The owl comes out at night. It has big eyes to see well in the dark."
+  },
+  {
+    "id": 44,
+    "title": "Corbeau",
+    "title_ar": "غراب",
+    "title_en": "Crow",
+    "src": "assets/puzzles/1/corbeau.png",
+    "description_fr": "Le corbeau est noir et très malin. Il apprend vite et trouve toujours de la nourriture.",
+    "description_ar": "الغراب أسود وذكي جدًا. يتعلم بسرعة ويجد دائمًا طعامًا.",
+    "description_en": "The crow is black and very clever. It learns quickly and always finds food."
+  },
+  {
+    "id": 45,
+    "title": "Flamant rose",
+    "title_ar": "فلامنغو",
+    "title_en": "Flamingo",
+    "src": "assets/puzzles/1/flamant.png",
+    "description_fr": "Le flamant rose est grand et élégant. Il reste souvent sur une seule patte.",
+    "description_ar": "الفلامنغو طويل وأنيق. يقف غالبًا على ساق واحدة.",
+    "description_en": "The flamingo is tall and elegant. It often stands on one leg."
+  },
+  {
+    "id": 49,
+    "title": "Baleine",
+    "title_ar": "حوت",
+    "title_en": "Whale",
+    "src": "assets/puzzles/1/baleine.png",
+    "description_fr": "La baleine est le plus grand animal du monde. Elle vit dans l’océan et chante de beaux sons.",
+    "description_ar": "الحوت هو أكبر حيوان في العالم. يعيش في المحيط ويصدر أصواتًا جميلة.",
+    "description_en": "The whale is the biggest animal in the world. It lives in the ocean and sings beautiful sounds."
+  },
+  {
+    "id": 50,
+    "title": "Phoque",
+    "title_ar": "فقمة",
+    "title_en": "Seal",
+    "src": "assets/puzzles/1/phoque.png",
+    "description_fr": "Le phoque aime jouer dans l’eau froide. Il nage vite et se repose sur la glace.",
+    "description_ar": "الفقمة تحب اللعب في الماء البارد. تسبح بسرعة وتستريح على الجليد.",
+    "description_en": "The seal loves playing in cold water. It swims fast and rests on the ice."
+  },
+  {
+    "id": 52,
+    "title": "Raie",
+    "title_ar": "راي",
+    "title_en": "Ray",
+    "src": "assets/puzzles/1/raie.png",
+    "description_fr": "La raie glisse doucement dans la mer. Elle a une forme plate comme une aile.",
+    "description_ar": "الراي تنزلق برفق في البحر. لها شكل مسطح يشبه الجناح.",
+    "description_en": "The ray glides gently in the sea. It has a flat shape like a wing."
+  },
+  {
+    "id": 53,
+    "title": "Méduse",
+    "title_ar": "قنديل البحر",
+    "title_en": "Jellyfish",
+    "src": "assets/puzzles/1/meduse.png",
+    "description_fr": "La méduse flotte dans l’eau. Elle brille parfois la nuit et bouge avec les vagues.",
+    "description_ar": "قنديل البحر يطفو في الماء. يضيء أحيانًا في الليل ويتحرك مع الأمواج.",
+    "description_en": "The jellyfish floats in the water. It sometimes glows at night and moves with the waves."
+  },
+  {
+    "id": 54,
+    "title": "Hippocampe",
+    "title_ar": "فرس البحر",
+    "title_en": "Seahorse",
+    "src": "assets/puzzles/1/hippocampe.png",
+    "description_fr": "L’hippocampe a une forme de petit cheval. Il nage debout et s’accroche aux plantes marines.",
+    "description_ar": "فرس البحر له شكل حصان صغير. يسبح واقفًا ويتمسك بالنباتات البحرية.",
+    "description_en": "The seahorse looks like a tiny horse. It swims upright and holds onto sea plants."
+  },
+  {
+    "id": 55,
+    "title": "Pieuvre",
+    "title_ar": "أخطبوط",
+    "title_en": "Octopus",
+    "src": "assets/puzzles/1/pieuvre.png",
+    "description_fr": "La pieuvre a huit bras. Elle est très intelligente et peut changer de couleur.",
+    "description_ar": "الأخطبوط لديه ثمانية أذرع. إنه ذكي جدًا ويمكنه تغيير لونه.",
+    "description_en": "The octopus has eight arms. It is very smart and can change color."
+  },
+  {
+    "id": 56,
+    "title": "Crabe",
+    "title_ar": "سرطان البحر",
+    "title_en": "Crab",
+    "src": "assets/puzzles/1/crabe.png",
+    "description_fr": "Le crabe marche de côté. Il utilise ses pinces pour se défendre et attraper sa nourriture.",
+    "description_ar": "السرطان يمشي جانبياً. يستخدم مخالبه للدفاع عن نفسه والإمساك بطعامه.",
+    "description_en": "The crab walks sideways. It uses its claws to defend itself and catch food."
+  },
+  {
+    "id": 58,
+    "title": "Hamster",
+    "title_ar": "هامستر",
+    "title_en": "Hamster",
+    "src": "assets/puzzles/1/hamster.png",
+    "description_fr": "Le hamster est petit et mignon. Il aime courir dans sa roue et grignoter des graines.",
+    "description_ar": "الهامستر صغير ولطيف. يحب الجري في عجلته وأكل الحبوب.",
+    "description_en": "The hamster is small and cute. It loves running in its wheel and nibbling on seeds."
+  },
+  {
+    "id": 61,
+    "title": "Rat",
+    "title_ar": "جرذ",
+    "title_en": "Rat",
+    "src": "assets/puzzles/1/rat.png",
+    "description_fr": "Le rat est malin et curieux. Il aime explorer et chercher de la nourriture partout.",
+    "description_ar": "الجرذ ذكي وفضولي. يحب الاستكشاف والبحث عن الطعام في كل مكان.",
+    "description_en": "The rat is clever and curious. It loves exploring and looking for food everywhere."
+  },
+  {
+    "id": 62,
+    "title": "Marmotte",
+    "title_ar": "مرموط",
+    "title_en": "Marmot",
+    "src": "assets/puzzles/1/marmotte.png",
+    "description_fr": "La marmotte dort tout l’hiver. Elle se réveille au printemps pour profiter du soleil.",
+    "description_ar": "المرموط ينام طوال الشتاء. يستيقظ في الربيع ليستمتع بالشمس.",
+    "description_en": "The marmot sleeps all winter. It wakes up in spring to enjoy the sun."
+  },
+  {
+    "id": 63,
+    "title": "Écureuil",
+    "title_ar": "سنجاب",
+    "title_en": "Squirrel",
+    "src": "assets/puzzles/1/ecureuil.png",
+    "description_fr": "L’écureuil saute d’arbre en arbre. Il cache des noisettes pour l’hiver.",
+    "description_ar": "السنجاب يقفز من شجرة إلى أخرى. يخفي البندق لفصل الشتاء.",
+    "description_en": "The squirrel jumps from tree to tree. It hides nuts for the winter."
+  },
+  {
+    "id": 74,
+    "title": "Chameau",
+    "title_ar": "جمل",
+    "title_en": "Camel",
+    "src": "assets/puzzles/1/chameau.png",
+    "description_fr": "Le chameau vit dans le désert. Il peut rester longtemps sans boire et porte des charges lourdes.",
+    "description_ar": "الجمل يعيش في الصحراء. يمكنه البقاء طويلاً دون شرب ويحمل الأثقال.",
+    "description_en": "The camel lives in the desert. It can go a long time without water and carries heavy loads."
+  },
+  {
+    "id":76,
+    "title":"Chat sauvage",
+    "title_ar":"قط بري",
+    "title_en":"Wild Cat",
+    "description_fr":"C'est un Chat sauvage qui vit dans les forêts et chasse la nuit.",
+    "description_ar":"هذا قط بري يعيش في الغابات ويصطاد ليلاً.",
+    "description_en":"This is a Wild Cat that lives in forests and hunts at night.",
+    "src":"assets/puzzles/1/chat_sauvage.png"
+  },
+  {
+    "id":77,
+    "title":"Lynx",
+    "title_ar":"وشق",
+    "title_en":"Lynx",
+    "description_fr":"Le Lynx est un félin discret qui se cache dans les forêts.",
+    "description_ar":"الوشق هو قط بري هادئ يختبئ في الغابات.",
+    "description_en":"The Lynx is a quiet wild cat that hides in forests.",
+    "src":"assets/puzzles/1/lynx.png"
+  },
+  {
+    "id":78,
+    "title":"Jaguar",
+    "title_ar":"جاغوار",
+    "title_en":"Jaguar",
+    "description_fr":"Le Jaguar est un grand félin tacheté qui vit en Amérique du Sud.",
+    "description_ar":"النمر الأمريكي كبير الحجم وله بقع ويعيش في أمريكا الجنوبية.",
+    "description_en":"The Jaguar is a large spotted cat living in South America.",
+    "src":"assets/puzzles/1/jaguar.png"
+  },
+  {
+    "id":79,
+    "title":"Panthère noire",
+    "title_ar":"فهد أسود",
+    "title_en":"Black Panther",
+    "description_fr":"La Panthère noire est un félin rare avec un pelage noir brillant.",
+    "description_ar":"الفهد الأسود هو قط نادر ذو فراء أسود لامع.",
+    "description_en":"The Black Panther is a rare cat with shiny black fur.",
+    "src":"assets/puzzles/1/panthere_noire.png"
+  },
+  {
+    "id":80,
+    "title":"Coyote",
+    "title_ar":"كويوتي",
+    "title_en":"Coyote",
+    "description_fr":"Le Coyote est un canidé malin qui vit dans les plaines et déserts.",
+    "description_ar":"الكويوتي هو ذئب ماكر يعيش في السهول والصحارى.",
+    "description_en":"The Coyote is a clever canine living in plains and deserts.",
+    "src":"assets/puzzles/1/coyote.png"
+  },
+  {
+    "id":81,
+    "title":"Chauve-souris",
+    "title_ar":"خفاش",
+    "title_en":"Bat",
+    "description_fr":"La Chauve-souris est un petit mammifère volant qui sort la nuit.",
+    "description_ar":"الخفاش هو حيوان صغير يطير ويخرج ليلاً.",
+    "description_en":"The Bat is a small flying mammal that comes out at night.",
+    "src":"assets/puzzles/1/chauve_souris.png"
+  },
+  {
+    "id":82,
+    "title":"Pangolin",
+    "title_ar":"بانغولين",
+    "title_en":"Pangolin",
+    "description_fr":"Le Pangolin est un mammifère couvert d'écailles qui se roule en boule.",
+    "description_ar":"البانغولين هو حيوان ثديي مغطى بالحراشف ويلتف على نفسه.",
+    "description_en":"The Pangolin is a mammal covered in scales that rolls into a ball.",
+    "src":"assets/puzzles/1/pangolin.png"
+  },
+  {
+    "id":83,
+    "title":"Porc-épic",
+    "title_ar":"قنفذ",
+    "title_en":"Porcupine",
+    "description_fr":"Le Porc-épic a des piquants pour se protéger des prédateurs.",
+    "description_ar":"القنفذ له أشواك لحماية نفسه من الحيوانات المفترسة.",
+    "description_en":"The Porcupine has quills to protect itself from predators.",
+    "src":"assets/puzzles/1/porc_epic.png"
+  },
+  {
+    "id":84,
+    "title":"Tatou",
+    "title_ar":"تاتو",
+    "title_en":"Armadillo",
+    "description_fr":"Le Tatou est un petit mammifère avec une carapace dure.",
+    "description_ar":"التاتو هو حيوان ثديي صغير له درع صلب.",
+    "description_en":"The Armadillo is a small mammal with a hard shell.",
+    "src":"assets/puzzles/1/tatou.png"
+  },
+  {
+    "id":85,
+    "title":"Élan",
+    "title_ar":"أيل",
+    "title_en":"Moose",
+    "description_fr":"L'Élan est un grand cervidé avec de grandes bois.",
+    "description_ar":"الأيل هو غزال كبير ذو قرون كبيرة.",
+    "description_en":"The Moose is a large deer with big antlers.",
+    "src":"assets/puzzles/1/elan.png"
+  },
+  {
+    "id":86,
+    "title":"Renne caribou",
+    "title_ar":"الرنّة الكاريبية",
+    "title_en":"Caribou",
+    "description_fr":"Le Renne caribou vit dans le froid et migre sur de longues distances.",
+    "description_ar":"الرنّة الكاريبية تعيش في البرد وتهاجر لمسافات طويلة.",
+    "description_en":"The Caribou lives in cold regions and migrates long distances.",
+    "src":"assets/puzzles/1/renne_caribou.png"
+  },
+  {
+    "id":87,
+    "title":"Zibeline",
+    "title_ar":"زبلين",
+    "title_en":"Sable",
+    "description_fr":"La Zibeline est un petit carnivore avec un pelage doux.",
+    "description_ar":"الزبلين هو حيوان لاحم صغير ذو فرو ناعم.",
+    "description_en":"The Sable is a small carnivore with soft fur.",
+    "src":"assets/puzzles/1/zibeline.png"
+  },
+  {
+    "id":88,
+    "title":"Martre",
+    "title_ar":"مارتر",
+    "title_en":"Marten",
+    "description_fr":"La Martre est un petit animal agile qui grimpe aux arbres.",
+    "description_ar":"المارتر هو حيوان صغير ورشيق يتسلق الأشجار.",
+    "description_en":"The Marten is a small agile animal that climbs trees.",
+    "src":"assets/puzzles/1/martre.png"
+  },
+  {
+    "id":89,
+    "title":"Furet",
+    "title_ar":"نمس",
+    "title_en":"Ferret",
+    "description_fr":"Le Furet est un petit mammifère curieux et joueur.",
+    "description_ar":"النمس هو حيوان ثديي صغير فضولي ومرح.",
+    "description_en":"The Ferret is a small curious and playful mammal.",
+    "src":"assets/puzzles/1/furet.png"
+  },
+  {
+    "id":97,
+    "title":"Cormoran",
+    "title_ar":"غراب البحر",
+    "title_en":"Cormorant",
+    "description_fr":"Le Cormoran est un oiseau qui plonge pour attraper des poissons.",
+    "description_ar":"غراب البحر هو طائر يغوص لصيد الأسماك.",
+    "description_en":"The Cormorant is a bird that dives to catch fish.",
+    "src":"assets/puzzles/1/cormoran.png"
+  },
+  {
+    "id":98,
+    "title":"Héron",
+    "title_ar":"بلشون",
+    "title_en":"Heron",
+    "description_fr":"Le Héron est un grand oiseau qui marche lentement près de l'eau.",
+    "description_ar":"البلشون هو طائر كبير يمشي ببطء قرب الماء.",
+    "description_en":"The Heron is a large bird that walks slowly near water.",
+    "src":"assets/puzzles/1/heron.png"
+  },
+  {
+    "id":99,
+    "title":"Aigrette",
+    "title_ar":"أيغريت",
+    "title_en":"Egret",
+    "description_fr":"L'Aigrette est un bel oiseau blanc avec de longues plumes.",
+    "description_ar":"الأيغريت هو طائر أبيض جميل ذو ريش طويل.",
+    "description_en":"The Egret is a beautiful white bird with long feathers.",
+    "src":"assets/puzzles/1/aigrette.png"
+  },
+  {
+    "id":101,
+    "title":"Merle",
+    "title_ar":"غراب شجري",
+    "title_en":"Blackbird",
+    "description_fr":"Le Merle est un petit oiseau noir qui chante le matin.",
+    "description_ar":"غراب شجري هو طائر صغير أسود يغني في الصباح.",
+    "description_en":"The Blackbird is a small black bird that sings in the morning.",
+    "src":"assets/puzzles/1/merle.png"
+  },
+  {
+    "id":103,
+    "title":"Pigeon",
+    "title_ar":"حمام",
+    "title_en":"Pigeon",
+    "description_fr":"Le Pigeon est un oiseau commun qui aime vivre en ville.",
+    "description_ar":"الحمام هو طائر شائع يحب العيش في المدينة.",
+    "description_en":"The Pigeon is a common bird that likes to live in the city.",
+    "src":"assets/puzzles/1/pigeon.png"
+  },
+  {
+    "id":104,
+    "title":"Colombe",
+    "title_ar":"يمامة",
+    "title_en":"Dove",
+    "description_fr":"La Colombe est un oiseau symbole de paix avec un plumage doux.",
+    "description_ar":"اليمامة هي طائر رمز السلام ذو ريش ناعم.",
+    "description_en":"The Dove is a bird symbolizing peace with soft feathers.",
+    "src":"assets/puzzles/1/colombe.png"
+  }, 
+  {
+    "id":105,
+    "title":"Perdrix",
+    "title_ar":"طَّرْدَة",
+    "title_en":"Partridge",
+    "description_fr":"La Perdrix est un petit oiseau terrestre aux couleurs douces.",
+    "description_ar":"الطردة هو طائر صغير يعيش على الأرض وله ألوان ناعمة.",
+    "description_en":"The Partridge is a small ground bird with soft colors.",
+    "src":"assets/puzzles/1/perdrix.png"
+  },
+  {
+    "id":106,
+    "title":"Caille",
+    "title_ar":"سلوى",
+    "title_en":"Quail",
+    "description_fr":"La Caille est un petit oiseau qui aime se cacher dans les herbes.",
+    "description_ar":"السلوى هو طائر صغير يحب الاختباء في الأعشاب.",
+    "description_en":"The Quail is a small bird that likes to hide in grass.",
+    "src":"assets/puzzles/1/caille.png"
+  },
+  {
+    "id":111,
+    "title":"Pingouin",
+    "title_ar":"بطريق",
+    "title_en":"Penguin",
+    "description_fr":"Le Pingouin est un oiseau qui ne vole pas mais nage très bien.",
+    "description_ar":"البطريق هو طائر لا يطير ولكنه يجيد السباحة.",
+    "description_en":"The Penguin is a bird that cannot fly but swims very well.",
+    "src":"assets/puzzles/1/pingouin.png"
+  },
+  {
+    "id":112,
+    "title":"Manchot",
+    "title_ar":"مانشو",
+    "title_en":"Penguin (Flightless)",
+    "description_fr":"Le Manchot est un oiseau vivant dans les régions froides et adore glisser sur la glace.",
+    "description_ar":"المانشو هو طائر يعيش في المناطق الباردة ويحب الانزلاق على الثلج.",
+    "description_en":"The Penguin (Flightless) lives in cold regions and loves sliding on ice.",
+    "src":"assets/puzzles/1/manchot.png"
+  },
+  {
+    "id":113,
+    "title":"Dauphin",
+    "title_ar":"دلفين",
+    "title_en":"Dolphin",
+    "description_fr":"Le Dauphin est un mammifère marin intelligent et joueur.",
+    "description_ar":"الدلفين هو حيوان ثديي بحري ذكي ومرح.",
+    "description_en":"The Dolphin is a smart and playful marine mammal.",
+    "src":"assets/puzzles/1/dauphin.png"
+  },
+  {
+    "id":114,
+    "title":"Requin",
+    "title_ar":"قرش",
+    "title_en":"Shark",
+    "description_fr":"Le Requin est un poisson prédateur qui vit dans les océans.",
+    "description_ar":"القرش هو سمكة مفترسة تعيش في المحيطات.",
+    "description_en":"The Shark is a predatory fish living in the oceans.",
+    "src":"assets/puzzles/1/requin.png"
+  },
+  {
+    "id":120,
+    "title":"Homard",
+    "title_ar":"جراد البحر",
+    "title_en":"Lobster",
+    "description_fr":"Le Homard est un crustacé avec de grandes pinces.",
+    "description_ar":"جراد البحر هو قشري ذو مخالب كبيرة.",
+    "description_en":"The Lobster is a crustacean with big claws.",
+    "src":"assets/puzzles/1/homard.png"
+  },
+  {
+    "id":121,
+    "title":"Étoile de mer",
+    "title_ar":"نجمة البحر",
+    "title_en":"Starfish",
+    "description_fr":"L'Étoile de mer est un animal marin en forme d'étoile.",
+    "description_ar":"نجمة البحر هي حيوان بحري على شكل نجمة.",
+    "description_en":"The Starfish is a marine animal shaped like a star.",
+    "src":"assets/puzzles/1/etoile_mer.png"
+  },
+  {
+    "id":125,
+    "title":"Poisson clown",
+    "title_ar":"سمك المهرج",
+    "title_en":"Clownfish",
+    "description_fr":"Le Poisson clown est un petit poisson coloré qui vit dans les coraux.",
+    "description_ar":"سمك المهرج هو سمكة صغيرة ملونة تعيش في الشعب المرجانية.",
+    "description_en":"The Clownfish is a small colorful fish living in corals.",
+    "src":"assets/puzzles/1/poisson_clown.png"
+  },
+  {
+    "id":126,
+    "title":"Poisson rouge",
+    "title_ar":"سمكة ذهبية",
+    "title_en":"Goldfish",
+    "description_fr":"Le Poisson rouge est un poisson d'eau douce souvent gardé dans des aquariums.",
+    "description_ar":"سمكة ذهبية هي سمكة مياه عذبة غالبًا ما توضع في أحواض.",
+    "description_en":"The Goldfish is a freshwater fish often kept in aquariums.",
+    "src":"assets/puzzles/1/poisson_rouge.png"
+  }, 
+  {
+    "id":127,
+    "title":"Carpe",
+    "title_ar":"كاربي",
+    "title_en":"Carp",
+    "description_fr":"La Carpe est un poisson d'eau douce apprécié pour sa taille et ses couleurs.",
+    "description_ar":"كاربي هو سمكة مياه عذبة مشهورة بحجمها وألوانها.",
+    "description_en":"The Carp is a freshwater fish known for its size and colors.",
+    "src":"assets/puzzles/1/carp.png"
+  },
+  {
+    "id":128,
+    "title":"Anguille",
+    "title_ar":"ثعبان البحر",
+    "title_en":"Eel",
+    "description_fr":"L'Anguille est un poisson long et mince qui vit souvent dans les rivières.",
+    "description_ar":"ثعبان البحر هو سمكة طويلة ونحيفة تعيش غالبًا في الأنهار.",
+    "description_en":"The Eel is a long, slender fish often found in rivers.",
+    "src":"assets/puzzles/1/anguille.png"
+  },
+  {
+    "id":129,
+    "title":"Raie manta",
+    "title_ar":"راي مانتا",
+    "title_en":"Manta Ray",
+    "description_fr":"La Raie manta est un grand poisson marin avec de larges ailes.",
+    "description_ar":"راي مانتا هو سمكة بحرية كبيرة لها زعانف واسعة.",
+    "description_en":"The Manta Ray is a large marine fish with wide wings.",
+    "src":"assets/puzzles/1/raie_manta.png"
+  },
+  {
+    "id":130,
+    "title":"Requin marteau",
+    "title_ar":"قرش المطرقة",
+    "title_en":"Hammerhead Shark",
+    "description_fr":"Le Requin marteau a une tête en forme de marteau et vit dans les océans.",
+    "description_ar":"قرش المطرقة له رأس على شكل مطرقة ويعيش في المحيطات.",
+    "description_en":"The Hammerhead Shark has a hammer-shaped head and lives in oceans.",
+    "src":"assets/puzzles/1/requin_marteau.png"
+  },
+  {
+    "id":131,
+    "title":"Orque",
+    "title_ar":"أوركا",
+    "title_en":"Orca",
+    "description_fr":"L'Orque est un grand mammifère marin, aussi appelé le « requin blanc noir ».",
+    "description_ar":"الأوركا هو حيوان ثديي بحري كبير يُعرف أيضًا باسم القرش الأبيض الأسود.",
+    "description_en":"The Orca is a large marine mammal, also called the 'black and white shark'.",
+    "src":"assets/puzzles/1/orque.png"
+  },
+  {
+    "id":132,
+    "title":"Crabe royal",
+    "title_ar":"سرطان البحر الملكي",
+    "title_en":"King Crab",
+    "description_fr":"Le Crabe royal est un grand crustacé avec de longues pinces puissantes.",
+    "description_ar":"سرطان البحر الملكي هو قشري كبير له مخالب طويلة وقوية.",
+    "description_en":"The King Crab is a large crustacean with long, strong claws.",
+    "src":"assets/puzzles/1/crabe_royal.png"
+  },
+  {
+    "id":133,
+    "title":"Tortue marine",
+    "title_ar":"سلحفاة بحرية",
+    "title_en":"Sea Turtle",
+    "description_fr":"La Tortue marine est un reptile qui nage dans les océans et pond ses œufs sur les plages.",
+    "description_ar":"السلحفاة البحرية هي زاحف يسبح في المحيطات وتضع بيضها على الشواطئ.",
+    "description_en":"The Sea Turtle is a reptile that swims in oceans and lays eggs on beaches.",
+    "src":"assets/puzzles/1/tortue_marine.png"
+  },
+  {
+    "id":136,
+    "title":"Cochon d'Inde",
+    "title_ar":"خنزير غينيا",
+    "title_en":"Guinea Pig",
+    "description_fr":"Le Cochon d'Inde est un petit rongeur domestique très sociable.",
+    "description_ar":"خنزير غينيا هو قارض صغير أليف واجتماعي جدًا.",
+    "description_en":"The Guinea Pig is a small, very social domestic rodent.",
+    "src":"assets/puzzles/1/cochon_ind.png"
+  },
+  {
+    "id":137,
+    "title":"Souris",
+    "title_ar":"فأر",
+    "title_en":"Mouse",
+    "description_fr":"La Souris est un petit rongeur très rapide et curieux.",
+    "description_ar":"الفأر هو قارض صغير سريع وفضولي.",
+    "description_en":"The Mouse is a small, fast, and curious rodent.",
+    "src":"assets/puzzles/1/souris.png"
+  },
+  {
+    "id":139,
+    "title":"Gerbille",
+    "title_ar":"جرذ الصحراء",
+    "title_en":"Gerbil",
+    "description_fr":"La Gerbille est un petit rongeur du désert qui creuse des tunnels.",
+    "description_ar":"جرذ الصحراء هو قارض صغير يعيش في الصحراء ويحفر الأنفاق.",
+    "description_en":"The Gerbil is a small desert rodent that digs tunnels.",
+    "src":"assets/puzzles/1/gerbille.png"
+  },
+  {
+    "id":140,
+    "title":"Chinchilla",
+    "title_ar":"شينشيلا",
+    "title_en":"Chinchilla",
+    "description_fr":"Le Chinchilla est un petit rongeur connu pour son pelage très doux.",
+    "description_ar":"شينشيلا هو قارض صغير معروف بفروه الناعم جدًا.",
+    "description_en":"The Chinchilla is a small rodent known for its very soft fur.",
+    "src":"assets/puzzles/1/chinchilla.png"
+  },
+  {
+    "id":143,
+    "title":"Castor",
+    "title_ar":"قندس",
+    "title_en":"Beaver",
+    "description_fr":"Le Castor est un rongeur qui construit des barrages dans les rivières.",
+    "description_ar":"القندس هو قارض يبني سدودًا في الأنهار.",
+    "description_en":"The Beaver is a rodent that builds dams in rivers.",
+    "src":"assets/puzzles/1/castor.png"
+  },
+  {
+    "id":144,
+    "title":"Lama",
+    "title_ar":"لاما",
+    "title_en":"Llama",
+    "description_fr":"Le Lama est un mammifère domestique des Andes, doux et calme.",
+    "description_ar":"اللاما هو حيوان ثديي أليف من جبال الأنديز لطيف وهادئ.",
+    "description_en":"The Llama is a domestic mammal from the Andes, gentle and calm.",
+    "src":"assets/puzzles/1/lama.png"
+  },
+  {
+    "id":145,
+    "title":"Alpaga",
+    "title_ar":"ألباكا",
+    "title_en":"Alpaca",
+    "description_fr":"L'Alpaga est un mammifère doux, élevé pour sa laine chaude.",
+    "description_ar":"الألباكا هو حيوان ثديي لطيف يُربى من أجل صوفه الدافئ.",
+    "description_en":"The Alpaca is a gentle mammal raised for its warm wool.",
+    "src":"assets/puzzles/1/alpaga.png"
+  },
+  {
+    "id":146,
+    "title":"Dromadaire",
+    "title_ar":"جمل عربي",
+    "title_en":"Dromedary",
+    "description_fr":"Le Dromadaire est un chameau à une seule bosse, adapté au désert.",
+    "description_ar":"الجمل العربي هو جمل ذو سنام واحد ويتكيف مع الصحراء.",
+    "description_en":"The Dromedary is a single-humped camel adapted to the desert.",
+    "src":"assets/puzzles/1/dromadaire.png"
+  },
+  {
+    "id":147,
+    "title":"Kangourou",
+    "title_ar":"كنغر",
+    "title_en":"Kangaroo",
+    "description_fr":"Le Kangourou est un marsupial qui saute avec ses puissantes pattes arrière.",
+    "description_ar":"الكنغر هو جرابي يقفز باستخدام أرجله الخلفية القوية.",
+    "description_en":"The Kangaroo is a marsupial that hops using its strong hind legs.",
+    "src":"assets/puzzles/1/kangourou.png"
+  },
+  {
+    "id":148,
+    "title":"Wallaby",
+    "title_ar":"ولابي",
+    "title_en":"Wallaby",
+    "description_fr":"Le Wallaby est un petit marsupial proche du Kangourou.",
+    "description_ar":"الولابي هو جرابي صغير قريب من الكنغر.",
+    "description_en":"The Wallaby is a small marsupial similar to the Kangaroo.",
+    "src":"assets/puzzles/1/wallaby.png"
+  },
+  {
+    "id":149,
+    "title":"Wombat",
+    "title_ar":"ومبات",
+    "title_en":"Wombat",
+    "description_fr":"Le Wombat est un marsupial trapu qui creuse des terriers dans le sol.",
+    "description_ar":"الومبات هو جرابي قوي البنية يحفر جحورًا في الأرض.",
+    "description_en":"The Wombat is a stocky marsupial that digs burrows in the ground.",
+    "src":"assets/puzzles/1/wombat.png"
+  },
+  {
+    "id":150,
+    "title":"Orang-outan",
+    "title_ar":"أورانغ أوتان",
+    "title_en":"Orangutan",
+    "description_fr":"L'Orang-outan est un grand singe qui vit dans les forêts tropicales.",
+    "description_ar":"الأورانغ أوتان هو قرد كبير يعيش في الغابات الاستوائية.",
+    "description_en":"The Orangutan is a large ape living in tropical forests.",
+    "src":"assets/puzzles/1/orangoutan.png"
+  }, 
+  {
+    "id":151,
+    "title":"Gorille",
+    "title_ar":"غوريلا",
+    "title_en":"Gorilla",
+    "description_fr":"Le Gorille est un grand singe vivant en Afrique, paisible et fort.",
+    "description_ar":"الغوريلا هو قرد كبير يعيش في إفريقيا، هادئ وقوي.",
+    "description_en":"The Gorilla is a large ape living in Africa, peaceful and strong.",
+    "src":"assets/puzzles/1/gorille.png"
+  },
+  {
+    "id":152,
+    "title":"Chimpanzé",
+    "title_ar":"شمبانزي",
+    "title_en":"Chimpanzee",
+    "description_fr":"Le Chimpanzé est un primate très intelligent qui vit en Afrique.",
+    "description_ar":"الشمبانزي هو رئيسيات ذكي جدًا يعيش في إفريقيا.",
+    "description_en":"The Chimpanzee is a very intelligent primate living in Africa.",
+    "src":"assets/puzzles/1/chimpanze.png"
+  },
+  {
+    "id":153,
+    "title":"Singe Capucin",
+    "title_ar":"قرد كابوسين",
+    "title_en":"Capuchin Monkey",
+    "description_fr":"Le Singe Capucin est un petit primate agile vivant en Amérique centrale et du Sud.",
+    "description_ar":"قرد الكابوسين هو رئيسيات صغير وماهر يعيش في أمريكا الوسطى والجنوبية.",
+    "description_en":"The Capuchin Monkey is a small, agile primate living in Central and South America.",
+    "src":"assets/puzzles/1/singe_capucin.png"
+  },
+  {
+    "id":154,
+    "title":"Loutre",
+    "title_ar":"ثعلب الماء",
+    "title_en":"Otter",
+    "description_fr":"La Loutre est un mammifère aquatique joueur qui aime nager dans les rivières.",
+    "description_ar":"ثعلب الماء هو ثديي مائي مرح يحب السباحة في الأنهار.",
+    "description_en":"The Otter is a playful aquatic mammal that enjoys swimming in rivers.",
+    "src":"assets/puzzles/1/loutre.png"
+  },
+  {
+    "id":156,
+    "title":"Otarie",
+    "title_ar":"أسد البحر",
+    "title_en":"Sea Lion",
+    "description_fr":"L'Otarie est un mammifère marin qui aime se reposer sur les plages et nager.",
+    "description_ar":"أسد البحر هو ثديي بحري يحب الاستراحة على الشواطئ والسباحة.",
+    "description_en":"The Sea Lion is a marine mammal that likes to rest on beaches and swim.",
+    "src":"assets/puzzles/1/otarie.png"
+  },
+  {
+    "id":158,
+    "title":"Narval",
+    "title_ar":"نارفل",
+    "title_en":"Narwhal",
+    "description_fr":"Le Narval est un cétacé connu pour sa longue défense ressemblant à une corne.",
+    "description_ar":"النارفل هو حيوان بحري معروف بأسنانه الطويلة التي تشبه القرن.",
+    "description_en":"The Narwhal is a marine mammal known for its long tusk resembling a horn.",
+    "src":"assets/puzzles/1/narval.png"
+  },
+  {
+    "id":159,
+    "title":"Bison d'Amérique",
+    "title_ar":"بيسون أمريكي",
+    "title_en":"American Bison",
+    "description_fr":"Le Bison d'Amérique est un grand mammifère vivant dans les plaines d'Amérique du Nord.",
+    "description_ar":"البيسون الأمريكي هو حيوان ثديي كبير يعيش في سهول أمريكا الشمالية.",
+    "description_en":"The American Bison is a large mammal living in the plains of North America.",
+    "src":"assets/puzzles/1/bison_amerique.png"
+  },
+  {
+    "id":160,
+    "title":"Antilope",
+    "title_ar":"ظبي",
+    "title_en":"Antelope",
+    "description_fr":"L'Antilope est un mammifère rapide qui vit souvent dans les savanes.",
+    "description_ar":"الظبي هو حيوان ثديي سريع يعيش غالبًا في السافانا.",
+    "description_en":"The Antelope is a fast mammal often found in savannas.",
+    "src":"assets/puzzles/1/antilope.png"
+  },
+  {
+    "id":161,
+    "title":"Gazelle",
+    "title_ar":"غزالة",
+    "title_en":"Gazelle",
+    "description_fr":"La Gazelle est un petit mammifère élégant et rapide des régions désertiques et savanes.",
+    "description_ar":"الغزالة هي حيوان ثديي صغير وأنيق وسريع يعيش في المناطق الصحراوية والسافانا.",
+    "description_en":"The Gazelle is a small, elegant, and fast mammal from deserts and savannas.",
+    "src":"assets/puzzles/1/gazelle.png"
+  },
+  {
+    "id":162,
+    "title":"Chamois",
+    "title_ar":"شاموا",
+    "title_en":"Chamois",
+    "description_fr":"Le Chamois est un petit mammifère de montagne, agile et rapide.",
+    "description_ar":"الشاموا هو حيوان ثديي صغير يعيش في الجبال، ماهر وسريع.",
+    "description_en":"The Chamois is a small mountain mammal, agile and fast.",
+    "src":"assets/puzzles/1/chamois.png"
+  },
+  {
+    "id":165,
+    "title":"Ocelot",
+    "title_ar":"أوسيلوت",
+    "title_en":"Ocelot",
+    "description_fr":"L'Ocelot est un petit félin sauvage avec un pelage tacheté, vivant en Amérique.",
+    "description_ar":"الأوسيلوت هو قط بري صغير ذو فرو مرقط يعيش في أمريكا.",
+    "description_en":"The Ocelot is a small wild cat with spotted fur living in the Americas.",
+    "src":"assets/puzzles/1/ocelot.png"
+  },
+  {
+    "id":166,
+    "title":"Margay",
+    "title_ar":"مارغاي",
+    "title_en":"Margay",
+    "description_fr":"Le Margay est un félin nocturne et agile vivant dans les forêts d'Amérique du Sud.",
+    "description_ar":"المارغاي هو قط ليلي وماهر يعيش في غابات أمريكا الجنوبية.",
+    "description_en":"The Margay is a nocturnal, agile cat living in South American forests.",
+    "src":"assets/puzzles/1/margay.png"
+  },
+  {
+    "id":167,
+    "title":"Caracal",
+    "title_ar":"كاراكال",
+    "title_en":"Caracal",
+    "description_fr":"Le Caracal est un félin africain connu pour ses longues oreilles noires.",
+    "description_ar":"الكاراكال هو قط أفريقي مشهور بأذنيه الطويلتين السوداوين.",
+    "description_en":"The Caracal is an African cat known for its long black ears.",
+    "src":"assets/puzzles/1/caracal.png"
+  },
+  {
+    "id":168,
+    "title":"Serval",
+    "title_ar":"سيرفال",
+    "title_en":"Serval",
+    "description_fr":"Le Serval est un félin africain au pelage tacheté et aux longues pattes.",
+    "description_ar":"السيرفال هو قط أفريقي ذو فراء مرقط وأرجل طويلة.",
+    "description_en":"The Serval is an African cat with spotted fur and long legs.",
+    "src":"assets/puzzles/1/serval.png"
+  },
+  {
+    "id":170,
+    "title":"Ornithorynque",
+    "title_ar":"منقار البط",
+    "title_en":"Platypus",
+    "description_fr":"L'Ornithorynque est un mammifère semi-aquatique unique avec un bec de canard.",
+    "description_ar":"منقار البط هو ثديي نصف مائي فريد له منقار يشبه البط.",
+    "description_en":"The Platypus is a unique semi-aquatic mammal with a duck-like bill.",
+    "src":"assets/puzzles/1/ornithorynque.png"
+  },
+  {
+    "id":171,
+    "title":"Émeu",
+    "title_ar":"إيمو",
+    "title_en":"Emu",
+    "description_fr":"L'Émeu est un grand oiseau coureur d'Australie, incapable de voler.",
+    "description_ar":"الإيمو هو طائر كبير يجري في أستراليا، لا يستطيع الطيران.",
+    "description_en":"The Emu is a large running bird from Australia, unable to fly.",
+    "src":"assets/puzzles/1/emeu.png"
+  },
+  {
+    "id":172,
+    "title":"Kiwi",
+    "title_ar":"كيوي",
+    "title_en":"Kiwi",
+    "description_fr":"Le Kiwi est un petit oiseau nocturne et incapable de voler, originaire de Nouvelle-Zélande.",
+    "description_ar":"الكيوي هو طائر صغير ليلي لا يطير، أصله من نيوزيلندا.",
+    "description_en":"The Kiwi is a small, nocturnal, flightless bird from New Zealand.",
+    "src":"assets/puzzles/1/kiwi.png"
+  },
+  {
+    "id":173,
+    "title":"Autruche",
+    "title_ar":"نعامة",
+    "title_en":"Ostrich",
+    "description_fr":"L'Autruche est le plus grand oiseau vivant, elle court très vite et ne vole pas.",
+    "description_ar":"النعامة هي أكبر طائر حي، تجري بسرعة كبيرة ولا تطير.",
+    "description_en":"The Ostrich is the largest living bird, it runs very fast and does not fly.",
+    "src":"assets/puzzles/1/autruche.png"
+  },
+  {
+    "id":174,
+    "title":"Paon",
+    "title_ar":"طاووس",
+    "title_en":"Peacock",
+    "description_fr":"Le Paon est un oiseau coloré connu pour sa longue queue aux plumes brillantes.",
+    "description_ar":"الطاووس هو طائر ملون مشهور بذيله الطويل ذو الريش اللامع.",
+    "description_en":"The Peacock is a colorful bird known for its long tail with bright feathers.",
+    "src":"assets/puzzles/1/paon.png"
+  },
+  {
+    "id":175,
+    "title":"Pélican",
+    "title_ar":"بجع",
+    "title_en":"Pelican",
+    "description_fr":"Le Pélican est un grand oiseau aquatique avec un bec spécial pour attraper les poissons.",
+    "description_ar":"البجع هو طائر مائي كبير ذو منقار خاص لصيد الأسماك.",
+    "description_en":"The Pelican is a large aquatic bird with a special beak for catching fish.",
+    "src":"assets/puzzles/1/pelican.png"
+  },
+  {
+    "id":176,
+    "title":"Toucan",
+    "title_ar":"توكان",
+    "title_en":"Toucan",
+    "description_fr":"Le Toucan est un oiseau tropical avec un grand bec coloré et vivant dans les forêts d'Amérique du Sud.",
+    "description_ar":"الطوقان هو طائر استوائي ذو منقار كبير وملون يعيش في غابات أمريكا الجنوبية.",
+    "description_en":"The Toucan is a tropical bird with a large colorful beak, living in South American forests.",
+    "src":"assets/puzzles/1/toucan.png"
+  },
+  {
+    "id":177,
+    "title":"Perroquet ara",
+    "title_ar":"ببغاء آرا",
+    "title_en":"Macaw",
+    "description_fr":"Le Perroquet Ara est un grand perroquet coloré vivant dans les forêts tropicales.",
+    "description_ar":"ببغاء آرا هو ببغاء كبير وملون يعيش في الغابات الاستوائية.",
+    "description_en":"The Macaw is a large colorful parrot living in tropical forests.",
+    "src":"assets/puzzles/1/ara.png"
+  },
+  {
+    "id":178,
+    "title":"Perroquet gris du Gabon",
+    "title_ar":"ببغاء رمادي",
+    "title_en":"African Grey Parrot",
+    "description_fr":"Le Perroquet gris du Gabon est connu pour son intelligence et sa capacité à parler.",
+    "description_ar":"الببغاء الرمادي من الغابون مشهور بذكائه وقدرته على الكلام.",
+    "description_en":"The African Grey Parrot is known for its intelligence and ability to speak.",
+    "src":"assets/puzzles/1/perroquet_gris.png"
+  },
+  {
+    "id":179,
+    "title":"Moineau",
+    "title_ar":"عصفور",
+    "title_en":"Sparrow",
+    "description_fr":"Le Moineau est un petit oiseau commun dans les villes et villages.",
+    "description_ar":"العصفور هو طائر صغير شائع في المدن والقرى.",
+    "description_en":"The Sparrow is a small bird common in towns and villages.",
+    "src":"assets/puzzles/1/moineau.png"
+  },
+  {
+    "id":180,
+    "title":"Rouge-gorge",
+    "title_ar":"روغ روج",
+    "title_en":"Robin",
+    "description_fr":"Le Rouge-gorge est un petit oiseau au ventre rouge, connu pour son chant mélodieux.",
+    "description_ar":"الروغ روج هو طائر صغير ذو بطن أحمر، مشهور بصوته الجميل.",
+    "description_en":"The Robin is a small bird with a red belly, known for its melodious song.",
+    "src":"assets/puzzles/1/rouge_gorge.png"
+  },
+  {
+    "id":181,
+    "title":"Lapin",
+    "title_ar":"أرنب",
+    "title_en":"Rabbit",
+    "description_fr":"Le Lapin est un petit mammifère doux et rapide, qui aime sauter et ronger.",
+    "description_ar":"الأرنب هو ثديي صغير لطيف وسريع يحب القفز والقضم.",
+    "description_en":"The Rabbit is a small, gentle, and fast mammal that likes to hop and nibble.",
+    "src":"assets/puzzles/1/lapin.png"
+  },
+  {
+    "id":182,
+    "title":"Canari",
+    "title_ar":"كناري",
+    "title_en":"Canary",
+    "description_fr":"Le Canari est un petit oiseau coloré, célèbre pour son chant.",
+    "description_ar":"الكناري هو طائر صغير ملون مشهور بصوته.",
+    "description_en":"The Canary is a small colorful bird, famous for its singing.",
+    "src":"assets/puzzles/1/canari.png"
+  },
+  {
+    "id":183,
+    "title":"Perruche",
+    "title_ar":"ببغاء صغير",
+    "title_en":"Budgerigar",
+    "description_fr":"La Perruche est un petit perroquet sociable et intelligent.",
+    "description_ar":"الببغاء الصغير هو ببغاء صغير اجتماعي وذكي.",
+    "description_en":"The Budgerigar is a small, social, and intelligent parrot.",
+    "src":"assets/puzzles/1/perruche.png"
+  },
+  {
+    "id":184,
+    "title":"Buffalo",
+    "title_ar":"جاموس",
+    "title_en":"Buffalo",
+    "description_fr":"Le Buffalo est un grand mammifère herbivore vivant dans les plaines.",
+    "description_ar":"الجاموس هو ثديي كبير عاشب يعيش في السهول.",
+    "description_en":"The Buffalo is a large herbivorous mammal living in the plains.",
+    "src":"assets/puzzles/1/buffalo.png"
+  },
+  {
+    "id":185,
+    "title":"Iguane",
+    "title_ar":"إغوانا",
+    "title_en":"Iguana",
+    "description_fr":"L'Iguane est un grand lézard vivant dans les régions chaudes et tropicales.",
+    "description_ar":"الإغوانا هو سحلية كبيرة تعيش في المناطق الحارة والاستوائية.",
+    "description_en":"The Iguana is a large lizard living in hot and tropical regions.",
+    "src":"assets/puzzles/1/iguane.png"
+  },
+  {
+    "id":186,
+    "title":"Tamanoir",
+    "title_ar":"أرماديلو عملاق",
+    "title_en":"Giant Anteater",
+    "description_fr":"Le Tamanoir est un mammifère insectivore vivant en Amérique centrale et du Sud, avec un long museau.",
+    "description_ar":"الأرماديلو العملاق هو ثديي آكل الحشرات يعيش في أمريكا الوسطى والجنوبية وله خرطوم طويل.",
+    "description_en":"The Giant Anteater is an insect-eating mammal from Central and South America, with a long snout.",
+    "src":"assets/puzzles/1/tamanoir.png"
+  },
+  {
+    "id":187,
+    "title":"Guanaco",
+    "title_ar":"غواناكو",
+    "title_en":"Guanaco",
+    "description_fr":"Le Guanaco est un mammifère de la famille des camélidés vivant en Amérique du Sud.",
+    "description_ar":"الغواناكو هو ثديي من عائلة الإبل يعيش في أمريكا الجنوبية.",
+    "description_en":"The Guanaco is a camelid mammal living in South America.",
+    "src":"assets/puzzles/1/guanaco.png"
+  },
+  {
+    "id":188,
+    "title":"Mérou",
+    "title_ar":"جروبير",
+    "title_en":"Grouper",
+    "description_fr":"Le Mérou est un grand poisson de mer vivant dans les récifs coralliens.",
+    "description_ar":"الجروبير هو سمك بحري كبير يعيش في الشعاب المرجانية.",
+    "description_en":"The Grouper is a large sea fish living in coral reefs.",
+    "src":"assets/puzzles/1/merou.png"
+  },
+  {
+    "id":189,
+    "title":"Barracuda",
+    "title_ar":"باراكودا",
+    "title_en":"Barracuda",
+    "description_fr":"Le Barracuda est un poisson rapide et prédateur des mers chaudes.",
+    "description_ar":"الباراكودا هو سمك سريع ومفترس يعيش في البحار الدافئة.",
+    "description_en":"The Barracuda is a fast and predatory fish of warm seas.",
+    "src":"assets/puzzles/1/barracuda.png"
+  },
+  {
+    "id":190,
+    "title":"Thon",
+    "title_ar":"تونة",
+    "title_en":"Tuna",
+    "description_fr":"Le Thon est un grand poisson migrateur et carnivore des océans.",
+    "description_ar":"التونة هي سمكة كبيرة مهاجرة وآكلة للحوم تعيش في المحيطات.",
+    "description_en":"The Tuna is a large migratory and carnivorous fish of the oceans.",
+    "src":"assets/puzzles/1/thon.png"
+  },
+  {
+    "id":191,
+    "title":"Calamar",
+    "title_ar":"حبار",
+    "title_en":"Squid",
+    "description_fr":"Le Calamar est un mollusque marin avec des tentacules et un corps allongé.",
+    "description_ar":"الحبار هو رخوي بحري له مجسات وجسم مستطيل.",
+    "description_en":"The Squid is a marine mollusk with tentacles and an elongated body.",
+    "src":"assets/puzzles/1/calamar.png"
+  },
+  {
+    "id":192,
+    "title":"Poulpe",
+    "title_ar":"أخطبوط",
+    "title_en":"Octopus",
+    "description_fr":"Le Poulpe est un mollusque avec huit bras et une grande intelligence.",
+    "description_ar":"الأخطبوط هو رخوي له ثمانية أذرع وذكاء كبير.",
+    "description_en":"The Octopus is a mollusk with eight arms and great intelligence.",
+    "src":"assets/puzzles/1/poulpe.png"
+  },
+  {
+    "id":193,
+    "title":"Martin-pêcheur",
+    "title_ar":"صياد السمك",
+    "title_en":"Kingfisher",
+    "description_fr":"Le Martin-pêcheur est un petit oiseau coloré qui pêche les poissons.",
+    "description_ar":"صياد السمك هو طائر صغير ملون يصطاد الأسماك.",
+    "description_en":"The Kingfisher is a small colorful bird that catches fish.",
+    "src":"assets/puzzles/1/martin_pecheur.png"
+  },
+  {
+    "id":194,
+    "title":"Rougequeue",
+    "title_ar":"ذيل أحمر",
+    "title_en":"Redstart",
+    "description_fr":"Le Rougequeue est un petit oiseau au ventre coloré et à la queue rouge.",
+    "description_ar":"ذيل أحمر هو طائر صغير ذو بطن ملون وذيل أحمر.",
+    "description_en":"The Redstart is a small bird with a colorful belly and red tail.",
+    "src":"assets/puzzles/1/rougequeue.png"
+  },
+  {
+    "id":195,
+    "title":"Mésange",
+    "title_ar":"مسنجة",
+    "title_en":"Tit",
+    "description_fr":"La Mésange est un petit oiseau vif et actif, souvent dans les jardins.",
+    "description_ar":"المسنجة هو طائر صغير نشيط وحيوي، غالبًا في الحدائق.",
+    "description_en":"The Tit is a small, lively bird often found in gardens.",
+    "src":"assets/puzzles/1/mesange.png"
+  },
+  {
+    "id":196,
+    "title":"Hirondelle",
+    "title_ar":"سنونو",
+    "title_en":"Swallow",
+    "description_fr":"L'Hirondelle est un oiseau migrateur connu pour sa rapidité en vol.",
+    "description_ar":"السنونو هو طائر مهاجر مشهور بسرعته في الطيران.",
+    "description_en":"The Swallow is a migratory bird known for its fast flight.",
+    "src":"assets/puzzles/1/hirondelle.png"
+  },
+  {
+    "id":197,
+    "title":"Ibis",
+    "title_ar":"أيبس",
+    "title_en":"Ibis",
+    "description_fr":"L'Ibis est un oiseau au long bec recourbé vivant près de l'eau.",
+    "description_ar":"الأيبس هو طائر ذو منقار طويل منحني يعيش قرب الماء.",
+    "description_en":"The Ibis is a bird with a long curved beak living near water.",
+    "src":"assets/puzzles/1/ibis.png"
+  },
+  {
+    "id":198,
+    "title":"Carpe koi",
+    "title_ar":"كوي",
+    "title_en":"Koi Fish",
+    "description_fr":"La Carpe Koi est un poisson ornemental très coloré, originaire d'Asie.",
+    "description_ar":"كوي هو سمك زينة ملون جدًا أصله من آسيا.",
+    "description_en":"The Koi Fish is a colorful ornamental fish from Asia.",
+    "src":"assets/puzzles/1/carpe_koi.png"
+  },
+  {
+    "id":199,
+    "title":"Écrevisse",
+    "title_ar":"جراد البحر الصغير",
+    "title_en":"Crayfish",
+    "description_fr":"L'Écrevisse est un petit crustacé d'eau douce ressemblant à un petit homard.",
+    "description_ar":"جراد البحر الصغير هو سرطان مائي صغير يشبه الكركند الصغير.",
+    "description_en":"The Crayfish is a small freshwater crustacean resembling a small lobster.",
+    "src":"assets/puzzles/1/ecrevisse.png"
+  },
+  {
+    "id":200,
+    "title":"Raie pastenague",
+    "title_ar":"راي مرقطة",
+    "title_en":"Stingray",
+    "description_fr":"La Raie pastenague est un poisson plat des mers chaudes avec un dard venimeux.",
+    "description_ar":"راي مرقطة هو سمك مسطح في البحار الدافئة له شوكة سامة.",
+    "description_en":"The Stingray is a flat fish from warm seas with a venomous barb.",
+    "src":"assets/puzzles/1/raie_pastenague.png"
+  },
+  {
+    "id":201,
+    "title":"Saumon",
+    "title_ar":"سلمون",
+    "title_en":"Salmon",
+    "description_fr":"Le Saumon est un poisson migrateur connu pour remonter les rivières pour frayer.",
+    "description_ar":"السلمون هو سمك مهاجر معروف بصعوده للأنهار للتكاثر.",
+    "description_en":"The Salmon is a migratory fish known for swimming upstream to spawn.",
+    "src":"assets/puzzles/1/saumon.png"
+  },
+  {
+    "id":202,
+    "title":"Truite",
+    "title_ar":"سلمون مرقط",
+    "title_en":"Trout",
+    "description_fr":"La Truite est un poisson d'eau douce apprécié pour la pêche et sa chair.",
+    "description_ar":"السلمون المرقط هو سمك مياه عذبة محبوب للصيد ولحمه.",
+    "description_en":"The Trout is a freshwater fish valued for fishing and its meat.",
+    "src":"assets/puzzles/1/truite.png"
+  },
+  {
+    "id":203,
+    "title":"Loutre de mer",
+    "title_ar":"ثعلب الماء البحري",
+    "title_en":"Sea Otter",
+    "description_fr":"La Loutre de mer est un mammifère marin qui utilise des outils pour casser les coquillages.",
+    "description_ar":"ثعلب الماء البحري هو ثديي بحري يستخدم أدوات لكسر القشريات.",
+    "description_en":"The Sea Otter is a marine mammal that uses tools to crack shellfish.",
+    "src":"assets/puzzles/1/loutre_mer.png"
+  },
+  {
+    "id":204,
+    "title":"Cachalot",
+    "title_ar":"كاشالوت",
+    "title_en":"Sperm Whale",
+    "description_fr":"Le Cachalot est une grande baleine connue pour ses plongées profondes.",
+    "description_ar":"الكاشالوت هو حوت كبير معروف بالغوص العميق.",
+    "description_en":"The Sperm Whale is a large whale known for deep diving.",
+    "src":"assets/puzzles/1/cachalot.png"
+  },
+  {
+    "id":205,
+    "title":"Phoque moine",
+    "title_ar":"فقمة الراهب",
+    "title_en":"Monk Seal",
+    "description_fr":"Le Phoque moine est un mammifère marin rare vivant dans les mers chaudes.",
+    "description_ar":"فقمة الراهب هو ثديي بحري نادر يعيش في البحار الدافئة.",
+    "description_en":"The Monk Seal is a rare marine mammal living in warm seas.",
+    "src":"assets/puzzles/1/phoque_moine.png"
+  },
+  {
+    "id":206,
+    "title":"Otarie à fourrure",
+    "title_ar":"أسد البحر الفرو",
+    "title_en":"Fur Seal",
+    "description_fr":"L'Otarie à fourrure est un mammifère marin agile avec un pelage épais.",
+    "description_ar":"أسد البحر الفرو هو ثديي بحري رشيق ذو فرو كثيف.",
+    "description_en":"The Fur Seal is an agile marine mammal with thick fur.",
+    "src":"assets/puzzles/1/otarie_fourrure.png"
+  },
+  {
+    "id":207,
+    "title":"Ara hyacinthe",
+    "title_ar":"ببغاء الهياسينث",
+    "title_en":"Hyacinth Macaw",
+    "description_fr":"L'Ara hyacinthe est le plus grand perroquet du monde avec un plumage bleu éclatant.",
+    "description_ar":"ببغاء الهياسينث هو أكبر ببغاء في العالم ذو ريش أزرق زاهي.",
+    "description_en":"The Hyacinth Macaw is the largest parrot in the world with bright blue feathers.",
+    "src":"assets/puzzles/1/ara_hyacinthe.png"
+  },
+  {
+    "id":208,
+    "title":"Cacatoès",
+    "title_ar":"كوكاتو",
+    "title_en":"Cockatoo",
+    "description_fr":"Le Cacatoès est un perroquet avec une crête colorée et un caractère sociable.",
+    "description_ar":"الكوكاتو هو ببغاء ذو عرف ملون وشخصية اجتماعية.",
+    "description_en":"The Cockatoo is a parrot with a colorful crest and a social character.",
+    "src":"assets/puzzles/1/cacatoes.png"
+  },
+  {
+    "id":209,
+    "title":"Tortue luth",
+    "title_ar":"سلحفاة لوت",
+    "title_en":"Leatherback Turtle",
+    "description_fr":"La Tortue luth est la plus grande tortue marine, avec une carapace sans plaques osseuses.",
+    "description_ar":"سلحفاة لوت هي أكبر سلحفاة بحرية، ذات صدفة بلا صفائح عظمية.",
+    "description_en":"The Leatherback Turtle is the largest sea turtle, with a shell without bony plates.",
+    "src":"assets/puzzles/1/tortue_luth.png"
+  },
+  {
+    "id":210,
+    "title":"Vautour",
+    "title_ar":"نسر",
+    "title_en":"Vulture",
+    "description_fr":"Le Vautour est un oiseau charognard qui nettoie la nature des animaux morts.",
+    "description_ar":"النسر هو طائر جارح يتغذى على الجيف وينظف الطبيعة من الحيوانات الميتة.",
+    "description_en":"The Vulture is a scavenger bird that cleans up dead animals in nature.",
+    "src":"assets/puzzles/1/vautour.png"
+  },
+  {
+    "id":211,
+    "title":"Faucon",
+    "title_ar":"صقر",
+    "title_en":"Falcon",
+    "description_fr":"Le Faucon est un oiseau de proie rapide et précis dans la chasse.",
+    "description_ar":"الصقر هو طائر جارح سريع ودقيق في الصيد.",
+    "description_en":"The Falcon is a fast and precise bird of prey.",
+    "src":"assets/puzzles/1/faucon.png"
+  },
+  {
+    "id":212,
+    "title":"Épervier",
+    "title_ar":"صقر صغير",
+    "title_en":"Sparrowhawk",
+    "description_fr":"L'Épervier est un petit oiseau de proie agile et vif.",
+    "description_ar":"الصقر الصغير هو طائر جارح صغير رشيق ونشيط.",
+    "description_en":"The Sparrowhawk is a small, agile, and lively bird of prey.",
+    "src":"assets/puzzles/1/epervier.png"
+  }, 
+  {
+    "id":213,
+    "title":"Chouette",
+    "title_ar":"بومة صغيرة",
+    "title_en":"Owl",
+    "description_fr":"La Chouette est un oiseau nocturne au vol silencieux et aux grands yeux.",
+    "description_ar":"البومة الصغيرة هو طائر ليلي ذو طيران صامت وعيون كبيرة.",
+    "description_en":"The Owl is a nocturnal bird with silent flight and large eyes.",
+    "src":"assets/puzzles/1/chouette.png"
+  },
+  {
+    "id":214,
+    "title":"Hérisson",
+    "title_ar":"قنفذ",
+    "title_en":"Hedgehog",
+    "description_fr":"Le Hérisson est un petit mammifère couvert de piquants pour se protéger.",
+    "description_ar":"القنفذ هو ثديي صغير مغطى بالأشواك للحماية.",
+    "description_en":"The Hedgehog is a small mammal covered with spines for protection.",
+    "src":"assets/puzzles/1/herisson.png"
+  },
+  {
+    "id":216,
+    "title":"Échidné",
+    "title_ar":"أخيدنة",
+    "title_en":"Echidna",
+    "description_fr":"L'Échidné est un mammifère australien qui pond des œufs et possède des piquants.",
+    "description_ar":"الأخيدنة هو ثديي أسترالي يبيض وله أشواك.",
+    "description_en":"The Echidna is an Australian mammal that lays eggs and has spines.",
+    "src":"assets/puzzles/1/echidne.png"
+  },
+  {
+    "id":217,
+    "title":"Narval",
+    "title_ar":"نارفل",
+    "title_en":"Narwhal",
+    "description_fr":"Le Narval est une baleine arctique avec une longue défense ressemblant à une corne.",
+    "description_ar":"النارفل هو حوت قطبي له ناب طويل يشبه القرن.",
+    "description_en":"The Narwhal is an Arctic whale with a long tusk resembling a horn.",
+    "src":"assets/puzzles/1/narval.png"
+  },
+  {
+    "id":218,
+    "title":"Morse",
+    "title_ar":"مورس",
+    "title_en":"Walrus",
+    "description_fr":"Le Morse est un grand mammifère marin avec de longues défenses et une moustache épaisse.",
+    "description_ar":"المورس هو ثديي بحري كبير ذو أنياب طويلة وشارب كثيف.",
+    "description_en":"The Walrus is a large marine mammal with long tusks and a thick mustache.",
+    "src":"assets/puzzles/1/morse.png"
+  },
+  {
+    "id":219,
+    "title":"Tortue à écailles",
+    "title_ar":"سلحفاة ذات قشور",
+    "title_en":"Scaly Turtle",
+    "description_fr":"La Tortue à écailles est un reptile avec un corps couvert de plaques cornées.",
+    "description_ar":"السلحفاة ذات القشور هي زاحف ذو جسم مغطى بصفيحات قرنية.",
+    "description_en":"The Scaly Turtle is a reptile with a body covered in horny plates.",
+    "src":"assets/puzzles/1/tortue_ecaille.png"
+  },
+  {
+    "id":220,
+    "title":"Ibis rouge",
+    "title_ar":"أيبس أحمر",
+    "title_en":"Scarlet Ibis",
+    "description_fr":"L'Ibis rouge est un oiseau au plumage rouge vif vivant dans les zones humides.",
+    "description_ar":"الأيبس الأحمر هو طائر ذو ريش أحمر زاهي يعيش في المناطق الرطبة.",
+    "description_en":"The Scarlet Ibis is a bird with bright red feathers living in wetlands.",
+    "src":"assets/puzzles/1/ibis_rouge.png"
+  },
+  {
+    "id":221,
+    "title":"Tortue peinte",
+    "title_ar":"سلحفاة مرسومة",
+    "title_en":"Painted Turtle",
+    "description_fr":"La Tortue peinte est une tortue d'eau douce avec des motifs colorés sur sa carapace.",
+    "description_ar":"السلحفاة المرسومة هي سلحفاة مياه عذبة لها نقوش ملونة على صدفتها.",
+    "description_en":"The Painted Turtle is a freshwater turtle with colorful patterns on its shell.",
+    "src":"assets/puzzles/1/tortue_peinte.png"
+  },
+  {
+    "id":222,
+    "title":"Crocodile marin",
+    "title_ar":"تمساح بحري",
+    "title_en":"Saltwater Crocodile",
+    "description_fr":"Le Crocodile marin est le plus grand reptile vivant, il habite les estuaires et les rivières.",
+    "description_ar":"التمساح البحري هو أكبر زاحف حي ويعيش في المصبات والأنهار.",
+    "description_en":"The Saltwater Crocodile is the largest living reptile, living in estuaries and rivers.",
+    "src":"assets/puzzles/1/crocodile_marin.png"
+  },
+  {
+    "id":224,
+    "title":"Caracal",
+    "title_ar":"كاراكال",
+    "title_en":"Caracal",
+    "description_fr":"Le Caracal est un félin de taille moyenne connu pour ses longues oreilles noires.",
+    "description_ar":"الكراكال هو قط متوسط الحجم مشهور بأذنيه الطويلتين السوداوين.",
+    "description_en":"The Caracal is a medium-sized feline known for its long black ears.",
+    "src":"assets/puzzles/1/caracal.png"
+  },
+  {
+    "id":225,
+    "title":"Serval",
+    "title_ar":"سيرفال",
+    "title_en":"Serval",
+    "description_fr":"Le Serval est un félin africain aux longues pattes et au pelage tacheté.",
+    "description_ar":"السيرفال هو قط إفريقي ذو أرجل طويلة وفراء مرقّط.",
+    "description_en":"The Serval is an African feline with long legs and spotted fur.",
+    "src":"assets/puzzles/1/serval.png"
+  },
+  {
+    "id":226,
+    "title":"Margay",
+    "title_ar":"مارغاي",
+    "title_en":"Margay",
+    "description_fr":"Le Margay est un petit félin nocturne d'Amérique centrale et du Sud, excellent grimpeur.",
+    "description_ar":"المارغاي هو قط صغير ليلي من أمريكا الوسطى والجنوبية، بارع في التسلق.",
+    "description_en":"The Margay is a small nocturnal feline from Central and South America, an excellent climber.",
+    "src":"assets/puzzles/1/margay.png"
+  },
+  {
+    "id":227,
+    "title":"Ocelot",
+    "title_ar":"أوسيلوت",
+    "title_en":"Ocelot",
+    "description_fr":"L'Ocelot est un félin d'Amérique du Sud avec un pelage tacheté caractéristique.",
+    "description_ar":"الأوسيلوت هو قط من أمريكا الجنوبية له فراء مرقّط مميز.",
+    "description_en":"The Ocelot is a South American feline with distinctive spotted fur.",
+    "src":"assets/puzzles/1/ocelot.png"
+  },
+  {
+    "id":228,
+    "title":"Lynx boréal",
+    "title_ar":"وشق شمالي",
+    "title_en":"Eurasian Lynx",
+    "description_fr":"Le Lynx boréal est un félin des forêts d'Europe et d'Asie au pelage épais et aux touffes d'oreilles.",
+    "description_ar":"الوشق الشمالي هو قط من غابات أوروبا وآسيا ذو فراء كثيف وشرائط على الأذنين.",
+    "description_en":"The Eurasian Lynx is a forest feline from Europe and Asia with thick fur and ear tufts.",
+    "src":"assets/puzzles/1/lynx_boreal.png"
+  },
+  {
+    "id":229,
+    "title":"Renard arctique",
+    "title_ar":"ثعلب قطبي",
+    "title_en":"Arctic Fox",
+    "description_fr":"Le Renard arctique est un petit mammifère adapté au froid avec un pelage blanc en hiver.",
+    "description_ar":"الثعلب القطبي هو ثديي صغير متكيف مع البرد ذو فراء أبيض في الشتاء.",
+    "description_en":"The Arctic Fox is a small mammal adapted to cold with white fur in winter.",
+    "src":"assets/puzzles/1/renard_arctique.png"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id":1,"title":"Pomme","title_ar":"تفاح","title_en":"Apple","src":"assets/puzzles/2/pomme.png",
+    "description_fr":"La pomme est un fruit rond et croquant. Elle peut être rouge, verte ou jaune. Elle est sucrée et juteuse, parfaite pour manger en collation ou dans un dessert.",
+    "description_ar":"التفاحة فاكهة مستديرة ومقرمشة. يمكن أن تكون حمراء أو خضراء أو صفراء. حلوة وعصيرية، رائعة للأكل كوجبة خفيفة أو في الحلويات.",
+    "description_en":"The apple is a round and crunchy fruit. It can be red, green, or yellow. It is sweet and juicy, perfect for a snack or in a dessert."
+  },
+  {
+    "id":2,"title":"Banane","title_ar":"موز","title_en":"Banana","src":"assets/puzzles/2/banane.png",
+    "description_fr":"La banane est longue et courbée avec une peau jaune. Elle est douce et sucrée. On peut la manger telle quelle ou dans un smoothie.",
+    "description_ar":"الموز طويل ومنحني بقشرة صفراء. حلو وناعم. يمكن أكله كما هو أو في عصير سموذي.",
+    "description_en":"The banana is long and curved with a yellow peel. It is sweet and soft. You can eat it as is or in a smoothie."
+  },
+  {
+    "id":3,"title":"Orange","title_ar":"برتقال","title_en":"Orange","src":"assets/puzzles/2/orange.png",
+    "description_fr":"L'orange est ronde et orange. Elle est très juteuse et remplie de vitamine C. On peut la manger nature ou la presser pour un délicieux jus.",
+    "description_ar":"البرتقالة مستديرة وبرتقالية. عصيرية وغنية بفيتامين C. يمكن أكلها كما هي أو عصرها لعصير لذيذ.",
+    "description_en":"The orange is round and orange. It is very juicy and full of vitamin C. You can eat it as is or squeeze it for delicious juice."
+  },
+  {
+    "id":4,"title":"Fraise","title_ar":"فراولة","title_en":"Strawberry","src":"assets/puzzles/2/fraise.png",
+    "description_fr":"La fraise est petite, rouge et parfumée. Elle est sucrée et parfaite pour les desserts, les smoothies ou à manger nature.",
+    "description_ar":"الفراولة صغيرة وحمراء وعطرة. حلوة ومثالية للحلويات أو العصائر أو للأكل مباشرة.",
+    "description_en":"The strawberry is small, red, and fragrant. It is sweet and perfect for desserts, smoothies, or eating raw."
+  },
+  {
+    "id":5,"title":"Raisin","title_ar":"عنب","title_en":"Grape","src":"assets/puzzles/2/raisin.png",
+    "description_fr":"Le raisin pousse en grappes. Il peut être vert, rouge ou noir. Il est sucré et juteux, parfait pour grignoter ou faire du jus et du vin.",
+    "description_ar":"العنب ينمو في عناقيد. يمكن أن يكون أخضر أو أحمر أو أسود. حلو وعصيري، مثالي للوجبات الخفيفة أو العصير.",
+    "description_en":"Grapes grow in clusters. They can be green, red, or black. They are sweet and juicy, perfect for snacking or making juice and wine."
+  },
+  {
+    "id":6,"title":"Ananas","title_ar":"أناناس","title_en":"Pineapple","src":"assets/puzzles/2/ananas.png",
+    "description_fr":"L'ananas est un fruit tropical avec une peau épineuse et une chair jaune. Il est sucré et légèrement acidulé, délicieux à manger nature ou en dessert.",
+    "description_ar":"الأناناس فاكهة استوائية بقشرة شوكية ولحم أصفر. حلو وحامض قليلاً، لذيذ للأكل كما هو أو في الحلويات.",
+    "description_en":"The pineapple is a tropical fruit with a spiky skin and yellow flesh. It is sweet and slightly tangy, delicious to eat as is or in desserts."
+  },
+  {
+    "id":7,"title":"Citron","title_ar":"ليمون","title_en":"Lemon","src":"assets/puzzles/2/citron.png",
+    "description_fr":"Le citron est petit et jaune. Il est acide et parfumé. On l'utilise pour faire du jus, assaisonner des plats ou ajouter de la saveur aux desserts.",
+    "description_ar":"الليمون صغير وأصفر. حامض ومعطر. يستخدم لعصره، تتبيل الأطعمة أو إضافة نكهة للحلويات.",
+    "description_en":"The lemon is small and yellow. It is sour and fragrant. It is used to make juice, season dishes, or add flavor to desserts."
+  },
+  {
+    "id":8,"title":"Pêche","title_ar":"خوخ","title_en":"Peach","src":"assets/puzzles/2/peche.png",
+    "description_fr":"La pêche est ronde et douce avec une peau duveteuse. Elle est juteuse et sucrée, idéale à manger nature ou dans une tarte.",
+    "description_ar":"الخوخ مستدير وحلو بقشرة مخملية. عصيري وحلو، مثالي للأكل مباشرة أو في فطيرة.",
+    "description_en":"The peach is round and sweet with fuzzy skin. It is juicy and sweet, ideal to eat raw or in a pie."
+  },
+  {
+    "id":9,"title":"Poire","title_ar":"كمثرى","title_en":"Pear","src":"assets/puzzles/2/poire.png",
+    "description_fr":"La poire est douce et juteuse, souvent verte ou jaune. Elle a une forme allongée et se mange crue ou cuite dans des desserts.",
+    "description_ar":"الكمثرى حلوة وعصيرية، غالباً خضراء أو صفراء. لها شكل مستطيل ويمكن أكلها مباشرة أو مطبوخة في الحلويات.",
+    "description_en":"The pear is sweet and juicy, often green or yellow. It has an elongated shape and can be eaten raw or cooked in desserts."
+  },
+  {
+    "id":10,"title":"Cerise","title_ar":"كرز","title_en":"Cherry","src":"assets/puzzles/2/cerise.png",
+    "description_fr":"La cerise est petite, rouge et sucrée. Elle pousse sur les arbres et est délicieuse à manger nature ou dans des gâteaux.",
+    "description_ar":"الكرزة صغيرة وحمراء وحلوة. تنمو على الأشجار ولذيذة للأكل مباشرة أو في الكعك.",
+    "description_en":"The cherry is small, red, and sweet. It grows on trees and is delicious to eat raw or in cakes."
+  },
+  {
+    "id":11,"title":"Melon","title_ar":"شمام","title_en":"Melon","src":"assets/puzzles/2/melon.png",
+    "description_fr":"Le melon est rond et sucré, avec une chair orange ou verte. Il est juteux et rafraîchissant en été.",
+    "description_ar":"الشمام مستدير وحلو، له لحم برتقالي أو أخضر. عصيري ومنعش في الصيف.",
+    "description_en":"The melon is round and sweet, with orange or green flesh. It is juicy and refreshing in summer."
+  },
+  {
+    "id":12,"title":"Pastèque","title_ar":"بطيخ","title_en":"Watermelon","src":"assets/puzzles/2/pasteque.png",
+    "description_fr":"La pastèque est grosse et verte à l'extérieur avec une chair rouge et juteuse. Parfaite pour se rafraîchir en été.",
+    "description_ar":"البطيخ كبير وأخضر من الخارج ولحمه أحمر وعصيري. مثالي للانتعاش في الصيف.",
+    "description_en":"The watermelon is large and green on the outside with red, juicy flesh. Perfect for refreshing in summer."
+  },
+  {
+    "id":13,"title":"Mangue","title_ar":"مانجو","title_en":"Mango","src":"assets/puzzles/2/mangue.png",
+    "description_fr":"La mangue est douce, juteuse et tropicale. Elle est orange à l'intérieur et parfaite à manger nature ou en smoothie.",
+    "description_ar":"المانجو حلوة وعصيرية واستوائية. لونها برتقالي من الداخل، مثالية للأكل مباشرة أو في العصائر.",
+    "description_en":"The mango is sweet, juicy, and tropical. It is orange inside and perfect to eat raw or in a smoothie."
+  },
+  {
+    "id":14,"title":"Abricot","title_ar":"مشمش","title_en":"Apricot","src":"assets/puzzles/2/abricot.png",
+    "description_fr":"L'abricot est petit, orange et sucré. On peut le manger nature, en confiture ou dans des desserts.",
+    "description_ar":"المشمش صغير وبرتقالي وحلو. يمكن أكله كما هو أو في المربى أو الحلويات.",
+    "description_en":"The apricot is small, orange, and sweet. You can eat it raw, in jam, or in desserts."
+  },
+  {
+    "id":15,"title":"Prune","title_ar":"خوخية","title_en":"Plum","src":"assets/puzzles/2/prune.png",
+    "description_fr":"La prune est ronde ou ovale, violette ou rouge. Elle est sucrée et parfaite pour manger nature ou en confiture.",
+    "description_ar":"الخَوخية مستديرة أو بيضاوية، بنفسجية أو حمراء. حلوة ومثالية للأكل مباشرة أو في المربى.",
+    "description_en":"The plum is round or oval, purple or red. It is sweet and perfect to eat raw or in jam."
+  },
+  {
+    "id":16,"title":"Carotte","title_ar":"جزر","title_en":"Carrot","src":"assets/puzzles/2/carotte.png",
+    "description_fr":"La carotte est longue et orange. Elle est croquante et bonne pour les yeux. On peut la manger crue ou cuite.",
+    "description_ar":"الجزر طويل وبرتقالي. مقرمش ومفيد للعينين. يمكن أكله نيئاً أو مطبوخاً.",
+    "description_en":"The carrot is long and orange. It is crunchy and good for the eyes. You can eat it raw or cooked."
+  },
+  {
+    "id":17,"title":"Tomate","title_ar":"طماطم","title_en":"Tomato","src":"assets/puzzles/2/tomate.png",
+    "description_fr":"La tomate est rouge, ronde et juteuse. Elle est utilisée dans les salades, les sauces et les plats cuisinés.",
+    "description_ar":"الطماطم حمراء ومستديرة وعصيرية. تستخدم في السلطات والصلصات والأطباق المطبوخة.",
+    "description_en":"The tomato is red, round, and juicy. It is used in salads, sauces, and cooked dishes."
+  },
+  {
+    "id":18,"title":"Concombre","title_ar":"خيار","title_en":"Cucumber","src":"assets/puzzles/2/concombre.png",
+    "description_fr":"Le concombre est long et vert. Il est croquant et frais, parfait pour les salades.",
+    "description_ar":"الخيار طويل وأخضر. مقرمش ومنعش، مثالي للسلطات.",
+    "description_en":"The cucumber is long and green. It is crunchy and fresh, perfect for salads."
+  },
+  {
+    "id":19,"title":"Poivron","title_ar":"فلفل","title_en":"Bell Pepper","src":"assets/puzzles/2/poivron.png",
+    "description_fr":"Le poivron peut être rouge, vert ou jaune. Il est croquant et sucré, idéal dans les salades ou les plats sautés.",
+    "description_ar":"الفلفل يمكن أن يكون أحمر أو أخضر أو أصفر. مقرمش وحلو، مثالي في السلطات أو الأطباق المقلية.",
+    "description_en":"The bell pepper can be red, green, or yellow. It is crunchy and sweet, ideal in salads or stir-fried dishes."
+  },
+  {
+    "id":20,"title":"Chou","title_ar":"كرنب","title_en":"Cabbage","src":"assets/puzzles/2/chou.png",
+    "description_fr":"Le chou est rond et vert ou violet. Il est croquant et utilisé dans les salades, les soupes et les plats cuits.",
+    "description_ar":"الكرنب مستدير وأخضر أو بنفسجي. مقرمش ويستخدم في السلطات والشوربات والأطباق المطبوخة.",
+    "description_en":"The cabbage is round and green or purple. It is crunchy and used in salads, soups, and cooked dishes."
+  },
+  {
+    "id":21,"title":"Laitue","title_ar":"خس","title_en":"Lettuce","src":"assets/puzzles/2/laitue.png",
+    "description_fr":"La laitue est verte avec des feuilles croquantes. Elle est parfaite pour les salades et sandwiches.",
+    "description_ar":"الخس أخضر بأوراق مقرمشة. مثالي للسلطات والسندويشات.",
+    "description_en":"Lettuce is green with crunchy leaves. It is perfect for salads and sandwiches."
+  },
+  {
+    "id":22,"title":"Épinard","title_ar":"سبانخ","title_en":"Spinach","src":"assets/puzzles/2/epinard.png",
+    "description_fr":"L'épinard a de grandes feuilles vertes. Il est nutritif et utilisé dans les soupes, omelettes et plats cuits.",
+    "description_ar":"السبانخ له أوراق خضراء كبيرة. مغذي ويستخدم في الشوربات والعجة والأطباق المطبوخة.",
+    "description_en":"Spinach has large green leaves. It is nutritious and used in soups, omelets, and cooked dishes."
+  },
+  {
+    "id":23,"title":"Betterave","title_ar":"شمندر","title_en":"Beetroot","src":"assets/puzzles/2/betterave.png",
+    "description_fr":"La betterave est ronde et rouge foncé. Elle est sucrée et utilisée dans les salades ou cuite comme légume.",
+    "description_ar":"الشمندر مستدير وأحمر غامق. حلو ويستخدم في السلطات أو مطبوخ كخضار.",
+    "description_en":"The beetroot is round and dark red. It is sweet and used in salads or cooked as a vegetable."
+  },
+  {
+    "id":24,"title":"Courgette","title_ar":"كوسة","title_en":"Zucchini","src":"assets/puzzles/2/courgette.png",
+    "description_fr":"La courgette est longue et verte. Elle est douce et utilisée dans les plats sautés, gratins et soupes.",
+    "description_ar":"الكوسة طويلة وخضراء. لطيفة وتستخدم في الأطباق المقلية والمخبوزة والشوربات.",
+    "description_en":"The zucchini is long and green. It is mild and used in stir-fries, gratins, and soups."
+  },
+  {
+    "id":25,"title":"Aubergine","title_ar":"باذنجان","title_en":"Eggplant","src":"assets/puzzles/2/aubergine.png",
+    "description_fr":"L'aubergine est violette et allongée. Elle est utilisée dans les plats cuisinés, rôtis ou en ratatouille.",
+    "description_ar":"الباذنجان بنفسجي وطويل. يستخدم في الأطباق المطبوخة أو المشوية أو في راتاتوي.",
+    "description_en":"The eggplant is purple and elongated. It is used in cooked dishes, roasted, or in ratatouille."
+  },
+  {
+    "id":26,"title":"Navet","title_ar":"لفت","title_en":"Turnip","src":"assets/puzzles/2/navet.png",
+    "description_fr":"Le navet est rond et blanc avec une pointe violette parfois. Il est croquant et utilisé dans les soupes ou plats cuits.",
+    "description_ar":"اللفت مستدير وأبيض مع طرف أرجواني أحياناً. مقرمش ويستخدم في الشوربات أو الأطباق المطبوخة.",
+    "description_en":"The turnip is round and white with sometimes a purple tip. It is crunchy and used in soups or cooked dishes."
+  },
+  {
+    "id":27,"title":"Radis","title_ar":"فجل","title_en":"Radish","src":"assets/puzzles/2/radis.png",
+    "description_fr":"Le radis est petit et rouge avec une chair blanche. Il est croquant et piquant, parfait en salade.",
+    "description_ar":"الفجل صغير وأحمر مع لحم أبيض. مقرمش وحار قليلاً، مثالي في السلطة.",
+    "description_en":"The radish is small and red with white flesh. It is crunchy and slightly spicy, perfect in salads."
+  },
+  {
+    "id":28,"title":"Citrouille","title_ar":"يقطين","title_en":"Pumpkin","src":"assets/puzzles/2/citrouille.png",
+    "description_fr":"La citrouille est grosse et orange. Elle est douce et utilisée pour les soupes, desserts ou décorations d'Halloween.",
+    "description_ar":"اليقطين كبير وبرتقالي. حلو ويستخدم في الشوربات، الحلويات أو زينة الهالوين.",
+    "description_en":"The pumpkin is large and orange. It is sweet and used for soups, desserts, or Halloween decorations."
+  },
+  {
+    "id":29,"title":"Patate","title_ar":"بطاطس","title_en":"Potato","src":"assets/puzzles/2/patate.png",
+    "description_fr":"La patate est brune à l'extérieur et blanche à l'intérieur. Elle est cuite, frite ou rôtie et très nourrissante.",
+    "description_ar":"البطاطس بنية من الخارج وبيضاء من الداخل. تطهى، تقلى أو تشوى ومغذية جداً.",
+    "description_en":"The potato is brown on the outside and white inside. It can be cooked, fried, or roasted and is very nutritious."
+  },
+  {
+    "id":30,"title":"Oignon","title_ar":"بصل","title_en":"Onion","src":"assets/puzzles/2/oignon.png",
+    "description_fr":"L'oignon est rond et a des couches blanches ou rouges. Il est utilisé pour parfumer de nombreux plats.",
+    "description_ar":"البصل مستدير وله طبقات بيضاء أو حمراء. يستخدم لإضافة نكهة للعديد من الأطباق.",
+    "description_en":"The onion is round with white or red layers. It is used to flavor many dishes."
+  },
+  {
+    "id":31,"title":"Ail","title_ar":"ثوم","title_en":"Garlic","src":"assets/puzzles/2/ail.png",
+    "description_fr":"L'ail est petit et blanc. Il est très parfumé et utilisé pour cuisiner et assaisonner les plats.",
+    "description_ar":"الثوم صغير وأبيض. ذو رائحة قوية ويستخدم في الطهي وتتبيل الأطعمة.",
+    "description_en":"Garlic is small and white. It is very aromatic and used for cooking and seasoning dishes."
+  },
+  {
+    "id":32,"title":"Poireau","title_ar":"كراث","title_en":"Leek","src":"assets/puzzles/2/poireau.png",
+    "description_fr":"Le poireau est long avec une base blanche et des feuilles vertes. Il est utilisé dans les soupes et plats mijotés.",
+    "description_ar":"الكراث طويل مع قاعدة بيضاء وأوراق خضراء. يستخدم في الشوربات والأطباق المطبوخة.",
+    "description_en":"The leek is long with a white base and green leaves. It is used in soups and stews."
+  },
+  {
+    "id":33,"title":"Kale","title_ar":"كال","title_en":"Kale","src":"assets/puzzles/2/kale.png",
+    "description_fr":"Le kale a de grandes feuilles vert foncé et est très nutritif. Il peut être utilisé en salade, soupe ou sauté.",
+    "description_ar":"الكال له أوراق كبيرة داكنة اللون ومغذي جداً. يمكن استخدامه في السلطة، الشوربة أو مقلي.",
+    "description_en":"Kale has large dark green leaves and is very nutritious. It can be used in salads, soups, or stir-fries."
+  },
+  {
+    "id":34,"title":"Céleri","title_ar":"كرفس","title_en":"Celery","src":"assets/puzzles/2/celeri.png",
+    "description_fr":"Le céleri est vert et croquant. Il est utilisé dans les soupes, salades et comme snack.",
+    "description_ar":"الكرفس أخضر ومقرمش. يستخدم في الشوربات، السلطات وكوجبة خفيفة.",
+    "description_en":"Celery is green and crunchy. It is used in soups, salads, and as a snack."
+  },
+  {
+    "id":35,"title":"Chou-fleur","title_ar":"زهرة","title_en":"Cauliflower","src":"assets/puzzles/2/chou_fleur.png",
+    "description_fr":"Le chou-fleur est blanc et rond avec des petites fleurs compactes. Il est utilisé cuit, en soupe ou cru en salade.",
+    "description_ar":"الزهرة بيضاء ومستديرة مع أزهار صغيرة متراصة. يستخدم مطبوخاً، في الشوربة أو نيئاً في السلطة.",
+    "description_en":"Cauliflower is white and round with small compact florets. It is used cooked, in soup, or raw in salad."
+  },
+  {
+    "id":36,"title":"Brocoli","title_ar":"بروكلي","title_en":"Broccoli","src":"assets/puzzles/2/brocoli.png",
+    "description_fr":"Le brocoli est vert et ressemble à un petit arbre. Il est nutritif et utilisé cuit ou en salade.",
+    "description_ar":"البروكلي أخضر ويشبه شجرة صغيرة. مغذي ويستخدم مطبوخاً أو في السلطة.",
+    "description_en":"Broccoli is green and looks like a small tree. It is nutritious and used cooked or in salad."
+  },
+  {
+    "id":37,"title":"Figue","title_ar":"تين","title_en":"Fig","src":"assets/puzzles/2/figue.png",
+    "description_fr":"La figue est douce et violette ou verte. Elle est juteuse et se mange nature ou en dessert.",
+    "description_ar":"التين حلو بنفسجي أو أخضر. عصيري ويؤكل مباشرة أو في الحلويات.",
+    "description_en":"The fig is sweet and purple or green. It is juicy and eaten raw or in desserts."
+  },
+  {
+    "id":38,"title":"Grenade","title_ar":"رمان","title_en":"Pomegranate","src":"assets/puzzles/2/grenade.png",
+    "description_fr":"La grenade contient de nombreuses graines rouges et juteuses. Elle est sucrée et légèrement acidulée.",
+    "description_ar":"الرمان يحتوي على العديد من البذور الحمراء والعصيرية. حلو وحامض قليلاً.",
+    "description_en":"The pomegranate contains many red juicy seeds. It is sweet and slightly tart."
+  },
+  {
+    "id":39,"title":"Noix de coco","title_ar":"جوز الهند","title_en":"Coconut","src":"assets/puzzles/2/noix_de_coco.png",
+    "description_fr":"La noix de coco a une coque brune dure et une chair blanche. Elle est utilisée pour l'eau, le lait ou râpée en dessert.",
+    "description_ar":"جوز الهند له قشرة صلبة بنية ولحم أبيض. يستخدم لماءه، حليبه أو مبشور في الحلويات.",
+    "description_en":"Coconut has a hard brown shell and white flesh. It is used for water, milk, or grated in desserts."
+  },
+  {
+    "id":40,"title":"Avocat","title_ar":"أفوكادو","title_en":"Avocado","src":"assets/puzzles/2/avocat.png",
+    "description_fr":"L'avocat est vert et crémeux à l'intérieur. Il est nutritif et utilisé dans les salades, sandwiches ou guacamole.",
+    "description_ar":"الأفوكادو أخضر وكريمي من الداخل. مغذي ويستخدم في السلطات، السندويشات أو الغواكامولي.",
+    "description_en":"Avocado is green and creamy inside. It is nutritious and used in salads, sandwiches, or guacamole."
+  }
+]

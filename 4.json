@@ -1,0 +1,1203 @@
+[
+  {
+    "id":1,"title":"Chaise","title_ar":"كرسي","title_en":"Chair","src":"assets/puzzles/maison/chaise.png",
+    "description_fr":"Une chaise est un meuble sur lequel on peut s'asseoir.",
+    "description_ar":"الكرسي هو قطعة أثاث يمكن الجلوس عليها.",
+    "description_en":"A chair is a piece of furniture that you can sit on."
+  },
+  {
+    "id":2,"title":"Table","title_ar":"طاولة","title_en":"Table","src":"assets/puzzles/maison/table.png",
+    "description_fr":"Une table est un meuble avec une surface plane pour poser des objets ou manger.",
+    "description_ar":"الطاولة هي قطعة أثاث لها سطح مستوٍ لوضع الأشياء أو لتناول الطعام.",
+    "description_en":"A table is a piece of furniture with a flat surface to place objects or eat on."
+  },
+  {
+    "id":3,"title":"Lit","title_ar":"سرير","title_en":"Bed","src":"assets/puzzles/maison/lit.png",
+    "description_fr":"Un lit est un meuble pour dormir ou se reposer.",
+    "description_ar":"السرير هو قطعة أثاث للنوم أو الاستراحة.",
+    "description_en":"A bed is a piece of furniture for sleeping or resting."
+  },
+  {
+    "id":4,"title":"Armoire","title_ar":"خزانة","title_en":"Wardrobe","src":"assets/puzzles/maison/armoire.png",
+    "description_fr":"Une armoire est un meuble pour ranger les vêtements ou objets personnels.",
+    "description_ar":"الخزانة هي قطعة أثاث لتخزين الملابس أو الأشياء الشخصية.",
+    "description_en":"A wardrobe is a piece of furniture for storing clothes or personal items."
+  },
+  {
+    "id":5,"title":"Canapé","title_ar":"أريكة","title_en":"Sofa","src":"assets/puzzles/maison/canape.png",
+    "description_fr":"Un canapé est un siège confortable pour plusieurs personnes.",
+    "description_ar":"الأريكة هي مقعد مريح لعدة أشخاص.",
+    "description_en":"A sofa is a comfortable seat for several people."
+  },
+  {
+    "id":6,"title":"Lampe","title_ar":"مصباح","title_en":"Lamp","src":"assets/puzzles/maison/lampe.png",
+    "description_fr":"Une lampe sert à éclairer une pièce ou un espace.",
+    "description_ar":"المصباح يستخدم لإضاءة الغرفة أو المكان.",
+    "description_en":"A lamp is used to light up a room or space."
+  },
+  {
+    "id":7,"title":"Réfrigérateur","title_ar":"ثلاجة","title_en":"Refrigerator","src":"assets/puzzles/maison/refrigerateur.png",
+    "description_fr":"Le réfrigérateur est un appareil pour conserver les aliments au frais.",
+    "description_ar":"الثلاجة هي جهاز لحفظ الطعام طازجاً.",
+    "description_en":"The refrigerator is an appliance to keep food fresh."
+  },
+  {
+    "id":8,"title":"Four","title_ar":"فرن","title_en":"Oven","src":"assets/puzzles/maison/four.png",
+    "description_fr":"Un four sert à cuire ou chauffer des aliments.",
+    "description_ar":"الفرن يستخدم لطهي أو تسخين الطعام.",
+    "description_en":"An oven is used to cook or heat food."
+  },
+  {
+    "id":9,"title":"Micro-ondes","title_ar":"ميكروويف","title_en":"Microwave","src":"assets/puzzles/maison/microondes.png",
+    "description_fr":"Le micro-ondes permet de réchauffer rapidement les aliments.",
+    "description_ar":"الميكروويف يسمح بتسخين الطعام بسرعة.",
+    "description_en":"The microwave allows you to quickly heat food."
+  },
+  {
+    "id":10,"title":"Télévision","title_ar":"تلفاز","title_en":"Television","src":"assets/puzzles/maison/television.png",
+    "description_fr":"La télévision sert à regarder des émissions, films ou informations.",
+    "description_ar":"التلفاز يستخدم لمشاهدة البرامج والأفلام والأخبار.",
+    "description_en":"The television is used to watch shows, movies, or news."
+  },
+  {
+    "id":11,"title":"Ordinateur","title_ar":"حاسوب","title_en":"Computer","src":"assets/puzzles/maison/ordinateur.png",
+    "description_fr":"Un ordinateur est un appareil pour traiter des informations et naviguer sur Internet.",
+    "description_ar":"الحاسوب هو جهاز لمعالجة المعلومات والتصفح على الإنترنت.",
+    "description_en":"A computer is a device for processing information and browsing the internet."
+  },
+  {
+    "id":12,"title":"Téléphone","title_ar":"هاتف","title_en":"Telephone","src":"assets/puzzles/maison/telephone.png",
+    "description_fr":"Le téléphone sert à communiquer avec d'autres personnes à distance.",
+    "description_ar":"الهاتف يستخدم للتواصل مع الآخرين عن بعد.",
+    "description_en":"The telephone is used to communicate with others over a distance."
+  },
+  {
+    "id":13,"title":"Livre","title_ar":"كتاب","title_en":"Book","src":"assets/puzzles/maison/livre.png",
+    "description_fr":"Un livre contient des textes, histoires ou informations à lire.",
+    "description_ar":"الكتاب يحتوي على نصوص أو قصص أو معلومات للقراءة.",
+    "description_en":"A book contains texts, stories, or information to read."
+  },
+  {
+    "id":14,"title":"Tasse","title_ar":"فنجان","title_en":"Cup","src":"assets/puzzles/maison/tasse.png",
+    "description_fr":"Une tasse est un petit récipient pour boire des liquides comme le café ou le thé.",
+    "description_ar":"الفنجان هو وعاء صغير لشرب السوائل مثل القهوة أو الشاي.",
+    "description_en":"A cup is a small container for drinking liquids like coffee or tea."
+  },
+  {
+    "id":15,"title":"Assiette","title_ar":"صحن","title_en":"Plate","src":"assets/puzzles/maison/assiette.png",
+    "description_fr":"Une assiette sert à poser et présenter les aliments pour manger.",
+    "description_ar":"الصحن يستخدم لوضع الطعام وتقديمه للأكل.",
+    "description_en":"A plate is used to hold and present food for eating."
+  },
+  {
+    "id":16,"title":"Casserole","title_ar":"قدر","title_en":"Pot","src":"assets/puzzles/maison/casserole.png",
+    "description_fr":"Une casserole est un ustensile pour cuisiner des aliments sur le feu.",
+    "description_ar":"القدر هو وعاء للطهي على النار.",
+    "description_en":"A pot is a utensil for cooking food over heat."
+  },
+  {
+    "id":17,"title":"Balai","title_ar":"مكنسة","title_en":"Broom","src":"assets/puzzles/maison/balai.png",
+    "description_fr":"Le balai sert à nettoyer le sol en poussant la poussière et les saletés.",
+    "description_ar":"المكنسة تستخدم لتنظيف الأرضية ودفع الغبار والأوساخ.",
+    "description_en":"The broom is used to clean the floor by sweeping dust and dirt."
+  },
+  {
+    "id":18,"title":"Seau","title_ar":"دلو","title_en":"Bucket","src":"assets/puzzles/maison/seau.png",
+    "description_fr":"Un seau est un récipient pour transporter ou contenir de l'eau ou d'autres liquides.",
+    "description_ar":"الدلو هو وعاء لنقل أو احتواء الماء أو السوائل الأخرى.",
+    "description_en":"A bucket is a container used to carry or hold water or other liquids."
+  },
+  {
+    "id":19,"title":"Voiture jouet","title_ar":"سيارة لعبة","title_en":"Toy Car","src":"assets/puzzles/maison/voiture_jouet.png",
+    "description_fr":"Une voiture jouet est un petit modèle de voiture pour les enfants.",
+    "description_ar":"سيارة اللعبة هي نموذج صغير للسيارة للأطفال.",
+    "description_en":"A toy car is a small model car for children."
+  },
+  {
+    "id":20,"title":"Peluche","title_ar":"دمية محشوة","title_en":"Stuffed Toy","src":"assets/puzzles/maison/peluche.png",
+    "description_fr":"Une peluche est un jouet en tissu doux, souvent en forme d'animaux ou de personnages.",
+    "description_ar":"الدمية المحشوة هي لعبة من القماش الناعم غالباً على شكل حيوانات أو شخصيات.",
+    "description_en":"A stuffed toy is a soft fabric toy, often shaped like animals or characters."
+  },
+  {
+    "id":21,"title":"Tapis","title_ar":"سجادة","title_en":"Carpet","src":"assets/puzzles/maison/tapis.png",
+    "description_fr":"Un tapis est un revêtement de sol décoratif et confortable.",
+    "description_ar":"السجادة هي غطاء أرضي زخرفي ومريح.",
+    "description_en":"A carpet is a decorative and comfortable floor covering."
+  },
+  {
+    "id":22,"title":"Rideau","title_ar":"ستارة","title_en":"Curtain","src":"assets/puzzles/maison/rideau.png",
+    "description_fr":"Un rideau est un tissu servant à couvrir une fenêtre pour filtrer la lumière ou préserver l'intimité.",
+    "description_ar":"الستارة هي قماش لتغطية النافذة لتصفية الضوء أو الحفاظ على الخصوصية.",
+    "description_en":"A curtain is a fabric used to cover a window to filter light or maintain privacy."
+  },
+  {
+    "id":23,"title":"Coussin","title_ar":"وسادة","title_en":"Cushion","src":"assets/puzzles/maison/coussin.png",
+    "description_fr":"Un coussin est un petit support doux pour s'asseoir ou se reposer.",
+    "description_ar":"الوسادة هي دعامة صغيرة وناعمة للجلوس أو الاستراحة.",
+    "description_en":"A cushion is a small soft support for sitting or resting."
+  },
+  {
+    "id":24,"title":"Horloge","title_ar":"ساعة","title_en":"Clock","src":"assets/puzzles/maison/horloge.png",
+    "description_fr":"Une horloge sert à indiquer l'heure.",
+    "description_ar":"الساعة تستخدم لمعرفة الوقت.",
+    "description_en":"A clock is used to show the time."
+  },
+  {
+    "id":25,"title":"Miroir","title_ar":"مرآة","title_en":"Mirror","src":"assets/puzzles/maison/miroir.png",
+    "description_fr":"Un miroir reflète les images et permet de se regarder.",
+    "description_ar":"المرآة تعكس الصور وتسمح بالنظر إلى النفس.",
+    "description_en":"A mirror reflects images and allows you to see yourself."
+  },
+  {
+    "id":26,"title":"Bureau","title_ar":"مكتب","title_en":"Desk","src":"assets/puzzles/maison/bureau.png",
+    "description_fr":"Un bureau est un meuble pour travailler ou étudier.",
+    "description_ar":"المكتب هو قطعة أثاث للعمل أو الدراسة.",
+    "description_en":"A desk is a piece of furniture for working or studying."
+  },
+  {
+    "id":27,"title":"Tabouret","title_ar":"كرسي قصير","title_en":"Stool","src":"assets/puzzles/maison/tabouret.png",
+    "description_fr":"Un tabouret est un siège simple et sans dossier.",
+    "description_ar":"الكرسي القصير هو مقعد بسيط بدون ظهر.",
+    "description_en":"A stool is a simple seat without a backrest."
+  },
+  {
+    "id":28,"title":"Fauteuil","title_ar":"كرسي بذراعين","title_en":"Armchair","src":"assets/puzzles/maison/fauteuil.png",
+    "description_fr":"Un fauteuil est un siège confortable avec des accoudoirs.",
+    "description_ar":"كرسي بذراعين هو مقعد مريح مزود بمساند للذراعين.",
+    "description_en":"An armchair is a comfortable seat with armrests."
+  },
+  {
+    "id":29,"title":"Lave-linge","title_ar":"غسالة","title_en":"Washing Machine","src":"assets/puzzles/maison/lave_linge.png",
+    "description_fr":"Un lave-linge est un appareil pour laver le linge automatiquement.",
+    "description_ar":"الغسالة هي جهاز لغسل الملابس تلقائيًا.",
+    "description_en":"A washing machine is a device to automatically wash clothes."
+  },
+  {
+    "id":30,"title":"Sèche-linge","title_ar":"مجفف","title_en":"Dryer","src":"assets/puzzles/maison/seche_linge.png",
+    "description_fr":"Un sèche-linge sert à sécher le linge après le lavage.",
+    "description_ar":"المجفف يستخدم لتجفيف الملابس بعد الغسيل.",
+    "description_en":"A dryer is used to dry clothes after washing."
+  },
+  {
+    "id":31,"title":"Aspirateur","title_ar":"مكنسة كهربائية","title_en":"Vacuum Cleaner","src":"assets/puzzles/maison/aspirateur.png",
+    "description_fr":"Un aspirateur sert à nettoyer le sol en aspirant la poussière et les saletés.",
+    "description_ar":"المكنسة الكهربائية تستخدم لتنظيف الأرضية عن طريق شفط الغبار والأوساخ.",
+    "description_en":"A vacuum cleaner is used to clean the floor by sucking up dust and dirt."
+  },
+  {
+    "id":32,"title":"Cafetière","title_ar":"آلة القهوة","title_en":"Coffee Maker","src":"assets/puzzles/maison/cafetiere.png",
+    "description_fr":"Une cafetière prépare du café.",
+    "description_ar":"آلة القهوة تحضر القهوة.",
+    "description_en":"A coffee maker brews coffee."
+  },
+  {
+    "id":33,"title":"Grille-pain","title_ar":"محمصة خبز","title_en":"Toaster","src":"assets/puzzles/maison/grille_pain.png",
+    "description_fr":"Un grille-pain sert à dorer ou griller du pain.",
+    "description_ar":"المحمصة تستخدم لتحميص الخبز.",
+    "description_en":"A toaster is used to brown or toast bread."
+  },
+  {
+    "id":34,"title":"Bol","title_ar":"وعاء","title_en":"Bowl","src":"assets/puzzles/maison/bol.png",
+    "description_fr":"Un bol est un récipient pour contenir des aliments liquides ou solides.",
+    "description_ar":"الوعاء هو وعاء يحتوي على الطعام السائل أو الصلب.",
+    "description_en":"A bowl is a container for holding liquid or solid food."
+  },
+  {
+    "id":35,"title":"Verre","title_ar":"كأس","title_en":"Glass","src":"assets/puzzles/maison/verre.png",
+    "description_fr":"Un verre sert à boire des liquides.",
+    "description_ar":"الكأس يستخدم لشرب السوائل.",
+    "description_en":"A glass is used to drink liquids."
+  },
+  {
+    "id":36,"title":"Couverts","title_ar":"أدوات المائدة","title_en":"Cutlery","src":"assets/puzzles/maison/couverts.png",
+    "description_fr":"Les couverts sont des ustensiles pour manger, comme la fourchette et le couteau.",
+    "description_ar":"أدوات المائدة هي أدوات لتناول الطعام مثل الشوكة والسكين.",
+    "description_en":"Cutlery are utensils for eating, such as fork and knife."
+  },
+  {
+    "id":37,"title":"Saladier","title_ar":"سلطانية","title_en":"Salad Bowl","src":"assets/puzzles/maison/saladier.png",
+    "description_fr":"Un saladier est un grand bol pour préparer ou servir des salades.",
+    "description_ar":"السلطانية هي وعاء كبير لتحضير أو تقديم السلطات.",
+    "description_en":"A salad bowl is a large bowl for preparing or serving salads."
+  },
+  {
+    "id":38,"title":"Poêle","title_ar":"مقلاة","title_en":"Frying Pan","src":"assets/puzzles/maison/poele.png",
+    "description_fr":"Une poêle sert à cuire les aliments sur le feu.",
+    "description_ar":"المقلاة تستخدم لطهي الطعام على النار.",
+    "description_en":"A frying pan is used to cook food over heat."
+  },
+  {
+    "id":39,"title":"Presse-agrumes","title_ar":"عصارة","title_en":"Juicer","src":"assets/puzzles/maison/presse_agrumes.png",
+    "description_fr":"Un presse-agrumes sert à extraire le jus des fruits.",
+    "description_ar":"العصارة تستخدم لاستخراج عصير الفاكهة.",
+    "description_en":"A juicer is used to extract juice from fruits."
+  },
+  {
+    "id":40,"title":"Vase","title_ar":"مزهرية","title_en":"Vase","src":"assets/puzzles/maison/vase.png",
+    "description_fr":"Un vase sert à contenir des fleurs.",
+    "description_ar":"المزهرية تستخدم لوضع الزهور.",
+    "description_en":"A vase is used to hold flowers."
+  },
+  {
+    "id":41,"title":"Coffre","title_ar":"صندوق","title_en":"Chest","src":"assets/puzzles/maison/coffre.png",
+    "description_fr":"Un coffre est un grand contenant pour ranger des objets.",
+    "description_ar":"الصندوق هو وعاء كبير لتخزين الأشياء.",
+    "description_en":"A chest is a large container for storing items."
+  },
+  {
+    "id":42,"title":"Chaise longue","title_ar":"كرسي استلقاء","title_en":"Lounge Chair","src":"assets/puzzles/maison/chaise_longue.png",
+    "description_fr":"Une chaise longue est un siège allongé pour se détendre.",
+    "description_ar":"كرسي الاستلقاء هو مقعد ممدود للاسترخاء.",
+    "description_en":"A lounge chair is an elongated seat for relaxing."
+  },
+  {
+    "id":43,"title":"Bibliothèque","title_ar":"مكتبة","title_en":"Bookshelf","src":"assets/puzzles/maison/bibliotheque.png",
+    "description_fr":"Une bibliothèque est un meuble pour ranger des livres.",
+    "description_ar":"المكتبة هي قطعة أثاث لتخزين الكتب.",
+    "description_en":"A bookshelf is a piece of furniture for storing books."
+  },
+  {
+    "id":44,"title":"Commode","title_ar":"خزانة صغيرة","title_en":"Dresser","src":"assets/puzzles/maison/commode.png",
+    "description_fr":"Une commode est un meuble avec des tiroirs pour ranger les vêtements.",
+    "description_ar":"الخزانة الصغيرة هي قطعة أثاث بها أدراج لتخزين الملابس.",
+    "description_en":"A dresser is a piece of furniture with drawers for storing clothes."
+  },
+  {
+    "id":45,"title":"Étagère","title_ar":"رف","title_en":"Shelf","src":"assets/puzzles/maison/etagere.png",
+    "description_fr":"Une étagère sert à poser des objets pour les organiser ou les exposer.",
+    "description_ar":"الرف يستخدم لوضع الأشياء لتنظيمها أو عرضها.",
+    "description_en":"A shelf is used to place items for organizing or displaying them."
+  },
+  {
+    "id":46,"title":"Lampadaire","title_ar":"مصباح أرضي","title_en":"Floor Lamp","src":"assets/puzzles/maison/lampadaire.png",
+    "description_fr":"Un lampadaire est une lampe haute qui éclaire une pièce.",
+    "description_ar":"المصباح الأرضي هو مصباح طويل ينير الغرفة.",
+    "description_en":"A floor lamp is a tall lamp that lights up a room."
+  },
+  {
+    "id":47,"title":"Climatiseur","title_ar":"مكيف هواء","title_en":"Air Conditioner","src":"assets/puzzles/maison/climatiseur.png",
+    "description_fr":"Un climatiseur régule la température et rafraîchit l'air.",
+    "description_ar":"مكيف الهواء ينظم درجة الحرارة ويبرد الهواء.",
+    "description_en":"An air conditioner regulates temperature and cools the air."
+  },
+  {
+    "id":48,"title":"Ventilateur","title_ar":"مروحة","title_en":"Fan","src":"assets/puzzles/maison/ventilateur.png",
+    "description_fr":"Un ventilateur sert à créer un courant d'air pour rafraîchir.",
+    "description_ar":"المروحة تستخدم لإحداث تيار هواء لتبريد المكان.",
+    "description_en":"A fan is used to create airflow to cool down a space."
+  },
+  {
+    "id":49,"title":"Rideau de douche","title_ar":"ستارة الحمام","title_en":"Shower Curtain","src":"assets/puzzles/maison/rideau_douche.png",
+    "description_fr":"Un rideau de douche protège la salle de bain des éclaboussures.",
+    "description_ar":"ستارة الحمام تحمي الحمام من الرذاذ.",
+    "description_en":"A shower curtain protects the bathroom from splashes."
+  },
+  {
+    "id":50,"title":"Serviette","title_ar":"منشفة","title_en":"Towel","src":"assets/puzzles/maison/serviette.png",
+    "description_fr":"Une serviette sert à s'essuyer après la douche ou le bain.",
+    "description_ar":"المنشفة تستخدم لتجفيف الجسم بعد الاستحمام.",
+    "description_en":"A towel is used to dry oneself after a shower or bath."
+  },
+  {
+    "id":51,"title":"Savon","title_ar":"صابون","title_en":"Soap","src":"assets/puzzles/maison/savon.png",
+    "description_fr":"Le savon sert à nettoyer le corps et les mains.",
+    "description_ar":"الصابون يستخدم لتنظيف الجسم واليدين.",
+    "description_en":"Soap is used to clean the body and hands."
+  },
+  {
+    "id":52,"title":"Brosse à dents","title_ar":"فرشاة أسنان","title_en":"Toothbrush","src":"assets/puzzles/maison/brosse_dents.png",
+    "description_fr":"Une brosse à dents sert à nettoyer les dents.",
+    "description_ar":"فرشاة الأسنان تستخدم لتنظيف الأسنان.",
+    "description_en":"A toothbrush is used to clean the teeth."
+  },
+  {
+    "id":53,"title":"Dentifrice","title_ar":"معجون أسنان","title_en":"Toothpaste","src":"assets/puzzles/maison/dentifrice.png",
+    "description_fr":"Le dentifrice s'utilise avec une brosse à dents pour laver les dents.",
+    "description_ar":"معجون الأسنان يستخدم مع فرشاة الأسنان لتنظيف الأسنان.",
+    "description_en":"Toothpaste is used with a toothbrush to clean teeth."
+  },
+  {
+    "id":54,"title":"Shampoing","title_ar":"شامبو","title_en":"Shampoo","src":"assets/puzzles/maison/shampoing.png",
+    "description_fr":"Le shampoing sert à laver les cheveux.",
+    "description_ar":"الشامبو يستخدم لغسل الشعر.",
+    "description_en":"Shampoo is used to wash hair."
+  },
+  {
+    "id":55,"title":"Gel douche","title_ar":"جل استحمام","title_en":"Shower Gel","src":"assets/puzzles/maison/gel_douche.png",
+    "description_fr":"Le gel douche sert à nettoyer le corps sous la douche.",
+    "description_ar":"جل الاستحمام يستخدم لتنظيف الجسم تحت الدش.",
+    "description_en":"Shower gel is used to clean the body in the shower."
+  },
+  {
+    "id":56,"title":"Panier à linge","title_ar":"سلة الغسيل","title_en":"Laundry Basket","src":"assets/puzzles/maison/panier_linge.png",
+    "description_fr":"Un panier à linge sert à stocker le linge sale.",
+    "description_ar":"سلة الغسيل تستخدم لتخزين الملابس المتسخة.",
+    "description_en":"A laundry basket is used to store dirty clothes."
+  },
+  {
+    "id":57,"title":"Peigne","title_ar":"مشط","title_en":"Comb","src":"assets/puzzles/maison/peigne.png",
+    "description_fr":"Un peigne sert à coiffer les cheveux.",
+    "description_ar":"المشط يستخدم لتمشيط الشعر.",
+    "description_en":"A comb is used to style hair."
+  },
+  {
+    "id":58,"title":"Brosse","title_ar":"فرشاة","title_en":"Brush","src":"assets/puzzles/maison/brosse.png",
+    "description_fr":"Une brosse sert à démêler ou coiffer les cheveux.",
+    "description_ar":"الفرشاة تستخدم لفك تشابك الشعر أو تسريحه.",
+    "description_en":"A brush is used to detangle or style hair."
+  },
+  {
+    "id":59,"title":"Chaussures","title_ar":"أحذية","title_en":"Shoes","src":"assets/puzzles/maison/chaussures.png",
+    "description_fr":"Les chaussures protègent les pieds et permettent de marcher confortablement.",
+    "description_ar":"الأحذية تحمي القدمين وتسمح بالمشي بشكل مريح.",
+    "description_en":"Shoes protect the feet and allow comfortable walking."
+  },
+  {
+    "id":60,"title":"Vêtements","title_ar":"ملابس","title_en":"Clothes","src":"assets/puzzles/maison/vetements.png",
+    "description_fr":"Les vêtements servent à couvrir le corps et à se protéger.",
+    "description_ar":"الملابس تستخدم لتغطية الجسم والحماية.",
+    "description_en":"Clothes are used to cover the body and provide protection."
+  },
+  {
+    "id":61,"title":"Sac","title_ar":"حقيبة","title_en":"Bag","src":"assets/puzzles/maison/sac.png",
+    "description_fr":"Un sac sert à transporter des objets personnels.",
+    "description_ar":"الحقيبة تستخدم لحمل الأشياء الشخصية.",
+    "description_en":"A bag is used to carry personal items."
+  },
+  {
+    "id":62,"title":"Montre","title_ar":"ساعة يد","title_en":"Watch","src":"assets/puzzles/maison/montre.png",
+    "description_fr":"Une montre sert à connaître l'heure.",
+    "description_ar":"ساعة اليد تستخدم لمعرفة الوقت.",
+    "description_en":"A watch is used to tell time."
+  },
+  {
+    "id":63,"title":"Bijoux","title_ar":"مجوهرات","title_en":"Jewelry","src":"assets/puzzles/maison/bijoux.png",
+    "description_fr":"Les bijoux sont des ornements portés pour embellir.",
+    "description_ar":"المجوهرات هي زينة تُرتدى للتجميل.",
+    "description_en":"Jewelry is worn as adornments to beautify."
+  },
+  {
+    "id":64,"title":"Cintre","title_ar":"علاقة ملابس","title_en":"Hanger","src":"assets/puzzles/maison/cintre.png",
+    "description_fr":"Un cintre sert à suspendre les vêtements.",
+    "description_ar":"علاقة الملابس تستخدم لتعليق الملابس.",
+    "description_en":"A hanger is used to hang clothes."
+  },
+  {
+    "id":65,"title":"Table de chevet","title_ar":"طاولة جانبية","title_en":"Bedside Table","src":"assets/puzzles/maison/table_chevet.png",
+    "description_fr":"Une table de chevet est placée à côté du lit pour poser des objets.",
+    "description_ar":"طاولة جانبية توضع بجانب السرير لوضع الأشياء.",
+    "description_en":"A bedside table is placed next to the bed to hold items."
+  },
+  {
+    "id":66,"title":"Lampe de chevet","title_ar":"مصباح جانبي","title_en":"Bedside Lamp","src":"assets/puzzles/maison/lampe_chevet.png",
+    "description_fr":"Une lampe de chevet éclaire près du lit pour la lecture ou l'ambiance.",
+    "description_ar":"المصباح الجانبي يضيء بالقرب من السرير للقراءة أو الجو.",
+    "description_en":"A bedside lamp provides light near the bed for reading or ambiance."
+  },
+  {
+    "id":67,"title":"Couverture","title_ar":"بطانية","title_en":"Blanket","src":"assets/puzzles/maison/couverture.png",
+    "description_fr":"Une couverture sert à se réchauffer dans le lit.",
+    "description_ar":"البطانية تستخدم لتدفئة الشخص في السرير.",
+    "description_en":"A blanket is used to keep warm in bed."
+  },
+  {
+    "id":68,"title":"Drap","title_ar":"ملاءة","title_en":"Bed Sheet","src":"assets/puzzles/maison/drap.png",
+    "description_fr":"Un drap couvre le matelas pour le protéger et apporter du confort.",
+    "description_ar":"الملاءة تغطي المرتبة لحمايتها ولتوفير الراحة.",
+    "description_en":"A bed sheet covers the mattress for protection and comfort."
+  },
+  {
+    "id":69,"title":"Oreiller","title_ar":"وسادة للسرير","title_en":"Pillow","src":"assets/puzzles/maison/oreiller.png",
+    "description_fr":"Un oreiller soutient la tête pendant le sommeil.",
+    "description_ar":"وسادة السرير تدعم الرأس أثناء النوم.",
+    "description_en":"A pillow supports the head during sleep."
+  },
+  {
+    "id":70,"title":"Matelas","title_ar":"فرشة","title_en":"Mattress","src":"assets/puzzles/maison/matelas.png",
+    "description_fr":"Un matelas est la partie du lit où l'on dort.",
+    "description_ar":"الفرشة هي جزء السرير الذي يُنام عليه.",
+    "description_en":"A mattress is the part of the bed on which one sleeps."
+  },
+  {
+    "id":71,"title":"Table basse","title_ar":"طاولة منخفضة","title_en":"Coffee Table","src":"assets/puzzles/maison/table_basse.png",
+    "description_fr":"Une table basse est placée devant le canapé pour poser des objets.",
+    "description_ar":"الطاولة المنخفضة توضع أمام الأريكة لوضع الأشياء.",
+    "description_en":"A coffee table is placed in front of the sofa to hold items."
+  },
+  {
+    "id":72,"title":"Buffet","title_ar":"بوفيه","title_en":"Sideboard","src":"assets/puzzles/maison/buffet.png",
+    "description_fr":"Un buffet est un meuble pour ranger la vaisselle et objets divers.",
+    "description_ar":"البوفيه هو قطعة أثاث لتخزين الأطباق والأشياء المختلفة.",
+    "description_en":"A sideboard is furniture for storing dishes and various items."
+  },
+  {
+    "id":73,"title":"Commode salle de bain","title_ar":"خزانة الحمام","title_en":"Bathroom Cabinet","src":"assets/puzzles/maison/commode_sdb.png",
+    "description_fr":"Une commode de salle de bain sert à ranger les produits de toilette.",
+    "description_ar":"خزانة الحمام تستخدم لتخزين منتجات العناية الشخصية.",
+    "description_en":"A bathroom cabinet is used to store toiletries."
+  },
+  {
+    "id":74,"title":"Éponge","title_ar":"إسفنجة","title_en":"Sponge","src":"assets/puzzles/maison/eponge.png",
+    "description_fr":"Une éponge sert à nettoyer les surfaces ou la vaisselle.",
+    "description_ar":"الإسفنجة تستخدم لتنظيف الأسطح أو الأطباق.",
+    "description_en":"A sponge is used to clean surfaces or dishes."
+  },
+  {
+    "id":75,"title":"Produit ménager","title_ar":"منتج تنظيف","title_en":"Cleaning Product","src":"assets/puzzles/maison/produit_menager.png",
+    "description_fr":"Un produit ménager sert à nettoyer la maison.",
+    "description_ar":"منتج التنظيف يستخدم لتنظيف المنزل.",
+    "description_en":"A cleaning product is used to clean the house."
+  },
+  {
+    "id":76,"title":"Aspirateur robot","title_ar":"مكنسة روبوت","title_en":"Robot Vacuum","src":"assets/puzzles/maison/aspirateur_robot.png",
+    "description_fr":"Un aspirateur robot nettoie automatiquement le sol.",
+    "description_ar":"مكنسة الروبوت تنظف الأرض تلقائيًا.",
+    "description_en":"A robot vacuum automatically cleans the floor."
+  },
+  {
+    "id":77,"title":"Clé","title_ar":"مفتاح","title_en":"Key","src":"assets/puzzles/maison/cle.png",
+    "description_fr":"Une clé sert à verrouiller ou déverrouiller une porte.",
+    "description_ar":"المفتاح يستخدم لقفل أو فتح الباب.",
+    "description_en":"A key is used to lock or unlock a door."
+  },
+  {
+    "id":78,"title":"Télécommande","title_ar":"جهاز التحكم","title_en":"Remote Control","src":"assets/puzzles/maison/telecommande.png",
+    "description_fr":"Une télécommande sert à contrôler à distance un appareil.",
+    "description_ar":"جهاز التحكم يستخدم للتحكم عن بعد بالجهاز.",
+    "description_en":"A remote control is used to operate a device from a distance."
+  },
+  {
+    "id":79,"title":"Photographie","title_ar":"صورة","title_en":"Photograph","src":"assets/puzzles/maison/photographie.png",
+    "description_fr":"Une photographie capture un moment ou un souvenir.",
+    "description_ar":"الصورة تلتقط لحظة أو ذكرى.",
+    "description_en":"A photograph captures a moment or memory."
+  },
+  {
+    "id":80,"title":"Table de jardin","title_ar":"طاولة حديقة","title_en":"Garden Table","src":"assets/puzzles/maison/table_jardin.png",
+    "description_fr":"Une table de jardin sert à manger ou se détendre à l'extérieur.",
+    "description_ar":"طاولة الحديقة تستخدم للأكل أو الاسترخاء في الخارج.",
+    "description_en":"A garden table is used for eating or relaxing outdoors."
+  },
+  {
+    "id":81,"title":"Chaise de jardin","title_ar":"كرسي حديقة","title_en":"Garden Chair","src":"assets/puzzles/maison/chaise_jardin.png",
+    "description_fr":"Une chaise de jardin est utilisée pour s'asseoir à l'extérieur.",
+    "description_ar":"كرسي الحديقة يستخدم للجلوس في الخارج.",
+    "description_en":"A garden chair is used for sitting outdoors."
+  },
+  {
+    "id":82,"title":"Parasol","title_ar":"مظلة شمسية","title_en":"Parasol","src":"assets/puzzles/maison/parasol.png",
+    "description_fr":"Un parasol protège du soleil à l'extérieur.",
+    "description_ar":"المظلة الشمسية تحمي من الشمس في الخارج.",
+    "description_en":"A parasol provides shade from the sun outdoors."
+  },
+  {
+    "id":83,"title":"Barbecue","title_ar":"شواية","title_en":"Barbecue","src":"assets/puzzles/maison/barbecue.png",
+    "description_fr":"Un barbecue sert à cuire des aliments à l'extérieur.",
+    "description_ar":"الشواية تستخدم لطهي الطعام في الخارج.",
+    "description_en":"A barbecue is used to cook food outdoors."
+  },
+  {
+    "id":84,"title":"Plante","title_ar":"نبات","title_en":"Plant","src":"assets/puzzles/maison/plante.png",
+    "description_fr":"Une plante est cultivée pour décorer ou purifier l'air.",
+    "description_ar":"النبات يُزرع للزينة أو لتنقية الهواء.",
+    "description_en":"A plant is grown for decoration or to purify the air."
+  },
+  {
+    "id":85,"title":"Pot de fleurs","title_ar":"وعاء نبات","title_en":"Flower Pot","src":"assets/puzzles/maison/pot_fleurs.png",
+    "description_fr":"Un pot de fleurs sert à contenir une plante.",
+    "description_ar":"وعاء النبات يُستخدم لحمل النبات.",
+    "description_en":"A flower pot holds a plant."
+  },
+  {
+    "id":86,"title":"Rideau de fenêtre","title_ar":"ستارة نافذة","title_en":"Window Curtain","src":"assets/puzzles/maison/rideau_fenetre.png",
+    "description_fr":"Un rideau de fenêtre protège de la lumière et assure l'intimité.",
+    "description_ar":"ستارة النافذة تحمي من الضوء وتوفر الخصوصية.",
+    "description_en":"A window curtain protects from light and provides privacy."
+  },
+  {
+    "id":87,"title":"Clé USB","title_ar":"ذاكرة USB","title_en":"USB Drive","src":"assets/puzzles/maison/cle_usb.png",
+    "description_fr":"Une clé USB sert à stocker et transférer des données.",
+    "description_ar":"ذاكرة USB تُستخدم لتخزين ونقل البيانات.",
+    "description_en":"A USB drive is used to store and transfer data."
+  },
+  {
+    "id":88,"title":"Imprimante","title_ar":"طابعة","title_en":"Printer","src":"assets/puzzles/maison/imprimante.png",
+    "description_fr":"Une imprimante permet de produire des documents papier.",
+    "description_ar":"الطابعة تسمح بإنتاج مستندات ورقية.",
+    "description_en":"A printer allows producing paper documents."
+  },
+  {
+    "id":89,"title":"Scanner","title_ar":"ماسح ضوئي","title_en":"Scanner","src":"assets/puzzles/maison/scanner.png",
+    "description_fr":"Un scanner numérise des documents ou images.",
+    "description_ar":"الماسح الضوئي يقوم برقمنة المستندات أو الصور.",
+    "description_en":"A scanner digitizes documents or images."
+  },
+  {
+    "id":90,"title":"Routeur","title_ar":"موجّه","title_en":"Router","src":"assets/puzzles/maison/routeur.png",
+    "description_fr":"Un routeur permet de connecter plusieurs appareils à Internet.",
+    "description_ar":"الموجّه يتيح توصيل عدة أجهزة بالإنترنت.",
+    "description_en":"A router connects multiple devices to the Internet."
+  },
+  {
+    "id":91,"title":"Lampe de bureau","title_ar":"مصباح مكتب","title_en":"Desk Lamp","src":"assets/puzzles/maison/lampe_bureau.png",
+    "description_fr":"Une lampe de bureau éclaire le poste de travail.",
+    "description_ar":"مصباح المكتب يضيء مكان العمل.",
+    "description_en":"A desk lamp provides light for the workspace."
+  },
+  {
+    "id":92,"title":"Table de salle à manger","title_ar":"طاولة سفرة","title_en":"Dining Table","src":"assets/puzzles/maison/table_salle_manger.png",
+    "description_fr":"Une table de salle à manger sert à prendre les repas.",
+    "description_ar":"طاولة السفرة تُستخدم لتناول الطعام.",
+    "description_en":"A dining table is used to have meals."
+  },
+  {
+    "id":93,"title":"Chaise de salle à manger","title_ar":"كرسي سفرة","title_en":"Dining Chair","src":"assets/puzzles/maison/chaise_salle_manger.png",
+    "description_fr":"Une chaise de salle à manger accompagne la table pour s'asseoir.",
+    "description_ar":"كرسي السفرة يرافق الطاولة للجلوس.",
+    "description_en":"A dining chair accompanies the table for sitting."
+  },
+  {
+    "id":94,"title":"Haut-parleur","title_ar":"مكبر صوت","title_en":"Speaker","src":"assets/puzzles/maison/haut_parleur.png",
+    "description_fr":"Un haut-parleur diffuse du son dans une pièce.",
+    "description_ar":"مكبر الصوت يوزع الصوت في الغرفة.",
+    "description_en":"A speaker plays sound in a room."
+  },
+  {
+    "id":95,"title":"Casque audio","title_ar":"سماعة رأس","title_en":"Headphones","src":"assets/puzzles/maison/casque_audio.png",
+    "description_fr":"Un casque audio permet d'écouter le son en privé.",
+    "description_ar":"سماعة الرأس تتيح الاستماع للصوت بشكل خاص.",
+    "description_en":"Headphones allow private listening to sound."
+  },
+  {
+    "id":96,"title":"Télévision murale","title_ar":"تلفاز جداري","title_en":"Wall-mounted TV","src":"assets/puzzles/maison/television_murale.png",
+    "description_fr":"Une télévision murale est fixée au mur pour regarder des émissions.",
+    "description_ar":"التلفاز الجداري يُعلق على الجدار لمشاهدة البرامج.",
+    "description_en":"A wall-mounted TV is fixed to the wall to watch shows."
+  },
+  {
+    "id":97,"title":"Table pliante","title_ar":"طاولة قابلة للطي","title_en":"Folding Table","src":"assets/puzzles/maison/table_pliante.png",
+    "description_fr":"Une table pliante peut être rangée facilement après usage.",
+    "description_ar":"الطاولة القابلة للطي يمكن تخزينها بسهولة بعد الاستخدام.",
+    "description_en":"A folding table can be stored easily after use."
+  },
+  {
+    "id":98,"title":"Chiffon","title_ar":"خرقة تنظيف","title_en":"Cleaning Cloth","src":"assets/puzzles/maison/chiffon.png",
+    "description_fr":"Un chiffon sert à essuyer ou nettoyer des surfaces.",
+    "description_ar":"خرقة التنظيف تُستخدم لمسح أو تنظيف الأسطح.",
+    "description_en":"A cleaning cloth is used to wipe or clean surfaces."
+  },
+  {
+    "id":99,"title":"Panier","title_ar":"سلة","title_en":"Basket","src":"assets/puzzles/maison/panier.png",
+    "description_fr":"Un panier sert à transporter ou stocker des objets.",
+    "description_ar":"السلة تُستخدم لحمل أو تخزين الأشياء.",
+    "description_en":"A basket is used to carry or store items."
+  },
+  {
+    "id":100,"title":"Bougie","title_ar":"شمعة","title_en":"Candle","src":"assets/puzzles/maison/bougie.png",
+    "description_fr":"Une bougie sert à éclairer ou décorer.",
+    "description_ar":"الشمعة تُستخدم للإضاءة أو الزينة.",
+    "description_en":"A candle is used for lighting or decoration."
+  },
+  {
+    "id":101,"title":"Diffuseur","title_ar":"معطر جو","title_en":"Diffuser","src":"assets/puzzles/maison/diffuseur.png",
+    "description_fr":"Un diffuseur parfume l'air d'une pièce.",
+    "description_ar":"معطر الجو يعطر هواء الغرفة.",
+    "description_en":"A diffuser scents the air in a room."
+  },
+  {
+    "id":102,"title":"Cadre photo","title_ar":"إطار صورة","title_en":"Photo Frame","src":"assets/puzzles/maison/cadre_photo.png",
+    "description_fr":"Un cadre photo sert à exposer une photographie.",
+    "description_ar":"إطار الصورة يُستخدم لعرض صورة فوتوغرافية.",
+    "description_en":"A photo frame is used to display a photograph."
+  },
+  {
+    "id":103,"title":"Tapis de bain","title_ar":"سجادة حمام","title_en":"Bath Mat","src":"assets/puzzles/maison/tapis_bain.png",
+    "description_fr":"Un tapis de bain absorbe l'eau après la douche.",
+    "description_ar":"سجادة الحمام تمتص الماء بعد الاستحمام.",
+    "description_en":"A bath mat absorbs water after a shower."
+  },
+  {
+    "id":104,"title":"Panier à linge sale","title_ar":"سلة الغسيل القذر","title_en":"Dirty Laundry Basket","src":"assets/puzzles/maison/panier_linge_sale.png",
+    "description_fr":"Un panier à linge sale contient les vêtements à laver.",
+    "description_ar":"سلة الغسيل القذر تحتوي على الملابس للغسيل.",
+    "description_en":"A dirty laundry basket holds clothes to be washed."
+  },
+  {
+    "id":105,"title":"Support pour plantes","title_ar":"حامل نباتات","title_en":"Plant Stand","src":"assets/puzzles/maison/support_plantes.png",
+    "description_fr":"Un support pour plantes élève et expose les plantes.",
+    "description_ar":"حامل النباتات يرفع ويعرض النباتات.",
+    "description_en":"A plant stand elevates and displays plants."
+  }, 
+  {
+    "id":106,"title":"Porte","title_ar":"باب","title_en":"Door","src":"assets/puzzles/maison/porte.png",
+    "description_fr":"Une porte permet d'entrer ou de sortir d'une pièce.",
+    "description_ar":"الباب يسمح بالدخول أو الخروج من الغرفة.",
+    "description_en":"A door allows entering or exiting a room."
+  },
+  {
+    "id":107,"title":"Fenêtre","title_ar":"نافذة","title_en":"Window","src":"assets/puzzles/maison/fenetre.png",
+    "description_fr":"Une fenêtre laisse entrer la lumière et l'air.",
+    "description_ar":"النافذة تسمح بدخول الضوء والهواء.",
+    "description_en":"A window lets in light and air."
+  },
+  {
+    "id":108,"title":"Volet","title_ar":"مصراع","title_en":"Shutter","src":"assets/puzzles/maison/volet.png",
+    "description_fr":"Un volet protège contre le soleil et les regards.",
+    "description_ar":"المصراع يحمي من الشمس ومن العيون.",
+    "description_en":"A shutter protects against sun and prying eyes."
+  },
+  {
+    "id":109,"title":"Rampe","title_ar":"درج","title_en":"Ramp","src":"assets/puzzles/maison/rampe.png",
+    "description_fr":"Une rampe facilite le passage entre différents niveaux.",
+    "description_ar":"الدرج يسهل الانتقال بين المستويات المختلفة.",
+    "description_en":"A ramp helps passage between different levels."
+  },
+  {
+    "id":110,"title":"Boîte à lettres","title_ar":"صندوق البريد","title_en":"Mailbox","src":"assets/puzzles/maison/boite_lettres.png",
+    "description_fr":"Une boîte à lettres reçoit le courrier.",
+    "description_ar":"صندوق البريد يستقبل الرسائل.",
+    "description_en":"A mailbox receives mail."
+  },
+  {
+    "id":111,"title":"Plante suspendue","title_ar":"نبات معلق","title_en":"Hanging Plant","src":"assets/puzzles/maison/plante_suspendue.png",
+    "description_fr":"Une plante suspendue décore l'espace en hauteur.",
+    "description_ar":"النبات المعلق يزين المكان من الأعلى.",
+    "description_en":"A hanging plant decorates high spaces."
+  },
+  {
+    "id":112,"title":"Paravent","title_ar":"فاصل","title_en":"Room Divider","src":"assets/puzzles/maison/paravent.png",
+    "description_fr":"Un paravent sépare visuellement deux espaces.",
+    "description_ar":"الفاصل يقسم المساحة بصرياً.",
+    "description_en":"A room divider visually separates two spaces."
+  },
+  {
+    "id":113,"title":"Chaise pliante","title_ar":"كرسي قابل للطي","title_en":"Folding Chair","src":"assets/puzzles/maison/chaise_pliante.png",
+    "description_fr":"Une chaise pliante se range facilement après usage.",
+    "description_ar":"الكرسي القابل للطي يُخزن بسهولة بعد الاستخدام.",
+    "description_en":"A folding chair can be stored easily after use."
+  },
+  {
+    "id":114,"title":"Coffre-fort","title_ar":"خزنة","title_en":"Safe","src":"assets/puzzles/maison/coffre_fort.png",
+    "description_fr":"Un coffre-fort protège les objets de valeur.",
+    "description_ar":"الخزنة تحمي الأشياء الثمينة.",
+    "description_en":"A safe protects valuable items."
+  },
+  {
+    "id":115,"title":"Porte-manteau","title_ar":"علاقة معاطف","title_en":"Coat Rack","src":"assets/puzzles/maison/porte_manteau.png",
+    "description_fr":"Un porte-manteau permet de suspendre manteaux et vestes.",
+    "description_ar":"علاقة المعاطف تُستخدم لتعليق المعاطف والسترات.",
+    "description_en":"A coat rack is used to hang coats and jackets."
+  },
+  {
+    "id":116,"title":"Tabouret de bar","title_ar":"كرسي بار","title_en":"Bar Stool","src":"assets/puzzles/maison/tabouret_bar.png",
+    "description_fr":"Un tabouret de bar est haut et utilisé pour les comptoirs.",
+    "description_ar":"كرسي البار مرتفع ويُستخدم عند البارات.",
+    "description_en":"A bar stool is tall and used at counters."
+  },
+  {
+    "id":117,"title":"Buffet bas","title_ar":"بوفيه منخفض","title_en":"Low Sideboard","src":"assets/puzzles/maison/buffet_bas.png",
+    "description_fr":"Un buffet bas sert au rangement et à la décoration.",
+    "description_ar":"البوفيه المنخفض يستخدم للتخزين والزينة.",
+    "description_en":"A low sideboard is used for storage and decoration."
+  },
+  {
+    "id":118,"title":"Cheminée","title_ar":"مدفأة","title_en":"Fireplace","src":"assets/puzzles/maison/cheminee.png",
+    "description_fr":"Une cheminée chauffe et décore la pièce.",
+    "description_ar":"المدفأة تُدفئ وتزين الغرفة.",
+    "description_en":"A fireplace heats and decorates the room."
+  },
+  {
+    "id":119,"title":"Plaque de cuisson","title_ar":"موقد","title_en":"Cooktop","src":"assets/puzzles/maison/plaque_cuisson.png",
+    "description_fr":"Une plaque de cuisson sert à cuisiner les aliments.",
+    "description_ar":"موقد الطهي يُستخدم لطهي الطعام.",
+    "description_en":"A cooktop is used to cook food."
+  },
+  {
+    "id":120,"title":"Hotte","title_ar":"شفاط","title_en":"Extractor Hood","src":"assets/puzzles/maison/hotte.png",
+    "description_fr":"Une hotte aspire la fumée et les odeurs de cuisson.",
+    "description_ar":"الشفاط يمتص الدخان وروائح الطهي.",
+    "description_en":"An extractor hood removes cooking smoke and odors."
+  },
+  {
+    "id":121,"title":"Évier","title_ar":"حوض","title_en":"Sink","src":"assets/puzzles/maison/evier.png",
+    "description_fr":"Un évier sert à laver la vaisselle et les aliments.",
+    "description_ar":"الحوض يُستخدم لغسل الصحون والطعام.",
+    "description_en":"A sink is used to wash dishes and food."
+  },
+  {
+    "id":122,"title":"Robinet","title_ar":"حنفية","title_en":"Faucet","src":"assets/puzzles/maison/robinet.png",
+    "description_fr":"Un robinet contrôle l'arrivée d'eau.",
+    "description_ar":"الحنفية تتحكم في تدفق الماء.",
+    "description_en":"A faucet controls the flow of water."
+  },
+  {
+    "id":123,"title":"Dessous de plat","title_ar":"تحتيّة القدر","title_en":"Trivet","src":"assets/puzzles/maison/dessous_plat.png",
+    "description_fr":"Un dessous de plat protège la table de la chaleur.",
+    "description_ar":"تحتيّة القدر تحمي الطاولة من الحرارة.",
+    "description_en":"A trivet protects the table from heat."
+  },
+  {
+    "id":124,"title":"Couteau","title_ar":"سكين","title_en":"Knife","src":"assets/puzzles/maison/couteau.png",
+    "description_fr":"Un couteau sert à couper les aliments.",
+    "description_ar":"السكين يُستخدم لتقطيع الطعام.",
+    "description_en":"A knife is used to cut food."
+  },
+  {
+    "id":125,"title":"Fourchette","title_ar":"شوكة","title_en":"Fork","src":"assets/puzzles/maison/fourchette.png",
+    "description_fr":"Une fourchette permet de piquer et manger les aliments.",
+    "description_ar":"الشوكة تُستخدم لوخز الطعام وتناوله.",
+    "description_en":"A fork is used to spear and eat food."
+  },
+  {
+    "id":126,"title":"Cuillère","title_ar":"ملعقة","title_en":"Spoon","src":"assets/puzzles/maison/cuillere.png",
+    "description_fr":"Une cuillère sert à manger ou mélanger des aliments.",
+    "description_ar":"الملعقة تُستخدم للأكل أو خلط الطعام.",
+    "description_en":"A spoon is used to eat or mix food."
+  },
+  {
+    "id":127,"title":"Planche à découper","title_ar":"لوح تقطيع","title_en":"Cutting Board","src":"assets/puzzles/maison/planche_decouper.png",
+    "description_fr":"Une planche à découper protège le plan de travail lors de la découpe.",
+    "description_ar":"لوح التقطيع يحمي سطح العمل عند التقطيع.",
+    "description_en":"A cutting board protects the countertop while cutting."
+  },
+  {
+    "id":128,"title":"Mixeur","title_ar":"خلاط","title_en":"Blender","src":"assets/puzzles/maison/mixeur.png",
+    "description_fr":"Un mixeur mélange ou broie les aliments.",
+    "description_ar":"الخلاط يخلط أو يطحن الطعام.",
+    "description_en":"A blender mixes or grinds food."
+  },
+  {
+    "id":129,"title":"Robot de cuisine","title_ar":"روبوت المطبخ","title_en":"Food Processor","src":"assets/puzzles/maison/robot_cuisine.png",
+    "description_fr":"Un robot de cuisine prépare et hache les aliments rapidement.",
+    "description_ar":"روبوت المطبخ يُجهز ويفرم الطعام بسرعة.",
+    "description_en":"A food processor prepares and chops food quickly."
+  },
+  {
+    "id":130,"title":"Saladier en plastique","title_ar":"سلطانية بلاستيكية","title_en":"Plastic Bowl","src":"assets/puzzles/maison/saladier_plastique.png",
+    "description_fr":"Un saladier en plastique sert à mélanger ou servir des aliments.",
+    "description_ar":"السلطانية البلاستيكية تُستخدم للخلط أو تقديم الطعام.",
+    "description_en":"A plastic bowl is used to mix or serve food."
+  }, 
+  {
+    "id":131,"title":"Rideau occultant","title_ar":"ستارة مظللة","title_en":"Blackout Curtain","src":"assets/puzzles/maison/rideau_occultant.png",
+    "description_fr":"Un rideau occultant bloque totalement la lumière extérieure.",
+    "description_ar":"الستارة المظللة تمنع الضوء الخارجي بالكامل.",
+    "description_en":"A blackout curtain completely blocks external light."
+  },
+  {
+    "id":132,"title":"Plaid","title_ar":"بطانية صغيرة","title_en":"Throw Blanket","src":"assets/puzzles/maison/plaid.png",
+    "description_fr":"Un plaid apporte chaleur et confort sur le canapé ou le lit.",
+    "description_ar":"البطانية الصغيرة توفر الدفء والراحة على الأريكة أو السرير.",
+    "description_en":"A throw blanket provides warmth and comfort on a sofa or bed."
+  },
+  {
+    "id":133,"title":"Couverture chauffante","title_ar":"بطانية كهربائية","title_en":"Electric Blanket","src":"assets/puzzles/maison/couverture_chauffante.png",
+    "description_fr":"Une couverture chauffante réchauffe le corps pendant le sommeil.",
+    "description_ar":"البطانية الكهربائية تدفئ الجسم أثناء النوم.",
+    "description_en":"An electric blanket warms the body during sleep."
+  },
+  {
+    "id":134,"title":"Coussin décoratif","title_ar":"وسادة زخرفية","title_en":"Decorative Cushion","src":"assets/puzzles/maison/coussin_decoratif.png",
+    "description_fr":"Un coussin décoratif embellit le canapé ou le lit.",
+    "description_ar":"الوسادة الزخرفية تزين الأريكة أو السرير.",
+    "description_en":"A decorative cushion beautifies the sofa or bed."
+  },
+  {
+    "id":135,"title":"Cadre mural","title_ar":"إطار جداري","title_en":"Wall Frame","src":"assets/puzzles/maison/cadre_mural.png",
+    "description_fr":"Un cadre mural sert à exposer des photos ou œuvres d'art.",
+    "description_ar":"الإطار الجداري لعرض الصور أو الأعمال الفنية.",
+    "description_en":"A wall frame is used to display photos or artwork."
+  },
+  {
+    "id":136,"title":"Tapis de salon","title_ar":"سجادة غرفة المعيشة","title_en":"Living Room Rug","src":"assets/puzzles/maison/tapis_salon.png",
+    "description_fr":"Un tapis de salon décore et réchauffe le sol de la pièce.",
+    "description_ar":"سجادة غرفة المعيشة تزين وتدفئ أرضية الغرفة.",
+    "description_en":"A living room rug decorates and warms the floor of the room."
+  },
+  {
+    "id":137,"title":"Fauteuil relax","title_ar":"كرسي استرخاء","title_en":"Recliner Chair","src":"assets/puzzles/maison/fauteuil_relax.png",
+    "description_fr":"Un fauteuil relax permet de s'asseoir confortablement et de se détendre.",
+    "description_ar":"كرسي الاسترخاء يسمح بالجلوس براحة والاسترخاء.",
+    "description_en":"A recliner chair allows comfortable sitting and relaxation."
+  },
+  {
+    "id":138,"title":"Pouf","title_ar":"بوف","title_en":"Pouf","src":"assets/puzzles/maison/pouf.png",
+    "description_fr":"Un pouf sert d'assise ou de repose-pieds.",
+    "description_ar":"البوف يُستخدم للجلوس أو كمسند للقدمين.",
+    "description_en":"A pouf is used for seating or as a footrest."
+  },
+  {
+    "id":139,"title":"Table d'appoint","title_ar":"طاولة جانبية صغيرة","title_en":"Side Table","src":"assets/puzzles/maison/table_appoint.png",
+    "description_fr":"Une table d'appoint complète le mobilier du salon ou de la chambre.",
+    "description_ar":"الطاولة الجانبية تكمل أثاث غرفة المعيشة أو غرفة النوم.",
+    "description_en":"A side table complements the furniture of the living room or bedroom."
+  },
+  {
+    "id":140,"title":"Lampe suspendue","title_ar":"مصباح معلق","title_en":"Pendant Lamp","src":"assets/puzzles/maison/lampe_suspendue.png",
+    "description_fr":"Une lampe suspendue éclaire et décore la pièce depuis le plafond.",
+    "description_ar":"المصباح المعلق يضيء ويزين الغرفة من السقف.",
+    "description_en":"A pendant lamp lights and decorates the room from the ceiling."
+  },
+  {
+    "id":141,"title":"Baignoire","title_ar":"حوض استحمام","title_en":"Bathtub","src":"assets/puzzles/maison/baignoire.png",
+    "description_fr":"Une baignoire permet de se laver et de se détendre dans l'eau.",
+    "description_ar":"حوض الاستحمام يسمح بالاغتسال والاسترخاء في الماء.",
+    "description_en":"A bathtub allows washing and relaxing in water."
+  },
+  {
+    "id":142,"title":"Douche","title_ar":"دش","title_en":"Shower","src":"assets/puzzles/maison/douche.png",
+    "description_fr":"Une douche sert à se laver rapidement avec un jet d'eau.",
+    "description_ar":"الدش يُستخدم للاغتسال بسرعة بواسطة نفاث الماء.",
+    "description_en":"A shower is used for quick washing with a water jet."
+  },
+  {
+    "id":143,"title":"Rideau de douche","title_ar":"ستارة دش","title_en":"Shower Curtain","src":"assets/puzzles/maison/rideau_douche2.png",
+    "description_fr":"Un rideau de douche empêche l'eau de s'échapper de la douche.",
+    "description_ar":"ستارة الدش تمنع تسرب الماء من الدش.",
+    "description_en":"A shower curtain prevents water from escaping the shower."
+  },
+  {
+    "id":144,"title":"Meuble lavabo","title_ar":"خزانة حوض","title_en":"Bathroom Vanity","src":"assets/puzzles/maison/meuble_lavabo.png",
+    "description_fr":"Un meuble lavabo sert à ranger les produits de salle de bain.",
+    "description_ar":"خزانة الحوض تُستخدم لتخزين مستلزمات الحمام.",
+    "description_en":"A bathroom vanity is used to store bathroom supplies."
+  },
+  {
+    "id":145,"title":"Miroir salle de bain","title_ar":"مرآة الحمام","title_en":"Bathroom Mirror","src":"assets/puzzles/maison/miroir_sdb.png",
+    "description_fr":"Un miroir de salle de bain permet de se regarder et se coiffer.",
+    "description_ar":"مرآة الحمام تسمح بالنظر إلى النفس وتسريح الشعر.",
+    "description_en":"A bathroom mirror allows seeing oneself and grooming."
+  },
+  {
+    "id":146,"title":"Pèse-personne","title_ar":"ميزان","title_en":"Weighing Scale","src":"assets/puzzles/maison/pese_personne.png",
+    "description_fr":"Un pèse-personne mesure le poids du corps.",
+    "description_ar":"الميزان يقيس وزن الجسم.",
+    "description_en":"A weighing scale measures body weight."
+  },
+  {
+    "id":147,"title":"Tapis de cuisine","title_ar":"سجادة مطبخ","title_en":"Kitchen Rug","src":"assets/puzzles/maison/tapis_cuisine.png",
+    "description_fr":"Un tapis de cuisine protège le sol et ajoute du confort.",
+    "description_ar":"سجادة المطبخ تحمي الأرضية وتضيف الراحة.",
+    "description_en":"A kitchen rug protects the floor and adds comfort."
+  },
+  {
+    "id":148,"title":"Torchon","title_ar":"منشفة مطبخ","title_en":"Kitchen Towel","src":"assets/puzzles/maison/torchon.png",
+    "description_fr":"Un torchon sert à sécher la vaisselle ou les mains.",
+    "description_ar":"المنشفة تُستخدم لتجفيف الصحون أو اليدين.",
+    "description_en":"A kitchen towel is used to dry dishes or hands."
+  },
+  {
+    "id":149,"title":"Panier à pain","title_ar":"سلة خبز","title_en":"Bread Basket","src":"assets/puzzles/maison/panier_pain.png",
+    "description_fr":"Un panier à pain contient et présente le pain.",
+    "description_ar":"سلة الخبز تحتوي على الخبز وتعرضه.",
+    "description_en":"A bread basket holds and displays bread."
+  },
+  {
+    "id":150,"title":"Plan de travail","title_ar":"سطح المطبخ","title_en":"Kitchen Counter","src":"assets/puzzles/maison/plan_travail.png",
+    "description_fr":"Un plan de travail est utilisé pour préparer les aliments.",
+    "description_ar":"سطح المطبخ يُستخدم لتحضير الطعام.",
+    "description_en":"A kitchen counter is used to prepare food."
+  },
+  {
+    "id":151,"title":"Casserole à vapeur","title_ar":"قدر بخاري","title_en":"Steamer Pot","src":"assets/puzzles/maison/casserole_vapeur.png",
+    "description_fr":"Une casserole à vapeur cuit les aliments à la vapeur.",
+    "description_ar":"القدر البخاري يطبخ الطعام على البخار.",
+    "description_en":"A steamer pot cooks food with steam."
+  },
+  {
+    "id":152,"title":"Poêle à crêpes","title_ar":"مقلاة كريب","title_en":"Crepe Pan","src":"assets/puzzles/maison/poele_crepes.png",
+    "description_fr":"Une poêle à crêpes sert à préparer des crêpes fines et uniformes.",
+    "description_ar":"مقلاة الكريب تُستخدم لصنع كريب رقيق ومتساوي.",
+    "description_en":"A crepe pan is used to make thin, even crepes."
+  },
+  {
+    "id":153,"title":"Râpe","title_ar":"مبشرة","title_en":"Grater","src":"assets/puzzles/maison/rape.png",
+    "description_fr":"Une râpe sert à râper fromage, légumes ou fruits.",
+    "description_ar":"المبشرة تُستخدم لبشر الجبن أو الخضار أو الفواكه.",
+    "description_en":"A grater is used to grate cheese, vegetables, or fruits."
+  },
+  {
+    "id":154,"title":"Cuiseur à riz","title_ar":"طباخ أرز","title_en":"Rice Cooker","src":"assets/puzzles/maison/cuiseur_riz.png",
+    "description_fr":"Un cuiseur à riz cuit le riz automatiquement.",
+    "description_ar":"طباخ الأرز يطبخ الأرز تلقائيًا.",
+    "description_en":"A rice cooker cooks rice automatically."
+  },
+  {
+    "id":155,"title":"Grille","title_ar":"شبكة شواء","title_en":"Grill Rack","src":"assets/puzzles/maison/grille.png",
+    "description_fr":"Une grille sert à cuire ou égoutter les aliments.",
+    "description_ar":"الشبكة تُستخدم للطهي أو تصفية الطعام.",
+    "description_en":"A grill rack is used to cook or drain food."
+  }, 
+
+  {
+    "id":156,"title":"Planche à repasser","title_ar":"لوح كي الملابس","title_en":"Ironing Board","src":"assets/puzzles/maison/planche_repasser.png",
+    "description_fr":"Une planche à repasser sert à repasser les vêtements facilement.",
+    "description_ar":"لوح كي الملابس يُستخدم لكي الملابس بسهولة.",
+    "description_en":"An ironing board is used to iron clothes easily."
+  },
+  {
+    "id":157,"title":"Fer à repasser","title_ar":"مكواة","title_en":"Iron","src":"assets/puzzles/maison/fer_repasser.png",
+    "description_fr":"Un fer à repasser permet de lisser les vêtements.",
+    "description_ar":"المكواة تُستخدم لتمليس الملابس.",
+    "description_en":"An iron is used to smooth clothes."
+  },
+  {
+    "id":158,"title":"Panier à linge plié","title_ar":"سلة الغسيل المطوي","title_en":"Folded Laundry Basket","src":"assets/puzzles/maison/panier_linge_plie.png",
+    "description_fr":"Un panier à linge plié contient les vêtements propres et pliés.",
+    "description_ar":"سلة الغسيل المطوي تحتوي على الملابس النظيفة والمطوية.",
+    "description_en":"A folded laundry basket holds clean and folded clothes."
+  },
+  {
+    "id":159,"title":"Étagère de rangement","title_ar":"رف تخزين","title_en":"Storage Shelf","src":"assets/puzzles/maison/etagere_rangement.png",
+    "description_fr":"Une étagère de rangement organise les objets dans la maison.",
+    "description_ar":"رف التخزين ينظم الأشياء في المنزل.",
+    "description_en":"A storage shelf organizes items in the house."
+  },
+  {
+    "id":160,"title":"Boîte de rangement","title_ar":"صندوق تخزين","title_en":"Storage Box","src":"assets/puzzles/maison/boite_rangement.png",
+    "description_fr":"Une boîte de rangement permet de conserver divers objets.",
+    "description_ar":"صندوق التخزين يسمح بحفظ أشياء مختلفة.",
+    "description_en":"A storage box is used to keep various items."
+  },
+  {
+    "id":161,"title":"Lampe de chevet","title_ar":"مصباح جانبي","title_en":"Bedside Lamp","src":"assets/puzzles/maison/lampe_chevet2.png",
+    "description_fr":"Une lampe de chevet éclaire doucement la chambre la nuit.",
+    "description_ar":"مصباح جانبي يضيء الغرفة برفق في الليل.",
+    "description_en":"A bedside lamp softly lights the room at night."
+  },
+  {
+    "id":162,"title":"Rideau léger","title_ar":"ستارة خفيفة","title_en":"Light Curtain","src":"assets/puzzles/maison/rideau_leger.png",
+    "description_fr":"Un rideau léger laisse passer un peu de lumière tout en préservant l'intimité.",
+    "description_ar":"الستارة الخفيفة تسمح بمرور بعض الضوء وتحافظ على الخصوصية.",
+    "description_en":"A light curtain lets some light in while preserving privacy."
+  },
+  {
+    "id":163,"title":"Ventilateur de plafond","title_ar":"مروحة سقف","title_en":"Ceiling Fan","src":"assets/puzzles/maison/ventilateur_plafond.png",
+    "description_fr":"Un ventilateur de plafond fait circuler l'air pour rafraîchir la pièce.",
+    "description_ar":"مروحة السقف تُحرك الهواء لتبريد الغرفة.",
+    "description_en":"A ceiling fan circulates air to cool the room."
+  },
+  {
+    "id":164,"title":"Climatisation portable","title_ar":"مكيف محمول","title_en":"Portable Air Conditioner","src":"assets/puzzles/maison/climatisation_portable.png",
+    "description_fr":"Un climatiseur portable rafraîchit la pièce facilement et peut être déplacé.",
+    "description_ar":"المكيف المحمول يبرد الغرفة بسهولة ويمكن نقله.",
+    "description_en":"A portable air conditioner cools the room easily and can be moved."
+  },
+  {
+    "id":165,"title":"Radiateur","title_ar":"دفاية","title_en":"Heater","src":"assets/puzzles/maison/radiateur.png",
+    "description_fr":"Un radiateur chauffe la pièce pendant l'hiver.",
+    "description_ar":"الدفاية تُدفئ الغرفة في الشتاء.",
+    "description_en":"A heater warms the room during winter."
+  },
+  {
+    "id":166,"title":"Parquet","title_ar":"أرضية خشبية","title_en":"Wooden Floor","src":"assets/puzzles/maison/parquet.png",
+    "description_fr":"Le parquet est un revêtement de sol en bois.",
+    "description_ar":"الأرضية الخشبية هي غطاء أرضي من الخشب.",
+    "description_en":"Wooden floor is a flooring made of wood."
+  },
+  {
+    "id":167,"title":"Moquette","title_ar":"سجادة جدارية","title_en":"Carpet","src":"assets/puzzles/maison/moquette.png",
+    "description_fr":"La moquette recouvre le sol et apporte confort et chaleur.",
+    "description_ar":"السجادة تغطي الأرضية وتوفر الراحة والدفء.",
+    "description_en":"Carpet covers the floor and provides comfort and warmth."
+  },
+  {
+    "id":168,"title":"Plaque de cuisson induction","title_ar":"موقد حثي","title_en":"Induction Cooktop","src":"assets/puzzles/maison/plaque_induction.png",
+    "description_fr":"Une plaque de cuisson induction chauffe rapidement les casseroles.",
+    "description_ar":"موقد الحثي يسخن القدور بسرعة.",
+    "description_en":"An induction cooktop heats pots quickly."
+  },
+  {
+    "id":169,"title":"Four à pizza","title_ar":"فرن بيتزا","title_en":"Pizza Oven","src":"assets/puzzles/maison/four_pizza.png",
+    "description_fr":"Un four à pizza cuit les pizzas uniformément et rapidement.",
+    "description_ar":"فرن البيتزا يخبز البيتزا بشكل متساوٍ وسريع.",
+    "description_en":"A pizza oven bakes pizzas evenly and quickly."
+  },
+  {
+    "id":170,"title":"Bouilloire électrique","title_ar":"غلاية كهربائية","title_en":"Electric Kettle","src":"assets/puzzles/maison/bouilloire.png",
+    "description_fr":"Une bouilloire électrique chauffe l'eau rapidement.",
+    "description_ar":"الغلاية الكهربائية تسخن الماء بسرعة.",
+    "description_en":"An electric kettle heats water quickly."
+  },
+  {
+    "id":171,"title":"Robot aspirateur","title_ar":"مكنسة روبوت","title_en":"Robot Vacuum","src":"assets/puzzles/maison/robot_aspirateur.png",
+    "description_fr":"Un robot aspirateur nettoie le sol automatiquement.",
+    "description_ar":"مكنسة الروبوت تنظف الأرضية تلقائيًا.",
+    "description_en":"A robot vacuum cleans the floor automatically."
+  },
+  {
+    "id":172,"title":"Vide-poches","title_ar":"صندوق صغير للأشياء","title_en":"Catchall Tray","src":"assets/puzzles/maison/vide_poches.png",
+    "description_fr":"Un vide-poches sert à ranger les petits objets près de l'entrée.",
+    "description_ar":"صندوق الأشياء يُستخدم لتخزين الأشياء الصغيرة بالقرب من المدخل.",
+    "description_en":"A catchall tray is used to store small items near the entrance."
+  },
+  {
+    "id":173,"title":"Tapis d'entrée","title_ar":"سجادة مدخل","title_en":"Entrance Mat","src":"assets/puzzles/maison/tapis_entree.png",
+    "description_fr":"Un tapis d'entrée empêche la saleté d'entrer dans la maison.",
+    "description_ar":"سجادة المدخل تمنع دخول الأوساخ إلى المنزل.",
+    "description_en":"An entrance mat prevents dirt from entering the house."
+  },
+  {
+    "id":174,"title":"Porte-serviettes","title_ar":"علاقة مناشف","title_en":"Towel Rack","src":"assets/puzzles/maison/porte_serviettes.png",
+    "description_fr":"Un porte-serviettes sert à suspendre les serviettes dans la salle de bain.",
+    "description_ar":"علاقة المناشف تُستخدم لتعليق المناشف في الحمام.",
+    "description_en":"A towel rack is used to hang towels in the bathroom."
+  },
+  {
+    "id":175,"title":"Distributeur de savon","title_ar":"موزع صابون","title_en":"Soap Dispenser","src":"assets/puzzles/maison/distributeur_savon.png",
+    "description_fr":"Un distributeur de savon facilite le lavage des mains.",
+    "description_ar":"موزع الصابون يسهل غسل اليدين.",
+    "description_en":"A soap dispenser makes hand washing easier."
+  },
+  {
+    "id":176,"title":"Panier à jouets","title_ar":"سلة ألعاب","title_en":"Toy Basket","src":"assets/puzzles/maison/panier_jouets.png",
+    "description_fr":"Un panier à jouets range les jouets des enfants.",
+    "description_ar":"سلة الألعاب تُستخدم لتخزين ألعاب الأطفال.",
+    "description_en":"A toy basket stores children's toys."
+  },
+  {
+    "id":177,"title":"Tente de jeu","title_ar":"خيمة ألعاب","title_en":"Play Tent","src":"assets/puzzles/maison/tente_jeu.png",
+    "description_fr":"Une tente de jeu est un espace de jeu pour les enfants.",
+    "description_ar":"خيمة الألعاب هي مساحة للعب الأطفال.",
+    "description_en":"A play tent is a play area for children."
+  },
+  {
+    "id":178,"title":"Table à langer","title_ar":"طاولة تغيير الطفل","title_en":"Changing Table","src":"assets/puzzles/maison/table_langer.png",
+    "description_fr":"Une table à langer sert à changer les couches des bébés.",
+    "description_ar":"طاولة تغيير الطفل تُستخدم لتغيير حفاضات الأطفال.",
+    "description_en":"A changing table is used to change babies' diapers."
+  },
+  {
+    "id":179,"title":"Chaise haute","title_ar":"كرسي مرتفع للأطفال","title_en":"High Chair","src":"assets/puzzles/maison/chaise_haute.png",
+    "description_fr":"Une chaise haute permet aux enfants de s'asseoir à table facilement.",
+    "description_ar":"الكرسي المرتفع للأطفال يسمح لهم بالجلوس على الطاولة بسهولة.",
+    "description_en":"A high chair allows children to sit at the table easily."
+  },
+  {
+    "id":180,"title":"Mobile bébé","title_ar":"أرجوحة أطفال","title_en":"Baby Mobile","src":"assets/puzzles/maison/mobile_bebe.png",
+    "description_fr":"Un mobile bébé accroché au lit divertit et apaise le bébé.",
+    "description_ar":"أرجوحة الأطفال معلقة على السرير لتسلية وتهدئة الطفل.",
+    "description_en":"A baby mobile hung over the crib entertains and soothes the baby."
+  }, 
+  {
+    "id":181,"title":"Poubelle","title_ar":"سلة مهملات","title_en":"Trash Can","src":"assets/puzzles/maison/poubelle.png",
+    "description_fr":"Une poubelle sert à jeter les déchets ménagers.",
+    "description_ar":"سلة المهملات تُستخدم لرمي النفايات المنزلية.",
+    "description_en":"A trash can is used to throw household waste."
+  },
+  {
+    "id":182,"title":"Bac à recyclage","title_ar":"صندوق إعادة التدوير","title_en":"Recycling Bin","src":"assets/puzzles/maison/bac_recyclage.png",
+    "description_fr":"Un bac à recyclage permet de trier les déchets recyclables.",
+    "description_ar":"صندوق إعادة التدوير يستخدم لفرز النفايات القابلة لإعادة التدوير.",
+    "description_en":"A recycling bin is used to sort recyclable waste."
+  },
+  {
+    "id":183,"title":"Aspirateur balai","title_ar":"مكنسة عصا","title_en":"Stick Vacuum","src":"assets/puzzles/maison/aspirateur_balai.png",
+    "description_fr":"Un aspirateur balai est léger et pratique pour nettoyer le sol rapidement.",
+    "description_ar":"مكنسة العصا خفيفة ومناسبة لتنظيف الأرض بسرعة.",
+    "description_en":"A stick vacuum is light and convenient for quick floor cleaning."
+  },
+  {
+    "id":184,"title":"Panier à linge suspendu","title_ar":"سلة غسيل معلقة","title_en":"Hanging Laundry Basket","src":"assets/puzzles/maison/panier_linge_suspendu.png",
+    "description_fr":"Un panier à linge suspendu permet de faire sécher les vêtements.",
+    "description_ar":"سلة الغسيل المعلقة تسمح بتجفيف الملابس.",
+    "description_en":"A hanging laundry basket is used to dry clothes."
+  },
+  {
+    "id":185,"title":"Cloche de cuisine","title_ar":"غطاء قدر","title_en":"Kitchen Lid","src":"assets/puzzles/maison/cloche_cuisine.png",
+    "description_fr":"Une cloche de cuisine couvre les plats pour garder la chaleur.",
+    "description_ar":"غطاء القدر يغطي الأطعمة للحفاظ على الحرارة.",
+    "description_en":"A kitchen lid covers dishes to keep them warm."
+  },
+  {
+    "id":186,"title":"Plateau","title_ar":"صينية","title_en":"Tray","src":"assets/puzzles/maison/plateau.png",
+    "description_fr":"Un plateau sert à transporter les plats et boissons.",
+    "description_ar":"الصينية تُستخدم لنقل الأطباق والمشروبات.",
+    "description_en":"A tray is used to carry dishes and drinks."
+  },
+  {
+    "id":187,"title":"Bouteille","title_ar":"زجاجة","title_en":"Bottle","src":"assets/puzzles/maison/bouteille.png",
+    "description_fr":"Une bouteille contient des liquides comme l'eau ou le jus.",
+    "description_ar":"الزجاجة تحتوي على سوائل مثل الماء أو العصير.",
+    "description_en":"A bottle holds liquids like water or juice."
+  },
+  {
+    "id":188,"title":"Carafe","title_ar":"قنينة","title_en":"Carafe","src":"assets/puzzles/maison/carafe.png",
+    "description_fr":"Une carafe sert à servir l'eau ou le vin à table.",
+    "description_ar":"القنينة تُستخدم لتقديم الماء أو النبيذ على الطاولة.",
+    "description_en":"A carafe is used to serve water or wine at the table."
+  },
+  {
+    "id":189,"title":"Porte-bouteille","title_ar":"حامل زجاجات","title_en":"Bottle Holder","src":"assets/puzzles/maison/porte_bouteille.png",
+    "description_fr":"Un porte-bouteille organise les bouteilles dans la cuisine ou la cave.",
+    "description_ar":"حامل الزجاجات ينظم الزجاجات في المطبخ أو القبو.",
+    "description_en":"A bottle holder organizes bottles in the kitchen or cellar."
+  },
+  {
+    "id":190,"title":"Support épices","title_ar":"حامل توابل","title_en":"Spice Rack","src":"assets/puzzles/maison/support_epices.png",
+    "description_fr":"Un support épices range les épices et facilite leur accès.",
+    "description_ar":"حامل التوابل ينظم التوابل ويسهل الوصول إليها.",
+    "description_en":"A spice rack stores spices and makes them easily accessible."
+  },
+  {
+    "id":191,"title":"Moulin à poivre","title_ar":"مطحنة فلفل","title_en":"Pepper Mill","src":"assets/puzzles/maison/moulin_poivre.png",
+    "description_fr":"Un moulin à poivre permet de moudre le poivre frais.",
+    "description_ar":"مطحنة الفلفل تُستخدم لطحن الفلفل الطازج.",
+    "description_en":"A pepper mill is used to grind fresh pepper."
+  },
+  {
+    "id":192,"title":"Moulin à sel","title_ar":"مطحنة ملح","title_en":"Salt Mill","src":"assets/puzzles/maison/moulin_sel.png",
+    "description_fr":"Un moulin à sel permet de moudre le sel pour l'assaisonnement.",
+    "description_ar":"مطحنة الملح تُستخدم لطحن الملح للتتبيل.",
+    "description_en":"A salt mill is used to grind salt for seasoning."
+  },
+  {
+    "id":193,"title":"Hachoir","title_ar":"مفرمة","title_en":"Chopper","src":"assets/puzzles/maison/hachoir.png",
+    "description_fr":"Un hachoir coupe la viande ou les légumes rapidement.",
+    "description_ar":"المفرمة تقطع اللحم أو الخضروات بسرعة.",
+    "description_en":"A chopper quickly cuts meat or vegetables."
+  },
+  {
+    "id":194,"title":"Batteur électrique","title_ar":"خفاق كهربائي","title_en":"Electric Mixer","src":"assets/puzzles/maison/batteur.png",
+    "description_fr":"Un batteur électrique mélange et fouette les ingrédients facilement.",
+    "description_ar":"الخفاق الكهربائي يخلط ويخفق المكونات بسهولة.",
+    "description_en":"An electric mixer mixes and whips ingredients easily."
+  },
+  {
+    "id":195,"title":"Thermomètre cuisine","title_ar":"مقياس حرارة مطبخ","title_en":"Kitchen Thermometer","src":"assets/puzzles/maison/thermometre_cuisine.png",
+    "description_fr":"Un thermomètre de cuisine mesure la température des aliments.",
+    "description_ar":"مقياس حرارة المطبخ يقيس درجة حرارة الطعام.",
+    "description_en":"A kitchen thermometer measures the temperature of food."
+  },
+  {
+    "id":196,"title":"Poubelle salle de bain","title_ar":"سلة مهملات الحمام","title_en":"Bathroom Trash Can","src":"assets/puzzles/maison/poubelle_sdb.png",
+    "description_fr":"Une poubelle de salle de bain collecte les déchets du lavabo.",
+    "description_ar":"سلة المهملات في الحمام تجمع نفايات الحوض.",
+    "description_en":"A bathroom trash can collects sink waste."
+  },
+  {
+    "id":197,"title":"Tapis antidérapant","title_ar":"سجادة مضادة للانزلاق","title_en":"Non-slip Mat","src":"assets/puzzles/maison/tapis_antiderapant.png",
+    "description_fr":"Un tapis antidérapant évite de glisser dans la salle de bain.",
+    "description_ar":"السجادة المضادة للانزلاق تمنع الانزلاق في الحمام.",
+    "description_en":"A non-slip mat prevents slipping in the bathroom."
+  },
+  {
+    "id":198,"title":"Patère","title_ar":"علاقة حائط","title_en":"Wall Hook","src":"assets/puzzles/maison/patere.png",
+    "description_fr":"Une patère permet de suspendre manteaux, sacs ou serviettes.",
+    "description_ar":"علاقة الحائط تُستخدم لتعليق المعاطف أو الحقائب أو المناشف.",
+    "description_en":"A wall hook is used to hang coats, bags, or towels."
+  },
+  {
+    "id":199,"title":"Boîte à couture","title_ar":"صندوق خياطة","title_en":"Sewing Box","src":"assets/puzzles/maison/boite_couture.png",
+    "description_fr":"Une boîte à couture contient le matériel pour coudre et réparer les vêtements.",
+    "description_ar":"صندوق الخياطة يحتوي على أدوات الخياطة وإصلاح الملابس.",
+    "description_en":"A sewing box holds tools to sew and repair clothes."
+  },
+  {
+    "id":200,"title":"Support à livres","title_ar":"حامل كتب","title_en":"Book Stand","src":"assets/puzzles/maison/support_livres.png",
+    "description_fr":"Un support à livres maintient les livres ouverts ou rangés.",
+    "description_ar":"حامل الكتب يُستخدم لتثبيت الكتب مفتوحة أو مخزنة.",
+    "description_en":"A book stand holds books open or stored."
+  }
+]

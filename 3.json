@@ -1,0 +1,902 @@
+[
+  {
+    "id":1,"title":"Voiture","title_ar":"سيارة","title_en":"Car","src":"assets/puzzles/3/voiture.png",
+    "description_fr":"La voiture est un véhicule à quatre roues utilisé pour le transport de personnes sur la route.",
+    "description_ar":"السيارة هي مركبة بأربع عجلات تُستخدم لنقل الأشخاص على الطريق.",
+    "description_en":"The car is a four-wheeled vehicle used to transport people on the road."
+  },
+  {
+    "id":2,"title":"Camion","title_ar":"شاحنة","title_en":"Truck","src":"assets/puzzles/3/camion.png",
+    "description_fr":"Le camion est un véhicule lourd utilisé pour transporter des marchandises sur de longues distances.",
+    "description_ar":"الشاحنة هي مركبة ثقيلة تُستخدم لنقل البضائع لمسافات طويلة.",
+    "description_en":"The truck is a heavy vehicle used to transport goods over long distances."
+  },
+  {
+    "id":3,"title":"Bus","title_ar":"حافلة","title_en":"Bus","src":"assets/puzzles/3/bus.png",
+    "description_fr":"Le bus est un véhicule long destiné au transport collectif de passagers sur la route.",
+    "description_ar":"الحافلة هي مركبة طويلة مخصصة لنقل الركاب جماعياً على الطريق.",
+    "description_en":"The bus is a long vehicle designed for collective passenger transport on the road."
+  },
+  {
+    "id":4,"title":"Moto","title_ar":"دراجة نارية","title_en":"Motorcycle","src":"assets/puzzles/3/moto.png",
+    "description_fr":"La moto est un véhicule à deux roues motorisé, rapide et maniable sur la route.",
+    "description_ar":"الدراجة النارية هي مركبة ذات عجلتين تعمل بالمحرك، سريعة وسهلة المناورة على الطريق.",
+    "description_en":"The motorcycle is a two-wheeled motorized vehicle, fast and maneuverable on the road."
+  },
+  {
+    "id":5,"title":"Vélo","title_ar":"دراجة هوائية","title_en":"Bicycle","src":"assets/puzzles/3/velo.png",
+    "description_fr":"Le vélo est un véhicule à deux roues propulsé par la force humaine grâce aux pédales.",
+    "description_ar":"الدراجة الهوائية هي مركبة بعجلتين تتحرك بواسطة القوة البشرية عبر الدواسات.",
+    "description_en":"The bicycle is a two-wheeled vehicle powered by human force through pedals."
+  },
+  {
+    "id":6,"title":"Scooter","title_ar":"سكوتر","title_en":"Scooter","src":"assets/puzzles/3/scooter.png",
+    "description_fr":"Le scooter est un véhicule à deux roues motorisé, pratique pour se déplacer en ville.",
+    "description_ar":"السكوتر هو مركبة ذات عجلتين تعمل بالمحرك، مناسبة للتنقل في المدينة.",
+    "description_en":"The scooter is a two-wheeled motorized vehicle, convenient for city travel."
+  },
+  {
+    "id":7,"title":"Taxi","title_ar":"تاكسي","title_en":"Taxi","src":"assets/puzzles/3/taxi.png",
+    "description_fr":"Le taxi est un véhicule utilisé pour transporter des passagers contre paiement.",
+    "description_ar":"التاكسي هو مركبة تُستخدم لنقل الركاب مقابل أجر.",
+    "description_en":"The taxi is a vehicle used to transport passengers for a fare."
+  },
+  {
+    "id":8,"title":"Tramway","title_ar":"ترامواي","title_en":"Tram","src":"assets/puzzles/3/tramway.png",
+    "description_fr":"Le tramway est un véhicule sur rails utilisé pour transporter des passagers en ville.",
+    "description_ar":"الترامواي هو مركبة على قضبان تُستخدم لنقل الركاب في المدينة.",
+    "description_en":"The tram is a rail vehicle used to transport passengers in the city."
+  },
+  {
+    "id":9,"title":"Train","title_ar":"قطار","title_en":"Train","src":"assets/puzzles/3/train.png",
+    "description_fr":"Le train est un véhicule sur rails utilisé pour transporter passagers et marchandises sur de longues distances.",
+    "description_ar":"القطار هو مركبة على قضبان تُستخدم لنقل الركاب والبضائع لمسافات طويلة.",
+    "description_en":"The train is a rail vehicle used to transport passengers and goods over long distances."
+  },
+  {
+    "id":10,"title":"TGV","title_ar":"تي جي في","title_en":"High-speed Train","src":"assets/puzzles/3/tgv.png",
+    "description_fr":"Le TGV est un train à grande vitesse, conçu pour parcourir de longues distances rapidement.",
+    "description_ar":"التي جي في هو قطار سريع، مصمم لقطع مسافات طويلة بسرعة.",
+    "description_en":"The TGV is a high-speed train designed to cover long distances quickly."
+  },
+  {
+    "id":11,"title":"Métro","title_ar":"مترو","title_en":"Metro","src":"assets/puzzles/3/metro.png",
+    "description_fr":"Le métro est un train souterrain destiné au transport urbain de passagers.",
+    "description_ar":"المترو هو قطار تحت الأرض مخصص لنقل الركاب في المدينة.",
+    "description_en":"The metro is an underground train intended for urban passenger transport."
+  },
+  {
+    "id":12,"title":"Funiculaire","title_ar":"قطار معلق","title_en":"Funicular","src":"assets/puzzles/3/funiculaire.png",
+    "description_fr":"Le funiculaire est un véhicule sur rails utilisé pour gravir des pentes raides, souvent en montagne.",
+    "description_ar":"القطار المعلق هو مركبة على قضبان تُستخدم لصعود المنحدرات الحادة، غالباً في الجبال.",
+    "description_en":"The funicular is a rail vehicle used to climb steep slopes, often in the mountains."
+  },
+  {
+    "id":13,"title":"Monorail","title_ar":"قطار أحادي السكة","title_en":"Monorail","src":"assets/puzzles/3/monorail.png",
+    "description_fr":"Le monorail est un train circulant sur un seul rail, souvent utilisé pour les transports urbains ou touristiques.",
+    "description_ar":"القطار أحادي السكة هو قطار يسير على سكة واحدة، غالباً في النقل الحضري أو السياحي.",
+    "description_en":"The monorail is a train running on a single rail, often used for urban or tourist transport."
+  },
+  {
+    "id":14,"title":"Avion","title_ar":"طائرة","title_en":"Airplane","src":"assets/puzzles/3/avion.png",
+    "description_fr":"L'avion est un véhicule aérien qui permet de transporter des passagers ou du fret sur de longues distances.",
+    "description_ar":"الطائرة هي مركبة جوية تُستخدم لنقل الركاب أو البضائع لمسافات طويلة.",
+    "description_en":"The airplane is an aerial vehicle used to transport passengers or cargo over long distances."
+  },
+  {
+    "id":15,"title":"Hélicoptère","title_ar":"مروحية","title_en":"Helicopter","src":"assets/puzzles/3/helicoptere.png",
+    "description_fr":"L'hélicoptère est un véhicule aérien capable de décoller et d'atterrir verticalement.",
+    "description_ar":"المروحية هي مركبة جوية قادرة على الإقلاع والهبوط عمودياً.",
+    "description_en":"The helicopter is an aerial vehicle capable of vertical takeoff and landing."
+  },
+  {
+    "id":16,"title":"Planeur","title_ar":"مزلج","title_en":"Glider","src":"assets/puzzles/3/planeur.png",
+    "description_fr":"Le planeur est un aéronef sans moteur qui vole grâce aux courants d'air.",
+    "description_ar":"المزلج هو طائرة بدون محرك تطير بفضل التيارات الهوائية.",
+    "description_en":"The glider is an aircraft without an engine that flies using air currents."
+  },
+  {
+    "id":17,"title":"Deltaplane","title_ar":"مظلة شراعية","title_en":"Hang Glider","src":"assets/puzzles/3/deltaplane.png",
+    "description_fr":"Le deltaplane est un aéronef léger que l'on pilote en suspension, utilisant les vents pour se déplacer.",
+    "description_ar":"المظلة الشراعية هي طائرة خفيفة يتم التحكم بها أثناء التعليق، وتستخدم الرياح للتحرك.",
+    "description_en":"The hang glider is a light aircraft piloted while suspended, using the wind to move."
+  },
+  {
+    "id":18,"title":"Parapente","title_ar":"طيران شراعي","title_en":"Paragliding","src":"assets/puzzles/3/parapente.png",
+    "description_fr":"Le parapente est un sport aérien où l'on vole avec une voile légère et maniable.",
+    "description_ar":"الطيران الشراعي هو رياضة جوية حيث يتم الطيران بمظلة خفيفة وسهلة المناورة.",
+    "description_en":"Paragliding is an aerial sport where one flies with a light and maneuverable wing."
+  },
+  {
+    "id":19,"title":"Montgolfière","title_ar":"منطاد","title_en":"Hot Air Balloon","src":"assets/puzzles/3/montgolfiere.png",
+    "description_fr":"La montgolfière est un ballon rempli d'air chaud qui permet de s'élever dans les airs.",
+    "description_ar":"المنطاد هو بالون مملوء بالهواء الساخن يسمح بالارتفاع في الهواء.",
+    "description_en":"The hot air balloon is a balloon filled with hot air that allows ascent into the sky."
+  },
+  {
+    "id":20,"title":"Drone","title_ar":"طائرة بدون طيار","title_en":"Drone","src":"assets/puzzles/3/drone.png",
+    "description_fr":"Le drone est un petit aéronef télécommandé utilisé pour la photographie, la surveillance ou les loisirs.",
+    "description_ar":"الطائرة بدون طيار هي طائرة صغيرة يتم التحكم فيها عن بعد وتستخدم للتصوير، المراقبة أو الترفيه.",
+    "description_en":"The drone is a small remotely controlled aircraft used for photography, surveillance, or leisure."
+  }, 
+  {
+    "id":21,"title":"Dirigeable","title_ar":"مركبة هوائية","title_en":"Airship","src":"assets/puzzles/3/dirigeable.png",
+    "description_fr":"Le dirigeable est un grand aéronef rempli d'air léger ou d'hélium, utilisé pour le transport ou la publicité aérienne.",
+    "description_ar":"المركبة الهوائية هي طائرة كبيرة ممتلئة بالهواء الخفيف أو الهيليوم، تُستخدم للنقل أو الإعلان الجوي.",
+    "description_en":"The airship is a large aircraft filled with light air or helium, used for transport or aerial advertising."
+  },
+  {
+    "id":22,"title":"Bateau","title_ar":"سفينة","title_en":"Boat","src":"assets/puzzles/3/bateau.png",
+    "description_fr":"Le bateau est un véhicule flottant utilisé pour naviguer sur l'eau, pour le transport ou les loisirs.",
+    "description_ar":"السفينة هي مركبة عائمة تُستخدم للإبحار على الماء، للنقل أو الترفيه.",
+    "description_en":"The boat is a floating vehicle used to navigate on water, for transport or leisure."
+  },
+  {
+    "id":23,"title":"Voilier","title_ar":"قارب شراعي","title_en":"Sailboat","src":"assets/puzzles/3/voilier.png",
+    "description_fr":"Le voilier est un bateau équipé de voiles, utilisant le vent pour se déplacer sur l'eau.",
+    "description_ar":"القارب الشراعي هو قارب مجهز بالأشرعة، يستخدم الرياح للتحرك على الماء.",
+    "description_en":"The sailboat is a boat equipped with sails, using wind to move on water."
+  },
+  {
+    "id":24,"title":"Ferry","title_ar":"عبّارة","title_en":"Ferry","src":"assets/puzzles/3/ferry.png",
+    "description_fr":"Le ferry est un bateau transportant à la fois passagers et véhicules sur de courtes ou longues distances.",
+    "description_ar":"العبّارة هي سفينة تنقل الركاب والمركبات لمسافات قصيرة أو طويلة.",
+    "description_en":"The ferry is a boat carrying both passengers and vehicles over short or long distances."
+  },
+  {
+    "id":25,"title":"Sous-marin","title_ar":"غواصة","title_en":"Submarine","src":"assets/puzzles/3/sous_marin.png",
+    "description_fr":"Le sous-marin est un véhicule capable de naviguer sous l'eau sur de longues distances.",
+    "description_ar":"الغواصة هي مركبة قادرة على الإبحار تحت الماء لمسافات طويلة.",
+    "description_en":"The submarine is a vehicle capable of traveling underwater over long distances."
+  },
+  {
+    "id":26,"title":"Kayak","title_ar":"كاياك","title_en":"Kayak","src":"assets/puzzles/3/kayak.png",
+    "description_fr":"Le kayak est une petite embarcation étroite propulsée à la pagaie, utilisée pour les loisirs ou le sport.",
+    "description_ar":"الكاياك هو قارب صغير ضيق يُقاد بالمجداف، يُستخدم للترفيه أو الرياضة.",
+    "description_en":"The kayak is a narrow small boat propelled by a paddle, used for leisure or sport."
+  },
+  {
+    "id":27,"title":"Canoë","title_ar":"قوارب","title_en":"Canoe","src":"assets/puzzles/3/canoe.png",
+    "description_fr":"Le canoë est un petit bateau léger propulsé à la pagaie, idéal pour les rivières et lacs.",
+    "description_ar":"القارب هو مركب صغير وخفيف يُقاد بالمجداف، مثالي للأنهار والبحيرات.",
+    "description_en":"The canoe is a small light boat propelled by a paddle, ideal for rivers and lakes."
+  },
+  {
+    "id":28,"title":"Raft","title_ar":"طوف","title_en":"Raft","src":"assets/puzzles/3/raft.png",
+    "description_fr":"Le raft est un radeau gonflable ou en bois utilisé pour la descente de rivières ou pour le loisir aquatique.",
+    "description_ar":"الطوف هو طوف قابل للنفخ أو مصنوع من الخشب يُستخدم لإنزال الأنهار أو للترفيه المائي.",
+    "description_en":"The raft is an inflatable or wooden raft used for river descents or water recreation."
+  },
+  {
+    "id":29,"title":"Yacht","title_ar":"يخت","title_en":"Yacht","src":"assets/puzzles/3/yacht.png",
+    "description_fr":"Le yacht est un bateau de luxe utilisé pour la plaisance et les croisières privées.",
+    "description_ar":"اليخت هو قارب فاخر يُستخدم للترفيه والرحلات البحرية الخاصة.",
+    "description_en":"The yacht is a luxury boat used for pleasure and private cruises."
+  },
+  {
+    "id":30,"title":"Fusée","title_ar":"صاروخ","title_en":"Rocket","src":"assets/puzzles/3/fusee.png",
+    "description_fr":"La fusée est un engin spatial propulsé par des moteurs pour atteindre l'espace.",
+    "description_ar":"الصاروخ هو مركبة فضائية مدفوعة بالمحركات للوصول إلى الفضاء.",
+    "description_en":"The rocket is a space vehicle propelled by engines to reach space."
+  },
+  {
+    "id":31,"title":"Navette spatiale","title_ar":"مكوك فضائي","title_en":"Space Shuttle","src":"assets/puzzles/3/navette_spatiale.png",
+    "description_fr":"La navette spatiale est un véhicule réutilisable conçu pour transporter des astronautes et du matériel dans l'espace.",
+    "description_ar":"المكوك الفضائي هو مركبة قابلة لإعادة الاستخدام لنقل رواد الفضاء والمعدات إلى الفضاء.",
+    "description_en":"The space shuttle is a reusable vehicle designed to transport astronauts and equipment into space."
+  },
+  {
+    "id":32,"title":"Segway","title_ar":"سكوتر كهربائي","title_en":"Segway","src":"assets/puzzles/3/segway.png",
+    "description_fr":"Le Segway est un véhicule électrique personnel à deux roues, auto-équilibré, utilisé pour la mobilité urbaine.",
+    "description_ar":"السكوتر الكهربائي هو مركبة شخصية كهربائية بعجلتين ومتوازنة ذاتياً، تُستخدم للتنقل في المدينة.",
+    "description_en":"The Segway is a personal electric two-wheeled self-balancing vehicle used for urban mobility."
+  },
+  {
+    "id":33,"title":"Tuk-tuk","title_ar":"توك توك","title_en":"Tuk-tuk","src":"assets/puzzles/3/tuktuk.png",
+    "description_fr":"Le tuk-tuk est un petit véhicule motorisé à trois roues, souvent utilisé pour le transport local.",
+    "description_ar":"التوك توك هو مركبة صغيرة ذات ثلاث عجلات تعمل بالمحرك، غالباً لنقل الركاب محلياً.",
+    "description_en":"The tuk-tuk is a small three-wheeled motorized vehicle, often used for local transport."
+  },
+  {
+    "id":34,"title":"Chariot","title_ar":"عربة","title_en":"Cart","src":"assets/puzzles/3/chariot.png",
+    "description_fr":"Le chariot est un véhicule simple à roues utilisé pour transporter des charges ou des marchandises.",
+    "description_ar":"العربة هي مركبة بسيطة بعجلات تُستخدم لنقل الأحمال أو البضائع.",
+    "description_en":"The cart is a simple wheeled vehicle used to transport loads or goods."
+  },
+  {
+    "id":35,"title":"Roller","title_ar":"زلاجات","title_en":"Roller Skates","src":"assets/puzzles/3/roller.png",
+    "description_fr":"Le roller est un dispositif de loisir porté aux pieds avec des roues pour glisser sur le sol.",
+    "description_ar":"الزلاجات هي أداة ترفيهية تُرتدى على القدمين مع عجلات للتزلج على الأرض.",
+    "description_en":"Roller skates are a recreational device worn on the feet with wheels to glide on the ground."
+  },
+  {
+    "id":36,"title":"Skateboard","title_ar":"لوح التزلج","title_en":"Skateboard","src":"assets/puzzles/3/skateboard.png",
+    "description_fr":"Le skateboard est une planche équipée de roues utilisée pour le loisir ou le sport urbain.",
+    "description_ar":"لوح التزلج هو لوح مزود بعجلات يُستخدم للترفيه أو الرياضة الحضرية.",
+    "description_en":"The skateboard is a board equipped with wheels used for leisure or urban sports."
+  },
+  {
+    "id":37,"title":"Quad","title_ar":"دراجة رباعية","title_en":"Quad Bike","src":"assets/puzzles/3/quad.png",
+    "description_fr":"Le quad est un véhicule tout-terrain à quatre roues, utilisé pour le loisir ou le sport.",
+    "description_ar":"الدراجة الرباعية هي مركبة رباعية العجلات لجميع التضاريس، تُستخدم للترفيه أو الرياضة.",
+    "description_en":"The quad bike is a four-wheeled off-road vehicle used for leisure or sport."
+  },
+  {
+    "id":38,"title":"Side-car","title_ar":"سايد كار","title_en":"Sidecar","src":"assets/puzzles/3/sidecar.png",
+    "description_fr":"Le side-car est une petite voiture attachée à une moto pour transporter un passager supplémentaire.",
+    "description_ar":"السايد كار هو عربة صغيرة تُعلق على الدراجة النارية لنقل راكب إضافي.",
+    "description_en":"The sidecar is a small car attached to a motorcycle to carry an additional passenger."
+  },
+  {
+    "id":39,"title":"Hoverboard","title_ar":"لوح كهربائي","title_en":"Hoverboard","src":"assets/puzzles/3/hoverboard.png",
+    "description_fr":"L'hoverboard est un véhicule électrique personnel auto-équilibré avec deux roues.",
+    "description_ar":"اللوح الكهربائي هو مركبة شخصية كهربائية متوازنة ذاتياً بعجلتين.",
+    "description_en":"The hoverboard is a personal electric self-balancing vehicle with two wheels."
+  },
+  {
+    "id":40,"title":"Patin à glace","title_ar":"تزلج على الجليد","title_en":"Ice Skates","src":"assets/puzzles/3/patin_glace.png",
+    "description_fr":"Le patin à glace est un équipement permettant de glisser sur la glace.",
+    "description_ar":"التزلج على الجليد هو أداة تتيح الانزلاق على الجليد.",
+    "description_en":"Ice skates are equipment that allows sliding on ice."
+  },
+  {
+    "id":41,"title":"Cable car","title_ar":"تلفريك","title_en":"Cable Car","src":"assets/puzzles/3/cable_car.png",
+    "description_fr":"Le cable car est un véhicule suspendu à un câble pour transporter des passagers en hauteur.",
+    "description_ar":"التلفريك هو مركبة معلقة على كابل لنقل الركاب على ارتفاع.",
+    "description_en":"The cable car is a vehicle suspended from a cable to transport passengers at height."
+  },
+  {
+    "id":42,"title":"Char à voile","title_ar":"عربة شراعية","title_en":"Land Yacht","src":"assets/puzzles/3/char_a_voile.png",
+    "description_fr":"Le char à voile est une petite voiture à roues propulsée par une voile pour se déplacer sur la plage ou le sable.",
+    "description_ar":"العربة الشراعية هي مركبة صغيرة ذات عجلات تُقاد بواسطة شراع للتحرك على الشاطئ أو الرمل.",
+    "description_en":"The land yacht is a small wheeled vehicle powered by a sail to move on beaches or sand."
+  },
+  {
+    "id":43,"title":"Scooter des neiges","title_ar":"سكوتر ثلجي","title_en":"Snowmobile","src":"assets/puzzles/3/scooter_neige.png",
+    "description_fr":"Le scooter des neiges est un véhicule motorisé conçu pour se déplacer sur la neige.",
+    "description_ar":"السكوتر الثلجي هو مركبة تعمل بالمحرك مصممة للتنقل على الثلج.",
+    "description_en":"The snowmobile is a motorized vehicle designed to travel on snow."
+  },
+  {
+    "id":44,"title":"Trolleybus","title_ar":"ترام حافلة كهربائية","title_en":"Trolleybus","src":"assets/puzzles/3/trolleybus.png",
+    "description_fr":"Le trolleybus est un bus électrique alimenté par des lignes aériennes, utilisé pour le transport urbain.",
+    "description_ar":"الترام حافلة كهربائية هي حافلة تعمل بالكهرباء عبر خطوط هوائية، تُستخدم للنقل الحضري.",
+    "description_en":"The trolleybus is an electric bus powered by overhead lines, used for urban transport."
+  },
+  {
+    "id":45,"title":"Autocar","title_ar":"حافلة سياحية","title_en":"Coach","src":"assets/puzzles/3/autocar.png",
+    "description_fr":"L'autocar est un bus confortable utilisé pour les voyages longue distance et le tourisme.",
+    "description_ar":"الحافلة السياحية هي حافلة مريحة تُستخدم للرحلات الطويلة والسياحة.",
+    "description_en":"The coach is a comfortable bus used for long-distance travel and tourism."
+  }, 
+  {
+    "id":46,"title":"Hydravion","title_ar":"طائرة مائية","title_en":"Seaplane","src":"assets/puzzles/3/hydravion.png",
+    "description_fr":"L'hydravion est un avion capable d'atterrir et de décoller sur l'eau.",
+    "description_ar":"الطائرة المائية هي طائرة قادرة على الهبوط والإقلاع على الماء.",
+    "description_en":"The seaplane is an aircraft capable of landing and taking off on water."
+  },
+  {
+    "id":47,"title":"Bateau-mouche","title_ar":"زورق سياحي","title_en":"Tour Boat","src":"assets/puzzles/3/bateau_mouche.png",
+    "description_fr":"Le bateau-mouche est un petit bateau touristique utilisé pour visiter les villes ou les rivières.",
+    "description_ar":"زورق سياحي هو قارب صغير للسياحة يُستخدم لزيارة المدن أو الأنهار.",
+    "description_en":"The tour boat is a small tourist boat used to visit cities or rivers."
+  },
+  {
+    "id":48,"title":"Ferry rapide","title_ar":"عبّارة سريعة","title_en":"Fast Ferry","src":"assets/puzzles/3/ferry_rapide.png",
+    "description_fr":"Le ferry rapide est un bateau transportant passagers et véhicules à grande vitesse.",
+    "description_ar":"العبّارة السريعة هي سفينة تنقل الركاب والمركبات بسرعة عالية.",
+    "description_en":"The fast ferry is a boat carrying passengers and vehicles at high speed."
+  },
+  {
+    "id":49,"title":"Cargo","title_ar":"سفينة شحن","title_en":"Cargo Ship","src":"assets/puzzles/3/cargo.png",
+    "description_fr":"Le cargo est un navire utilisé pour transporter des marchandises sur de longues distances.",
+    "description_ar":"سفينة الشحن هي سفينة تُستخدم لنقل البضائع لمسافات طويلة.",
+    "description_en":"The cargo ship is a vessel used to transport goods over long distances."
+  },
+  {
+    "id":50,"title":"Hovercraft","title_ar":"حاملة نفاثة","title_en":"Hovercraft","src":"assets/puzzles/3/hovercraft.png",
+    "description_fr":"L'hovercraft est un véhicule capable de se déplacer sur l'eau et la terre grâce à un coussin d'air.",
+    "description_ar":"الحاملة النفاثة هي مركبة قادرة على التحرك على الماء واليابسة بفضل وسادة هوائية.",
+    "description_en":"The hovercraft is a vehicle capable of moving on water and land using an air cushion."
+  },
+  {
+    "id":51,"title":"Jet ski","title_ar":"جت سكي","title_en":"Jet Ski","src":"assets/puzzles/3/jetski.png",
+    "description_fr":"Le jet ski est un véhicule nautique individuel motorisé utilisé pour le loisir sur l'eau.",
+    "description_ar":"جت سكي هو مركبة مائية فردية تعمل بالمحرك تُستخدم للترفيه على الماء.",
+    "description_en":"The jet ski is a motorized individual watercraft used for water recreation."
+  },
+  {
+    "id":52,"title":"Barge","title_ar":"باخرة","title_en":"Barge","src":"assets/puzzles/3/barge.png",
+    "description_fr":"La barge est un bateau plat utilisé pour transporter des marchandises sur les rivières et canaux.",
+    "description_ar":"الباخرة هي سفينة مسطحة تُستخدم لنقل البضائع على الأنهار والقنوات.",
+    "description_en":"The barge is a flat boat used to transport goods on rivers and canals."
+  },
+  {
+    "id":53,"title":"Hydroglisseur","title_ar":"قارب نفاث","title_en":"Jet Boat","src":"assets/puzzles/3/hydroglisseur.png",
+    "description_fr":"L'hydroglisseur est un bateau propulsé par un moteur à jet d'eau, rapide et maniable.",
+    "description_ar":"قارب نفاث هو قارب مدفوع بمحرك نفاث للماء، سريع وسهل المناورة.",
+    "description_en":"The jet boat is a boat propelled by a water jet engine, fast and maneuverable."
+  },
+  {
+    "id":54,"title":"Paddle","title_ar":"لوح تجديف","title_en":"Paddle Board","src":"assets/puzzles/3/paddle.png",
+    "description_fr":"Le paddle est un sport nautique utilisant une planche et une pagaie pour se déplacer sur l'eau.",
+    "description_ar":"لوح تجديف هو رياضة مائية تستخدم لوحاً ومجدافاً للتحرك على الماء.",
+    "description_en":"Paddle boarding is a water sport using a board and a paddle to move on water."
+  },
+  {
+    "id":55,"title":"Catamaran","title_ar":"قارب مزدوج","title_en":"Catamaran","src":"assets/puzzles/3/catamaran.png",
+    "description_fr":"Le catamaran est un bateau à deux coques parallèles, stable et rapide sur l'eau.",
+    "description_ar":"القارب المزدوج هو قارب ذو هيكلين متوازيين، مستقر وسريع على الماء.",
+    "description_en":"The catamaran is a boat with two parallel hulls, stable and fast on water."
+  },
+  {
+    "id":56,"title":"Trimaran","title_ar":"قارب ثلاثي","title_en":"Trimaran","src":"assets/puzzles/3/trimaran.png",
+    "description_fr":"Le trimaran est un bateau à trois coques, offrant stabilité et vitesse sur l'eau.",
+    "description_ar":"القارب الثلاثي هو قارب ذو ثلاث هياكل، يوفر الاستقرار والسرعة على الماء.",
+    "description_en":"The trimaran is a boat with three hulls, providing stability and speed on water."
+  },
+  {
+    "id":57,"title":"Bateau de pêche","title_ar":"قارب صيد","title_en":"Fishing Boat","src":"assets/puzzles/3/bateau_peche.png",
+    "description_fr":"Le bateau de pêche est utilisé par les pêcheurs pour capturer du poisson en mer ou en rivière.",
+    "description_ar":"قارب الصيد يُستخدم من قبل الصيادين لصيد السمك في البحر أو النهر.",
+    "description_en":"The fishing boat is used by fishermen to catch fish in the sea or river."
+  },
+  {
+    "id":58,"title":"Kayak gonflable","title_ar":"كاياك قابل للنفخ","title_en":"Inflatable Kayak","src":"assets/puzzles/3/kayak_gonflable.png",
+    "description_fr":"Le kayak gonflable est un kayak léger et portable que l'on peut gonfler pour naviguer sur l'eau.",
+    "description_ar":"الكاياك القابل للنفخ هو كاياك خفيف ومحمول يمكن نفخه للإبحار على الماء.",
+    "description_en":"The inflatable kayak is a lightweight, portable kayak that can be inflated to navigate on water."
+  },
+  {
+    "id":59,"title":"Voiturette","title_ar":"عربة صغيرة","title_en":"Small Car","src":"assets/puzzles/3/voiturette.png",
+    "description_fr":"La voiturette est un petit véhicule léger, souvent électrique, pour usage urbain ou privé.",
+    "description_ar":"العربة الصغيرة هي مركبة صغيرة وخفيفة، غالباً كهربائية، للاستخدام الحضري أو الخاص.",
+    "description_en":"The small car is a small, lightweight vehicle, often electric, for urban or private use."
+  },
+  {
+    "id":60,"title":"Tricycle","title_ar":"دراجة ثلاثية العجلات","title_en":"Tricycle","src":"assets/puzzles/3/tricycle.png",
+    "description_fr":"Le tricycle est une petite bicyclette à trois roues, souvent pour enfants ou transport léger.",
+    "description_ar":"الدراجة ثلاثية العجلات هي دراجة صغيرة بثلاث عجلات، غالباً للأطفال أو للنقل الخفيف.",
+    "description_en":"The tricycle is a small three-wheeled bicycle, often for children or light transport."
+  },
+  {
+    "id":61,"title":"Char à banc","title_ar":"عربة مقاعد","title_en":"Bench Wagon","src":"assets/puzzles/3/char_banc.png",
+    "description_fr":"Le char à banc est une charrette équipée de bancs pour transporter plusieurs passagers.",
+    "description_ar":"عربة مقاعد هي عربة مجهزة بمقاعد لنقل عدة ركاب.",
+    "description_en":"The bench wagon is a cart equipped with benches to carry multiple passengers."
+  },
+  {
+    "id":62,"title":"Remorque","title_ar":"مقطورة","title_en":"Trailer","src":"assets/puzzles/3/remorque.png",
+    "description_fr":"La remorque est un véhicule sans moteur tracté par un autre véhicule pour transporter des marchandises.",
+    "description_ar":"المقطورة هي مركبة بدون محرك يُسحبها مركبة أخرى لنقل البضائع.",
+    "description_en":"The trailer is a vehicle without an engine, towed by another vehicle to transport goods."
+  },
+  {
+    "id":63,"title":"Citerne","title_ar":"خزانة مياه","title_en":"Tanker","src":"assets/puzzles/3/citerne.png",
+    "description_fr":"La citerne est un véhicule conçu pour transporter des liquides comme l'eau, le carburant ou le pétrole.",
+    "description_ar":"خزانة المياه هي مركبة مصممة لنقل السوائل مثل الماء أو الوقود أو النفط.",
+    "description_en":"The tanker is a vehicle designed to transport liquids like water, fuel, or oil."
+  },
+  {
+    "id":64,"title":"Trolley","title_ar":"عربة كهربائية","title_en":"Trolley","src":"assets/puzzles/3/trolley.png",
+    "description_fr":"Le trolley est un petit véhicule électrique souvent utilisé pour transporter des marchandises dans les usines ou villes.",
+    "description_ar":"العربة الكهربائية هي مركبة صغيرة كهربائية تُستخدم غالباً لنقل البضائع في المصانع أو المدن.",
+    "description_en":"The trolley is a small electric vehicle often used to transport goods in factories or cities."
+  },
+  {
+    "id":65,"title":"Rickshaw","title_ar":"ريكشا","title_en":"Rickshaw","src":"assets/puzzles/3/rickshaw.png",
+    "description_fr":"Le rickshaw est un petit véhicule à trois roues tiré à la main ou motorisé, utilisé pour transporter des passagers.",
+    "description_ar":"الريكشا هو مركبة صغيرة بثلاث عجلات، يجرها الإنسان أو تعمل بالمحرك لنقل الركاب.",
+    "description_en":"The rickshaw is a small three-wheeled vehicle, human-pulled or motorized, used to carry passengers."
+  },
+  {
+    "id":66,"title":"Mobylette","title_ar":"موبيليت","title_en":"Moped","src":"assets/puzzles/3/mobylette.png",
+    "description_fr":"La mobylette est une petite moto légère à moteur faible, utilisée pour les déplacements urbains.",
+    "description_ar":"الموبيليت هي دراجة نارية صغيرة وخفيفة بمحرك ضعيف، تُستخدم للتنقل في المدينة.",
+    "description_en":"The moped is a small lightweight motorcycle with a low-power engine, used for urban commuting."
+  },
+  {
+    "id":67,"title":"Scooter électrique","title_ar":"سكوتر كهربائي","title_en":"Electric Scooter","src":"assets/puzzles/3/scooter_electrique.png",
+    "description_fr":"Le scooter électrique est un véhicule léger à deux roues propulsé par un moteur électrique.",
+    "description_ar":"السكوتر الكهربائي هو مركبة خفيفة بعجلتين تعمل بمحرك كهربائي.",
+    "description_en":"The electric scooter is a light two-wheeled vehicle powered by an electric motor."
+  },
+  {
+    "id":68,"title":"Hydroptère","title_ar":"قارب سريع","title_en":"Hydrofoil","src":"assets/puzzles/3/hydroptere.png",
+    "description_fr":"L'hydroptère est un bateau rapide dont la coque est soulevée au-dessus de l'eau par des foils.",
+    "description_ar":"القارب السريع هو قارب سريع يرتفع هيكله فوق الماء بواسطة الزعانف.",
+    "description_en":"The hydrofoil is a fast boat whose hull is lifted above the water by foils."
+  },
+  {
+    "id":69,"title":"Navire de croisière","title_ar":"سفينة سياحية","title_en":"Cruise Ship","src":"assets/puzzles/3/navire_croisiere.png",
+    "description_fr":"Le navire de croisière est un grand bateau utilisé pour le tourisme et les voyages de luxe.",
+    "description_ar":"السفينة السياحية هي سفينة كبيرة تُستخدم للسياحة والرحلات الفاخرة.",
+    "description_en":"The cruise ship is a large ship used for tourism and luxury travel."
+  },
+  {
+    "id":70,"title":"Sous-marin nucléaire","title_ar":"غواصة نووية","title_en":"Nuclear Submarine","src":"assets/puzzles/3/sous_marin_nucleaire.png",
+    "description_fr":"Le sous-marin nucléaire est un sous-marin propulsé par un réacteur nucléaire, capable de longues missions sous-marines.",
+    "description_ar":"الغواصة النووية هي غواصة تعمل بمفاعل نووي، قادرة على مهام طويلة تحت الماء.",
+    "description_en":"The nuclear submarine is a submarine powered by a nuclear reactor, capable of long underwater missions."
+  }, 
+  {
+    "id":71,"title":"Téléphérique","title_ar":"تلفريك","title_en":"Cable Car","src":"assets/puzzles/3/telepherique.png",
+    "description_fr":"Le téléphérique est un véhicule suspendu transportant des passagers le long d'un câble aérien.",
+    "description_ar":"التلفريك هو مركبة معلقة تنقل الركاب على طول كابل هوائي.",
+    "description_en":"The cable car is a suspended vehicle carrying passengers along an aerial cable."
+  },
+  {
+    "id":72,"title":"Quadricycle","title_ar":"دراجة رباعية العجلات","title_en":"Quadricycle","src":"assets/puzzles/3/quadricycle.png",
+    "description_fr":"Le quadricycle est un véhicule léger à quatre roues, souvent utilisé pour loisirs ou déplacements urbains.",
+    "description_ar":"الدراجة رباعية العجلات هي مركبة خفيفة بأربع عجلات، تُستخدم غالباً للترفيه أو التنقل في المدينة.",
+    "description_en":"The quadricycle is a light four-wheeled vehicle, often used for leisure or urban travel."
+  },
+  {
+    "id":73,"title":"Moto-cross","title_ar":"دراجة نارية للمغامرة","title_en":"Motocross Bike","src":"assets/puzzles/3/moto_cross.png",
+    "description_fr":"La moto-cross est une moto conçue pour les courses et parcours tout-terrain.",
+    "description_ar":"دراجة نارية للمغامرة هي دراجة مصممة للسباقات والمسارات الوعرة.",
+    "description_en":"The motocross bike is a motorcycle designed for racing and off-road tracks."
+  },
+  {
+    "id":74,"title":"Karting","title_ar":"كارتينغ","title_en":"Go-Kart","src":"assets/puzzles/3/karting.png",
+    "description_fr":"Le karting est un petit véhicule motorisé utilisé pour la course sur circuits fermés.",
+    "description_ar":"الكارتينغ هو مركبة صغيرة بمحرك تُستخدم للسباق على حلبات مغلقة.",
+    "description_en":"The go-kart is a small motorized vehicle used for racing on closed tracks."
+  },
+  {
+    "id":75,"title":"Bateaux pneumatiques","title_ar":"قوارب مطاطية","title_en":"Inflatable Boats","src":"assets/puzzles/3/bateaux_pneumatiques.png",
+    "description_fr":"Les bateaux pneumatiques sont des embarcations gonflables légères pour loisirs ou sauvetage.",
+    "description_ar":"القوارب المطاطية هي قوارب قابلة للنفخ وخفيفة للاستخدام الترفيهي أو الإنقاذ.",
+    "description_en":"Inflatable boats are lightweight inflatable vessels for leisure or rescue."
+  },
+  {
+    "id":76,"title":"Segway électrique","title_ar":"سكوتر كهربائي","title_en":"Electric Segway","src":"assets/puzzles/3/segway_electrique.png",
+    "description_fr":"Le Segway électrique est un véhicule personnel à deux roues motorisé pour déplacement urbain.",
+    "description_ar":"السكوتر الكهربائي هو مركبة شخصية بعجلتين تعمل بالمحرك للتنقل الحضري.",
+    "description_en":"The electric Segway is a two-wheeled personal vehicle powered for urban travel."
+  },
+  {
+    "id":77,"title":"Autobus scolaire","title_ar":"حافلة مدرسية","title_en":"School Bus","src":"assets/puzzles/3/autobus_scolaire.png",
+    "description_fr":"L'autobus scolaire transporte les élèves entre leur domicile et l'école.",
+    "description_ar":"حافلة مدرسية تنقل الطلاب بين منازلهم والمدرسة.",
+    "description_en":"The school bus transports students between their homes and school."
+  },
+  {
+    "id":78,"title":"Bus à impériale","title_ar":"حافلة بطابقين","title_en":"Double-decker Bus","src":"assets/puzzles/3/bus_imperiale.png",
+    "description_fr":"Le bus à impériale est un bus à deux étages, souvent utilisé pour le transport urbain ou touristique.",
+    "description_ar":"الحافلة بطابقين هي حافلة ذات طابقين، تُستخدم غالباً للنقل الحضري أو السياحي.",
+    "description_en":"The double-decker bus is a two-story bus, often used for urban or tourist transport."
+  },
+  {
+    "id":79,"title":"Camion-citerne","title_ar":"شاحنة صهريج","title_en":"Tank Truck","src":"assets/puzzles/3/camion_citerne.png",
+    "description_fr":"Le camion-citerne transporte des liquides comme le carburant ou l'eau.",
+    "description_ar":"شاحنة صهريج تنقل السوائل مثل الوقود أو الماء.",
+    "description_en":"The tank truck carries liquids like fuel or water."
+  },
+  {
+    "id":80,"title":"Camion-benne","title_ar":"شاحنة قلابة","title_en":"Dump Truck","src":"assets/puzzles/3/camion_benne.png",
+    "description_fr":"Le camion-benne est un camion dont la caisse peut être basculée pour décharger facilement le contenu.",
+    "description_ar":"شاحنة قلابة هي شاحنة يمكن قلب حمولتها لتفريغها بسهولة.",
+    "description_en":"The dump truck is a truck whose bed can be tilted to easily unload contents."
+  },
+  {
+    "id":81,"title":"Gyropode","title_ar":"جيرو بود","title_en":"Gyropod","src":"assets/puzzles/3/gyropode.png",
+    "description_fr":"Le gyropode est un véhicule électrique personnel à deux roues pour déplacements urbains.",
+    "description_ar":"الجيرو بود هو مركبة كهربائية شخصية بعجلتين للتنقل الحضري.",
+    "description_en":"The gyropod is a two-wheeled personal electric vehicle for urban travel."
+  },
+  {
+    "id":82,"title":"Hoverboard tout-terrain","title_ar":"لوح كهربائي للطرق الوعرة","title_en":"All-terrain Hoverboard","src":"assets/puzzles/3/hoverboard_tt.png",
+    "description_fr":"L'hoverboard tout-terrain est un véhicule électrique pour surfaces irrégulières et chemins accidentés.",
+    "description_ar":"لوح كهربائي للطرق الوعرة هو مركبة كهربائية للأسطح غير المستوية والمسارات الوعرة.",
+    "description_en":"The all-terrain hoverboard is an electric vehicle for uneven surfaces and rough paths."
+  },
+  {
+    "id":83,"title":"Train à crémaillère","title_ar":"قطار ذو مسنن","title_en":"Rack Railway","src":"assets/puzzles/3/train_cremaillere.png",
+    "description_fr":"Le train à crémaillère est un train équipé d'une roue dentée pour grimper des pentes raides.",
+    "description_ar":"قطار ذو مسنن هو قطار مزود بعجلة مسننة للصعود على المنحدرات الحادة.",
+    "description_en":"The rack railway is a train equipped with a cogwheel to climb steep slopes."
+  },
+  {
+    "id":84,"title":"Train miniature","title_ar":"قطار صغير","title_en":"Miniature Train","src":"assets/puzzles/3/train_miniature.png",
+    "description_fr":"Le train miniature est un petit train souvent utilisé pour les loisirs ou parcs d'attraction.",
+    "description_ar":"القطار الصغير هو قطار صغير يُستخدم غالباً للترفيه أو في المتنزهات.",
+    "description_en":"The miniature train is a small train often used for leisure or amusement parks."
+  },
+  {
+    "id":85,"title":"Train de marchandises","title_ar":"قطار بضائع","title_en":"Freight Train","src":"assets/puzzles/3/train_marchandises.png",
+    "description_fr":"Le train de marchandises transporte des biens et cargaisons sur de longues distances.",
+    "description_ar":"قطار البضائع ينقل السلع والشحنات لمسافات طويلة.",
+    "description_en":"The freight train transports goods and cargo over long distances."
+  },
+  {
+    "id":86,"title":"Navette fluviale","title_ar":"عبّارة نهريّة","title_en":"River Shuttle","src":"assets/puzzles/3/navette_fluviale.png",
+    "description_fr":"La navette fluviale transporte passagers et véhicules sur les rivières.",
+    "description_ar":"العبّارة النهريّة تنقل الركاب والمركبات على الأنهار.",
+    "description_en":"The river shuttle carries passengers and vehicles on rivers."
+  },
+  {
+    "id":87,"title":"Bateau à vapeur","title_ar":"باخرة بخارية","title_en":"Steam Boat","src":"assets/puzzles/3/bateau_vapeur.png",
+    "description_fr":"Le bateau à vapeur est propulsé par une machine à vapeur et utilisé pour le transport fluvial.",
+    "description_ar":"الباخرة البخارية تعمل بمحرك بخاري وتُستخدم للنقل النهري.",
+    "description_en":"The steam boat is powered by a steam engine and used for river transport."
+  },
+  {
+    "id":88,"title":"Bateau à rames","title_ar":"قارب مجداف","title_en":"Row Boat","src":"assets/puzzles/3/bateau_rames.png",
+    "description_fr":"Le bateau à rames est propulsé manuellement avec des avirons pour naviguer sur l'eau.",
+    "description_ar":"القارب المجداف يُقاد يدوياً بواسطة المجاديف للإبحار على الماء.",
+    "description_en":"The row boat is manually propelled with oars to navigate on water."
+  },
+  {
+    "id":89,"title":"Voiture amphibie","title_ar":"سيارة برمائية","title_en":"Amphibious Car","src":"assets/puzzles/3/voiture_amphibie.png",
+    "description_fr":"La voiture amphibie peut circuler sur route et naviguer sur l'eau.",
+    "description_ar":"السيارة البرمائية يمكنها السير على الطرق والإبحار على الماء.",
+    "description_en":"The amphibious car can drive on roads and navigate on water."
+  },
+  {
+    "id":90,"title":"Hydravion de sauvetage","title_ar":"طائرة مائية للإنقاذ","title_en":"Rescue Seaplane","src":"assets/puzzles/3/hydravion_sauvetage.png",
+    "description_fr":"L'hydravion de sauvetage est utilisé pour missions de secours sur l'eau.",
+    "description_ar":"طائرة مائية للإنقاذ تُستخدم في مهام الإنقاذ على الماء.",
+    "description_en":"The rescue seaplane is used for water rescue missions."
+  },
+  {
+    "id":91,"title":"Tuk-tuk électrique","title_ar":"توك توك كهربائي","title_en":"Electric Tuk-Tuk","src":"assets/puzzles/3/tuktuk_electrique.png",
+    "description_fr":"Le tuk-tuk électrique est un petit véhicule urbain motorisé à trois roues, écologique.",
+    "description_ar":"توك توك كهربائي هو مركبة صغيرة ثلاثية العجلات كهربائية وصديقة للبيئة.",
+    "description_en":"The electric tuk-tuk is a small three-wheeled urban vehicle, eco-friendly."
+  },
+  {
+    "id":92,"title":"Char à chevaux","title_ar":"عربة خيول","title_en":"Horse-drawn Carriage","src":"assets/puzzles/3/char_chevaux.png",
+    "description_fr":"Le char à chevaux est une carriole tirée par des chevaux, utilisée pour transport traditionnel ou touristique.",
+    "description_ar":"عربة الخيول هي عربة تجرها الخيول، تُستخدم للنقل التقليدي أو السياحي.",
+    "description_en":"The horse-drawn carriage is a carriage pulled by horses, used for traditional or tourist transport."
+  },
+  {
+    "id":93,"title":"Carrosse royal","title_ar":"عربة ملكية","title_en":"Royal Carriage","src":"assets/puzzles/3/carrosee_royal.png",
+    "description_fr":"Le carrosse royal est un véhicule décoratif tiré par des chevaux pour cérémonies et parades.",
+    "description_ar":"العربة الملكية هي مركبة مزخرفة تجرها الخيول للاحتفالات والعروض.",
+    "description_en":"The royal carriage is a decorative vehicle pulled by horses for ceremonies and parades."
+  },
+  {
+    "id":94,"title":"Diligence","title_ar":"عربة البريد","title_en":"Stagecoach","src":"assets/puzzles/3/diligence.png",
+    "description_fr":"La diligence est une grande voiture à chevaux utilisée historiquement pour le transport postal et passagers.",
+    "description_ar":"عربة البريد هي عربة كبيرة تجرها الخيول، استخدمت تاريخياً للنقل البري والركاب.",
+    "description_en":"The stagecoach is a large horse-drawn coach historically used for postal and passenger transport."
+  },
+  {
+    "id":95,"title":"Pousse-pousse","title_ar":"عربة يدوية","title_en":"Rickshaw Cart","src":"assets/puzzles/3/pousse_pousse.png",
+    "description_fr":"Le pousse-pousse est un véhicule léger tiré ou poussé à la main pour transporter des passagers.",
+    "description_ar":"عربة يدوية هي مركبة خفيفة تُسحب أو تُدفع يدوياً لنقل الركاب.",
+    "description_en":"The rickshaw cart is a light vehicle pulled or pushed by hand to carry passengers."
+  },
+  {
+    "id":96,"title":"Cabriolet","title_ar":"سيارة مكشوفة","title_en":"Convertible Car","src":"assets/puzzles/3/cabriolet.png",
+    "description_fr":"Le cabriolet est une voiture dont le toit peut être replié ou retiré.",
+    "description_ar":"السيارة المكشوفة هي سيارة يمكن طي سقفها أو إزالته.",
+    "description_en":"The convertible car is a car whose roof can be folded or removed."
+  },
+  {
+    "id":97,"title":"Voiture de collection","title_ar":"سيارة قديمة","title_en":"Classic Car","src":"assets/puzzles/3/voiture_collection.png",
+    "description_fr":"La voiture de collection est un véhicule ancien conservé pour son intérêt historique ou esthétique.",
+    "description_ar":"السيارة القديمة هي مركبة قديمة محفوظة لأهميتها التاريخية أو الجمالية.",
+    "description_en":"The classic car is an old vehicle preserved for its historical or aesthetic value."
+  },
+  {
+    "id":98,"title":"Camionnette","title_ar":"شاحنة صغيرة","title_en":"Van","src":"assets/puzzles/3/camionnette.png",
+    "description_fr":"La camionnette est un petit camion utilisé pour transporter marchandises ou passagers.",
+    "description_ar":"الشاحنة الصغيرة هي مركبة صغيرة لنقل البضائع أو الركاب.",
+    "description_en":"The van is a small truck used to transport goods or passengers."
+  },
+  {
+    "id":99,"title":"Minibus","title_ar":"حافلة صغيرة","title_en":"Minibus","src":"assets/puzzles/3/minibus.png",
+    "description_fr":"Le minibus est un véhicule de transport léger pour un petit nombre de passagers.",
+    "description_ar":"الحافلة الصغيرة هي مركبة نقل خفيفة لعدد قليل من الركاب.",
+    "description_en":"The minibus is a light transport vehicle for a small number of passengers."
+  },
+  {
+    "id":100,"title":"Limousine","title_ar":"ليموزين","title_en":"Limousine","src":"assets/puzzles/3/limousine.png",
+    "description_fr":"La limousine est une voiture de luxe allongée pour le transport confortable des passagers.",
+    "description_ar":"الليموزين هو سيارة فاخرة طويلة لنقل الركاب براحة.",
+    "description_en":"The limousine is a long luxury car for comfortable passenger transport."
+  },
+  {
+    "id":101,"title":"Voiturette électrique","title_ar":"عربة كهربائية صغيرة","title_en":"Electric Small Car","src":"assets/puzzles/3/voiturette_electrique.png",
+    "description_fr":"La voiturette électrique est un petit véhicule urbain propulsé par un moteur électrique.",
+    "description_ar":"العربة الكهربائية الصغيرة هي مركبة صغيرة حضرية تعمل بمحرك كهربائي.",
+    "description_en":"The electric small car is a small urban vehicle powered by an electric motor."
+  },
+  {
+    "id":102,"title":"Camion frigorifique","title_ar":"شاحنة مبردة","title_en":"Refrigerated Truck","src":"assets/puzzles/3/camion_frigorifique.png",
+    "description_fr":"Le camion frigorifique transporte des marchandises périssables à basse température.",
+    "description_ar":"الشاحنة المبردة تنقل البضائع القابلة للتلف في درجات حرارة منخفضة.",
+    "description_en":"The refrigerated truck transports perishable goods at low temperatures."
+  },
+  {
+    "id":103,"title":"Camion porte-voiture","title_ar":"شاحنة لنقل السيارات","title_en":"Car Carrier Truck","src":"assets/puzzles/3/camion_porte_voiture.png",
+    "description_fr":"Le camion porte-voiture transporte plusieurs voitures sur un même véhicule.",
+    "description_ar":"الشاحنة لنقل السيارات تنقل عدة سيارات على نفس المركبة.",
+    "description_en":"The car carrier truck transports several cars on a single vehicle."
+  },
+  {
+    "id":104,"title":"Bateau à moteur","title_ar":"قارب بمحرك","title_en":"Motor Boat","src":"assets/puzzles/3/bateau_moteur.png",
+    "description_fr":"Le bateau à moteur est propulsé par un moteur pour naviguer rapidement sur l'eau.",
+    "description_ar":"القارب بمحرك يُقاد بواسطة محرك للإبحار بسرعة على الماء.",
+    "description_en":"The motor boat is powered by an engine to navigate quickly on water."
+  },
+  {
+    "id":105,"title":"Canoë-kayak","title_ar":"كاياك وقارب","title_en":"Canoe-Kayak","src":"assets/puzzles/3/canoe_kayak.png",
+    "description_fr":"Le canoë-kayak est un petit embarcation légère propulsée à la pagaie pour loisirs ou sport.",
+    "description_ar":"كاياك وقارب هو قارب صغير وخفيف يُقاد بالمجداف للترفيه أو الرياضة.",
+    "description_en":"The canoe-kayak is a small lightweight boat propelled by paddle for leisure or sport."
+  }, 
+  {
+    "id":106,"title":"Voiture électrique","title_ar":"سيارة كهربائية","title_en":"Electric Car","src":"assets/puzzles/3/voiture_electrique.png",
+    "description_fr":"La voiture électrique est propulsée par un moteur électrique, écologique et silencieuse.",
+    "description_ar":"السيارة الكهربائية تعمل بمحرك كهربائي، صديقة للبيئة وهادئة.",
+    "description_en":"The electric car is powered by an electric motor, eco-friendly and quiet."
+  },
+  {
+    "id":107,"title":"Moto électrique","title_ar":"دراجة نارية كهربائية","title_en":"Electric Motorcycle","src":"assets/puzzles/3/moto_electrique.png",
+    "description_fr":"La moto électrique est une moto propulsée par un moteur électrique pour un transport urbain rapide.",
+    "description_ar":"الدراجة النارية الكهربائية تعمل بمحرك كهربائي للتنقل الحضري السريع.",
+    "description_en":"The electric motorcycle is powered by an electric motor for fast urban travel."
+  },
+  {
+    "id":108,"title":"Bicyclette","title_ar":"دراجة صغيرة","title_en":"Bicycle","src":"assets/puzzles/3/bicyclette.png",
+    "description_fr":"La bicyclette est un véhicule à deux roues propulsé par la force humaine avec des pédales.",
+    "description_ar":"الدراجة الصغيرة هي مركبة بعجلتين تعمل بالقوة البشرية عن طريق الدواسات.",
+    "description_en":"The bicycle is a two-wheeled vehicle powered by human force using pedals."
+  },
+  {
+    "id":109,"title":"Side-car électrique","title_ar":"سايد كار كهربائي","title_en":"Electric Sidecar","src":"assets/puzzles/3/sidecar_electrique.png",
+    "description_fr":"Le side-car électrique est un véhicule à deux roues avec une nacelle latérale et moteur électrique.",
+    "description_ar":"السايد كار الكهربائي هو مركبة بعجلتين مع مقصورة جانبية ومحرك كهربائي.",
+    "description_en":"The electric sidecar is a two-wheeled vehicle with a sidecar and electric motor."
+  },
+  {
+    "id":110,"title":"Bateau solaire","title_ar":"قارب شمسي","title_en":"Solar Boat","src":"assets/puzzles/3/bateau_solaire.png",
+    "description_fr":"Le bateau solaire utilise des panneaux solaires pour générer l'électricité et se propulser sur l'eau.",
+    "description_ar":"القارب الشمسي يستخدم الألواح الشمسية لتوليد الكهرباء والتحرك على الماء.",
+    "description_en":"The solar boat uses solar panels to generate electricity and move on water."
+  },
+  {
+    "id":111,"title":"Train électrique","title_ar":"قطار كهربائي","title_en":"Electric Train","src":"assets/puzzles/3/train_electrique.png",
+    "description_fr":"Le train électrique est propulsé par un moteur électrique et utilisé pour le transport ferroviaire.",
+    "description_ar":"القطار الكهربائي يعمل بمحرك كهربائي ويُستخدم للنقل بالسكك الحديدية.",
+    "description_en":"The electric train is powered by an electric motor and used for railway transport."
+  },
+  {
+    "id":112,"title":"Tramway moderne","title_ar":"ترامواي حديث","title_en":"Modern Tram","src":"assets/puzzles/3/tramway_moderne.png",
+    "description_fr":"Le tramway moderne est un véhicule urbain sur rail, souvent électrique et utilisé pour le transport de passagers.",
+    "description_ar":"الترامواي الحديث هو مركبة حضرية على القضبان، غالباً كهربائية وتُستخدم لنقل الركاب.",
+    "description_en":"The modern tram is an urban rail vehicle, often electric, used for passenger transport."
+  },
+  {
+    "id":113,"title":"Bus électrique","title_ar":"حافلة كهربائية","title_en":"Electric Bus","src":"assets/puzzles/3/bus_electrique.png",
+    "description_fr":"Le bus électrique transporte les passagers en ville en utilisant l'électricité comme source d'énergie.",
+    "description_ar":"الحافلة الكهربائية تنقل الركاب في المدينة باستخدام الكهرباء كمصدر للطاقة.",
+    "description_en":"The electric bus carries passengers in the city using electricity as its energy source."
+  },
+  {
+    "id":114,"title":"Navette spatiale privée","title_ar":"مكوك فضائي خاص","title_en":"Private Space Shuttle","src":"assets/puzzles/3/navette_privee.png",
+    "description_fr":"La navette spatiale privée transporte des astronautes et du matériel dans l'espace, gérée par des sociétés privées.",
+    "description_ar":"المكوك الفضائي الخاص ينقل رواد الفضاء والمعدات إلى الفضاء، وتديره شركات خاصة.",
+    "description_en":"The private space shuttle transports astronauts and equipment into space, operated by private companies."
+  },
+  {
+    "id":115,"title":"Taxi volant","title_ar":"تاكسي طائر","title_en":"Flying Taxi","src":"assets/puzzles/3/taxi_volant.png",
+    "description_fr":"Le taxi volant est un véhicule aérien urbain destiné au transport rapide de passagers.",
+    "description_ar":"التاكسي الطائر هو مركبة جوية حضرية لنقل الركاب بسرعة.",
+    "description_en":"The flying taxi is an urban aerial vehicle for rapid passenger transport."
+  },
+  {
+    "id":116,"title":"Train à grande vitesse","title_ar":"قطار عالي السرعة","title_en":"High-Speed Train","src":"assets/puzzles/3/train_vitesse.png",
+    "description_fr":"Le train à grande vitesse circule sur rail à très grande vitesse pour relier rapidement des villes.",
+    "description_ar":"القطار عالي السرعة يسير على القضبان بسرعة كبيرة لربط المدن بسرعة.",
+    "description_en":"The high-speed train runs on rails at very high speed to quickly connect cities."
+  },
+  {
+    "id":117,"title":"Avion supersonique","title_ar":"طائرة أسرع من الصوت","title_en":"Supersonic Plane","src":"assets/puzzles/3/avion_supersonique.png",
+    "description_fr":"L'avion supersonique vole à une vitesse supérieure à celle du son pour un transport aérien rapide.",
+    "description_ar":"الطائرة الأسرع من الصوت تطير بسرعة تفوق سرعة الصوت لنقل الركاب بسرعة.",
+    "description_en":"The supersonic plane flies faster than the speed of sound for rapid air transport."
+  },
+  {
+    "id":118,"title":"Moto de trial","title_ar":"دراجة تجريبية","title_en":"Trial Motorcycle","src":"assets/puzzles/3/moto_trial.png",
+    "description_fr":"La moto de trial est conçue pour franchir des obstacles et pratiquer le trial moto.",
+    "description_ar":"الدراجة التجريبية مصممة لتجاوز العقبات وممارسة سباقات التجريب.",
+    "description_en":"The trial motorcycle is designed to overcome obstacles and practice motorcycle trials."
+  },
+  {
+    "id":119,"title":"Bateau de croisière de luxe","title_ar":"سفينة سياحية فاخرة","title_en":"Luxury Cruise Ship","src":"assets/puzzles/3/bateau_luxe.png",
+    "description_fr":"Le bateau de croisière de luxe transporte des passagers pour des voyages touristiques avec confort et services haut de gamme.",
+    "description_ar":"السفينة السياحية الفاخرة تنقل الركاب في رحلات سياحية مع راحة وخدمات فاخرة.",
+    "description_en":"The luxury cruise ship carries passengers for tourist trips with comfort and premium services."
+  },
+  {
+    "id":120,"title":"Hydravion de luxe","title_ar":"طائرة مائية فاخرة","title_en":"Luxury Seaplane","src":"assets/puzzles/3/hydravion_luxe.png",
+    "description_fr":"L'hydravion de luxe est un avion capable d'amerrir et décoller sur l'eau, offrant confort et prestations haut de gamme.",
+    "description_ar":"الطائرة المائية الفاخرة هي طائرة تستطيع الهبوط والإقلاع على الماء مع توفير الراحة والخدمات الفاخرة.",
+    "description_en":"The luxury seaplane is an aircraft capable of landing and taking off on water, offering comfort and premium features."
+  },
+  {
+    "id":121,"title":"Charrette agricole","title_ar":"عربة زراعية","title_en":"Farm Cart","src":"assets/puzzles/3/charrette_agricole.png",
+    "description_fr":"La charrette agricole est un véhicule tiré par animaux ou tracteur pour transporter des récoltes ou outils agricoles.",
+    "description_ar":"العربة الزراعية هي مركبة تُسحب بواسطة الحيوانات أو الجرار لنقل المحاصيل أو الأدوات الزراعية.",
+    "description_en":"The farm cart is a vehicle pulled by animals or a tractor to transport crops or farming tools."
+  },
+  {
+    "id":122,"title":"Bateau de course","title_ar":"قارب سباق","title_en":"Racing Boat","src":"assets/puzzles/3/bateau_course.png",
+    "description_fr":"Le bateau de course est conçu pour la vitesse et les compétitions nautiques.",
+    "description_ar":"قارب السباق مصمم للسرعة والمنافسات البحرية.",
+    "description_en":"The racing boat is designed for speed and nautical competitions."
+  },
+  {
+    "id":123,"title":"Paddle électrique","title_ar":"لوح تجديف كهربائي","title_en":"Electric Paddle Board","src":"assets/puzzles/3/paddle_electrique.png",
+    "description_fr":"Le paddle électrique est une planche de paddle motorisée pour naviguer facilement sur l'eau.",
+    "description_ar":"لوح التجديف الكهربائي هو لوح مزود بمحرك للتنقل بسهولة على الماء.",
+    "description_en":"The electric paddle board is a motorized paddleboard to navigate easily on water."
+  },
+  {
+    "id":124,"title":"Bateau à pédales","title_ar":"قارب بدواسة","title_en":"Pedal Boat","src":"assets/puzzles/3/bateau_pedales.png",
+    "description_fr":"Le bateau à pédales est propulsé manuellement par pédalage, souvent utilisé pour loisirs sur l'eau.",
+    "description_ar":"القارب بدواسة يُقاد يدوياً عبر الدواسات، ويُستخدم غالباً للترفيه على الماء.",
+    "description_en":"The pedal boat is manually propelled by pedaling, often used for leisure on water."
+  },
+  {
+    "id":125,"title":"Voiture autonome","title_ar":"سيارة ذاتية القيادة","title_en":"Autonomous Car","src":"assets/puzzles/3/voiture_autonome.png",
+    "description_fr":"La voiture autonome se conduit seule grâce à des capteurs et logiciels intelligents.",
+    "description_ar":"السيارة ذاتية القيادة تقود نفسها بمساعدة المستشعرات والبرمجيات الذكية.",
+    "description_en":"The autonomous car drives itself using sensors and intelligent software."
+  },
+  {
+    "id":126,"title":"Camion autonome","title_ar":"شاحنة ذاتية القيادة","title_en":"Autonomous Truck","src":"assets/puzzles/3/camion_autonome.png",
+    "description_fr":"Le camion autonome transporte des marchandises sans conducteur grâce à la technologie autonome.",
+    "description_ar":"الشاحنة ذاتية القيادة تنقل البضائع بدون سائق باستخدام التكنولوجيا الذاتية.",
+    "description_en":"The autonomous truck transports goods without a driver using autonomous technology."
+  },
+  {
+    "id":127,"title":"Bus autonome","title_ar":"حافلة ذاتية القيادة","title_en":"Autonomous Bus","src":"assets/puzzles/3/bus_autonome.png",
+    "description_fr":"Le bus autonome transporte les passagers sans conducteur, guidé par des systèmes intelligents.",
+    "description_ar":"الحافلة ذاتية القيادة تنقل الركاب بدون سائق بواسطة أنظمة ذكية.",
+    "description_en":"The autonomous bus carries passengers without a driver, guided by intelligent systems."
+  },
+  {
+    "id":128,"title":"Taxi autonome","title_ar":"تاكسي ذاتي القيادة","title_en":"Autonomous Taxi","src":"assets/puzzles/3/taxi_autonome.png",
+    "description_fr":"Le taxi autonome transporte des passagers sans chauffeur grâce à la technologie autonome.",
+    "description_ar":"التاكسي ذاتي القيادة ينقل الركاب بدون سائق باستخدام التكنولوجيا الذاتية.",
+    "description_en":"The autonomous taxi transports passengers without a driver using autonomous technology."
+  },
+  {
+    "id":129,"title":"Tramway autonome","title_ar":"ترامواي ذاتي القيادة","title_en":"Autonomous Tram","src":"assets/puzzles/3/tramway_autonome.png",
+    "description_fr":"Le tramway autonome circule sur rail sans conducteur grâce à l'automatisation.",
+    "description_ar":"الترامواي ذاتي القيادة يسير على القضبان بدون سائق باستخدام الأتمتة.",
+    "description_en":"The autonomous tram runs on rails without a driver using automation."
+  },
+  {
+    "id":130,"title":"Train autonome","title_ar":"قطار ذاتي القيادة","title_en":"Autonomous Train","src":"assets/puzzles/3/train_autonome.png",
+    "description_fr":"Le train autonome circule sur les rails sans conducteur grâce à des systèmes automatiques.",
+    "description_ar":"القطار ذاتي القيادة يسير على القضبان بدون سائق بواسطة أنظمة تلقائية.",
+    "description_en":"The autonomous train runs on tracks without a driver using automatic systems."
+  },
+  {
+    "id":131,"title":"Voiture volante","title_ar":"سيارة طائرة","title_en":"Flying Car","src":"assets/puzzles/3/voiture_volante.png",
+    "description_fr":"La voiture volante est un véhicule capable de rouler sur route et de voler dans les airs.",
+    "description_ar":"السيارة الطائرة هي مركبة تستطيع السير على الطريق والطيران في الهواء.",
+    "description_en":"The flying car is a vehicle capable of driving on roads and flying in the air."
+  },
+  {
+    "id":132,"title":"Moto volante","title_ar":"دراجة نارية طائرة","title_en":"Flying Motorcycle","src":"assets/puzzles/3/moto_volante.png",
+    "description_fr":"La moto volante est une moto qui peut également s'élever et voler pour un transport futuriste.",
+    "description_ar":"الدراجة النارية الطائرة هي دراجة يمكنها أيضاً الارتفاع والطيران للنقل المستقبلي.",
+    "description_en":"The flying motorcycle is a bike that can also rise and fly for futuristic transport."
+  },
+  {
+    "id":133,"title":"Drone de transport","title_ar":"طائرة بدون طيار للنقل","title_en":"Transport Drone","src":"assets/puzzles/3/drone_transport.png",
+    "description_fr":"Le drone de transport transporte de petits colis ou passagers sur de courtes distances.",
+    "description_ar":"الطائرة بدون طيار للنقل تنقل الطرود الصغيرة أو الركاب لمسافات قصيرة.",
+    "description_en":"The transport drone carries small packages or passengers over short distances."
+  },
+  {
+    "id":134,"title":"Bateau autonome","title_ar":"سفينة ذاتية القيادة","title_en":"Autonomous Ship","src":"assets/puzzles/3/bateau_autonome.png",
+    "description_fr":"Le bateau autonome navigue sur l'eau sans équipage grâce à des systèmes automatisés.",
+    "description_ar":"السفينة ذاتية القيادة تبحر على الماء بدون طاقم باستخدام أنظمة آلية.",
+    "description_en":"The autonomous ship navigates on water without crew using automated systems."
+  },
+  {
+    "id":135,"title":"Avion électrique","title_ar":"طائرة كهربائية","title_en":"Electric Plane","src":"assets/puzzles/3/avion_electrique.png",
+    "description_fr":"L'avion électrique utilise des moteurs électriques pour voler, réduisant l'empreinte carbone.",
+    "description_ar":"الطائرة الكهربائية تستخدم محركات كهربائية للطيران، مما يقلل البصمة الكربونية.",
+    "description_en":"The electric plane uses electric motors to fly, reducing the carbon footprint."
+  },
+  {
+    "id":136,"title":"Bateau à énergie éolienne","title_ar":"قارب طاقة الرياح","title_en":"Wind-Powered Boat","src":"assets/puzzles/3/bateau_eolien.png",
+    "description_fr":"Le bateau à énergie éolienne utilise des voiles pour se propulser grâce au vent.",
+    "description_ar":"القارب بطاقة الرياح يستخدم الأشرعة للتحرك بواسطة الرياح.",
+    "description_en":"The wind-powered boat uses sails to move with the wind."
+  },
+  {
+    "id":137,"title":"Train à hydrogène","title_ar":"قطار بالهيدروجين","title_en":"Hydrogen Train","src":"assets/puzzles/3/train_hydrogene.png",
+    "description_fr":"Le train à hydrogène est propulsé par une pile à combustible utilisant l'hydrogène comme carburant.",
+    "description_ar":"القطار بالهيدروجين يعمل بواسطة خلايا وقود تستخدم الهيدروجين كوقود.",
+    "description_en":"The hydrogen train is powered by a fuel cell using hydrogen as fuel."
+  },
+  {
+    "id":138,"title":"Bus à hydrogène","title_ar":"حافلة بالهيدروجين","title_en":"Hydrogen Bus","src":"assets/puzzles/3/bus_hydrogene.png",
+    "description_fr":"Le bus à hydrogène transporte les passagers en utilisant une pile à combustible écologique.",
+    "description_ar":"الحافلة بالهيدروجين تنقل الركاب باستخدام خلايا وقود صديقة للبيئة.",
+    "description_en":"The hydrogen bus carries passengers using an eco-friendly fuel cell."
+  },
+  {
+    "id":139,"title":"Camion à hydrogène","title_ar":"شاحنة بالهيدروجين","title_en":"Hydrogen Truck","src":"assets/puzzles/3/camion_hydrogene.png",
+    "description_fr":"Le camion à hydrogène transporte des marchandises avec une propulsion propre à base d'hydrogène.",
+    "description_ar":"الشاحنة بالهيدروجين تنقل البضائع باستخدام طاقة نظيفة من الهيدروجين.",
+    "description_en":"The hydrogen truck transports goods using clean hydrogen-powered propulsion."
+  },
+  {
+    "id":140,"title":"Tramway à hydrogène","title_ar":"ترامواي بالهيدروجين","title_en":"Hydrogen Tram","src":"assets/puzzles/3/tramway_hydrogene.png",
+    "description_fr":"Le tramway à hydrogène circule sur rails en utilisant l'hydrogène comme source d'énergie.",
+    "description_ar":"الترامواي بالهيدروجين يسير على القضبان باستخدام الهيدروجين كمصدر للطاقة.",
+    "description_en":"The hydrogen tram runs on rails using hydrogen as its energy source."
+  },
+  {
+    "id":141,"title":"Voiture à hydrogène","title_ar":"سيارة بالهيدروجين","title_en":"Hydrogen Car","src":"assets/puzzles/3/voiture_hydrogene.png",
+    "description_fr":"La voiture à hydrogène utilise l'hydrogène pour produire de l'électricité et se déplacer sans émissions polluantes.",
+    "description_ar":"السيارة بالهيدروجين تستخدم الهيدروجين لتوليد الكهرباء والتحرك بدون انبعاثات ملوثة.",
+    "description_en":"The hydrogen car uses hydrogen to generate electricity and move without polluting emissions."
+  },
+  {
+    "id":142,"title":"Bateau à hydrogène","title_ar":"سفينة بالهيدروجين","title_en":"Hydrogen Ship","src":"assets/puzzles/3/bateau_hydrogene.png",
+    "description_fr":"Le bateau à hydrogène est propulsé par des moteurs utilisant de l'hydrogène comme carburant propre.",
+    "description_ar":"السفينة بالهيدروجين تعمل بمحركات تستخدم الهيدروجين كوقود نظيف.",
+    "description_en":"The hydrogen ship is powered by engines using hydrogen as clean fuel."
+  },
+  {
+    "id":143,"title":"Hoverbike","title_ar":"دراجة طائرة صغيرة","title_en":"Hoverbike","src":"assets/puzzles/3/hoverbike.png",
+    "description_fr":"L'hoverbike est un petit véhicule volant individuel pour le transport personnel futuriste.",
+    "description_ar":"دراجة طائرة صغيرة هي مركبة صغيرة للطيران الشخصي في المستقبل.",
+    "description_en":"The hoverbike is a small individual flying vehicle for futuristic personal transport."
+  },
+  {
+    "id":144,"title":"Tricycle électrique","title_ar":"دراجة ثلاثية كهربائية","title_en":"Electric Tricycle","src":"assets/puzzles/3/tricycle_electrique.png",
+    "description_fr":"Le tricycle électrique est propulsé par un moteur électrique et offre stabilité et confort.",
+    "description_ar":"الدراجة ثلاثية كهربائية تعمل بمحرك كهربائي وتوفر الثبات والراحة.",
+    "description_en":"The electric tricycle is powered by an electric motor and offers stability and comfort."
+  },
+  {
+    "id":145,"title":"Quad électrique","title_ar":"دراجة رباعية كهربائية","title_en":"Electric Quad","src":"assets/puzzles/3/quad_electrique.png",
+    "description_fr":"Le quad électrique est un véhicule tout-terrain motorisé par électricité pour loisirs ou sport.",
+    "description_ar":"الدراجة الرباعية الكهربائية هي مركبة طرق وعرة تعمل بالكهرباء للترفيه أو الرياضة.",
+    "description_en":"The electric quad is an off-road vehicle powered by electricity for leisure or sport."
+  },
+  {
+    "id":146,"title":"Train miniature électrique","title_ar":"قطار صغير كهربائي","title_en":"Electric Miniature Train","src":"assets/puzzles/3/train_miniature_electrique.png",
+    "description_fr":"Le train miniature électrique est un petit train propulsé par électricité, souvent utilisé pour loisirs ou modélisme.",
+    "description_ar":"القطار الصغير الكهربائي هو قطار صغير يعمل بالكهرباء، ويُستخدم غالباً للترفيه أو النماذج المصغرة.",
+    "description_en":"The electric miniature train is a small train powered by electricity, often used for leisure or modeling."
+  },
+  {
+    "id":147,"title":"Bateau solaire électrique","title_ar":"قارب شمسي كهربائي","title_en":"Electric Solar Boat","src":"assets/puzzles/3/bateau_solaire_electrique.png",
+    "description_fr":"Le bateau solaire électrique combine énergie solaire et moteur électrique pour naviguer sur l'eau.",
+    "description_ar":"القارب الشمسي الكهربائي يجمع بين الطاقة الشمسية والمحرك الكهربائي للتحرك على الماء.",
+    "description_en":"The electric solar boat combines solar energy and electric motor to navigate on water."
+  },
+  {
+    "id":148,"title":"Avion supersonique électrique","title_ar":"طائرة أسرع من الصوت كهربائية","title_en":"Electric Supersonic Plane","src":"assets/puzzles/3/avion_supersonique_electrique.png",
+    "description_fr":"L'avion supersonique électrique vole à grande vitesse tout en utilisant des moteurs électriques pour réduire l'impact environnemental.",
+    "description_ar":"الطائرة الأسرع من الصوت الكهربائية تطير بسرعة كبيرة باستخدام محركات كهربائية لتقليل التأثير البيئي.",
+    "description_en":"The electric supersonic plane flies at high speed while using electric motors to reduce environmental impact."
+  },
+  {
+    "id":149,"title":"Train à sustentation magnétique","title_ar":"قطار مغناطيسي","title_en":"Maglev Train","src":"assets/puzzles/3/train_magnetique.png",
+    "description_fr":"Le train à sustentation magnétique utilise des champs magnétiques pour léviter au-dessus des rails et atteindre des vitesses élevées.",
+    "description_ar":"القطار المغناطيسي يستخدم المجالات المغناطيسية للتحليق فوق القضبان والوصول إلى سرعات عالية.",
+    "description_en":"The maglev train uses magnetic fields to levitate above tracks and reach high speeds."
+  },
+  {
+    "id":150,"title":"Voiture à sustentation magnétique","title_ar":"سيارة مغناطيسية","title_en":"Maglev Car","src":"assets/puzzles/3/voiture_magnetique.png",
+    "description_fr":"La voiture à sustentation magnétique utilise la lévitation magnétique pour se déplacer sans friction sur certaines voies spécialisées.",
+    "description_ar":"السيارة المغناطيسية تستخدم الرفع المغناطيسي للتحرك بدون احتكاك على مسارات خاصة.",
+    "description_en":"The maglev car uses magnetic levitation to move without friction on specialized tracks."
+  }
+]
