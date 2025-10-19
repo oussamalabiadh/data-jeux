@@ -1,0 +1,1202 @@
+[
+  {
+    "id":1,"title":"Arbre","title_ar":"شجرة","title_en":"Tree","src":"assets/puzzles/nature/arbre.png",
+    "description_fr":"Un arbre est une plante ligneuse qui pousse dans la nature.",
+    "description_ar":"الشجرة نبات خشبي ينمو في الطبيعة.",
+    "description_en":"A tree is a woody plant that grows in nature."
+  },
+  {
+    "id":2,"title":"Chêne","title_ar":"سنديان","title_en":"Oak","src":"assets/puzzles/nature/chene.png",
+    "description_fr":"Le chêne est un arbre robuste produisant des glands.",
+    "description_ar":"السنديان شجرة قوية تنتج البلوط.",
+    "description_en":"The oak is a strong tree that produces acorns."
+  },
+  {
+    "id":3,"title":"Pin","title_ar":"صنوبر","title_en":"Pine","src":"assets/puzzles/nature/pin.png",
+    "description_fr":"Le pin est un arbre conifère avec des aiguilles vertes.",
+    "description_ar":"الصنوبر شجرة مخروطية بأوراق إبرية خضراء.",
+    "description_en":"The pine is a coniferous tree with green needles."
+  },
+  {
+    "id":4,"title":"Érable","title_ar":"قيقب","title_en":"Maple","src":"assets/puzzles/nature/erable.png",
+    "description_fr":"L'érable est connu pour ses feuilles en forme de main et son sirop.",
+    "description_ar":"القيقب معروف بأوراقه على شكل يد وشرابه.",
+    "description_en":"The maple is known for its hand-shaped leaves and syrup."
+  },
+  {
+    "id":5,"title":"Baobab","title_ar":"بابوب","title_en":"Baobab","src":"assets/puzzles/nature/baobab.png",
+    "description_fr":"Le baobab est un arbre africain à tronc énorme et feuillage clairsemé.",
+    "description_ar":"البابوب شجرة أفريقية بجذع ضخم وأوراق متناثرة.",
+    "description_en":"The baobab is an African tree with a huge trunk and sparse foliage."
+  },
+  {
+    "id":6,"title":"Palmier","title_ar":"نخلة","title_en":"Palm Tree","src":"assets/puzzles/nature/palmier.png",
+    "description_fr":"Le palmier pousse dans les zones tropicales et produit des dattes.",
+    "description_ar":"النخلة تنمو في المناطق الاستوائية وتنتج التمر.",
+    "description_en":"The palm tree grows in tropical areas and produces dates."
+  },
+  {
+    "id":7,"title":"Saule","title_ar":"صفصاف","title_en":"Willow","src":"assets/puzzles/nature/saule.png",
+    "description_fr":"Le saule a des branches fines et souples qui tombent vers le sol.",
+    "description_ar":"الصفصاف له فروع رقيقة ومرنة تتدلى نحو الأرض.",
+    "description_en":"The willow has thin, flexible branches that hang toward the ground."
+  },
+  {
+    "id":8,"title":"Cèdre","title_ar":"أرز","title_en":"Cedar","src":"assets/puzzles/nature/cedre.png",
+    "description_fr":"Le cèdre est un arbre majestueux avec un parfum boisé.",
+    "description_ar":"الأرز شجرة مهيبة ذات رائحة خشبية.",
+    "description_en":"The cedar is a majestic tree with a woody scent."
+  },
+  {
+    "id":9,"title":"Fougère","title_ar":"سرخس","title_en":"Fern","src":"assets/puzzles/nature/fougere.png",
+    "description_fr":"La fougère est une plante sans fleurs avec des frondes vertes.",
+    "description_ar":"السرخس نبات بلا أزهار بأوراق خضراء.",
+    "description_en":"The fern is a flowerless plant with green fronds."
+  },
+  {
+    "id":10,"title":"Bambou","title_ar":"خيزران","title_en":"Bamboo","src":"assets/puzzles/nature/bambou.png",
+    "description_fr":"Le bambou est une plante à tiges creuses et très résistante.",
+    "description_ar":"الخيزران نبات ذو سيقان مجوفة وقوي جدًا.",
+    "description_en":"Bamboo is a plant with hollow and very strong stems."
+  },
+  {
+    "id":11,"title":"Plante grimpante sauvage","title_ar":"نبات متسلق بري","title_en":"Wild Climbing Plant","src":"assets/puzzles/nature/plante_grimpante.png",
+    "description_fr":"Une plante grimpante sauvage s'accroche aux arbres ou murs pour pousser.",
+    "description_ar":"النبات المتسلق البري يتسلق الأشجار أو الجدران للنمو.",
+    "description_en":"A wild climbing plant climbs trees or walls to grow."
+  },
+  {
+    "id":12,"title":"Algues sauvages","title_ar":"طحالب","title_en":"Seaweed","src":"assets/puzzles/nature/algues.png",
+    "description_fr":"Les algues sauvages poussent dans la mer et sont souvent comestibles.",
+    "description_ar":"الطحالب تنمو في البحر وغالبًا ما تكون صالحة للأكل.",
+    "description_en":"Seaweed grows in the sea and is often edible."
+  },
+  {
+    "id":13,"title":"Rivière","title_ar":"نهر","title_en":"River","src":"assets/puzzles/nature/riviere.png",
+    "description_fr":"Une rivière est un cours d'eau qui coule vers un lac ou la mer.",
+    "description_ar":"النهر هو مجرى مائي يتدفق نحو بحيرة أو البحر.",
+    "description_en":"A river is a watercourse that flows into a lake or the sea."
+  },
+  {
+    "id":14,"title":"Lac","title_ar":"بحيرة","title_en":"Lake","src":"assets/puzzles/nature/lac.png",
+    "description_fr":"Un lac est une étendue d'eau douce entourée de terre.",
+    "description_ar":"البحيرة هي مساحة من المياه العذبة محاطة بالأرض.",
+    "description_en":"A lake is a body of freshwater surrounded by land."
+  },
+  {
+    "id":15,"title":"Mer","title_ar":"بحر","title_en":"Sea","src":"assets/puzzles/nature/mer.png",
+    "description_fr":"La mer est une grande étendue d'eau salée.",
+    "description_ar":"البحر هو مساحة كبيرة من المياه المالحة.",
+    "description_en":"The sea is a large body of salt water."
+  },
+  {
+    "id":16,"title":"Océan","title_ar":"محيط","title_en":"Ocean","src":"assets/puzzles/nature/ocean.png",
+    "description_fr":"L'océan est une immense étendue d'eau salée couvrant la majeure partie de la Terre.",
+    "description_ar":"المحيط هو مساحة شاسعة من المياه المالحة تغطي معظم الأرض.",
+    "description_en":"The ocean is a vast body of salt water covering most of the Earth."
+  },
+  {
+    "id":17,"title":"Ruisseau","title_ar":"جدول","title_en":"Stream","src":"assets/puzzles/nature/ruisseau.png",
+    "description_fr":"Un ruisseau est un petit cours d'eau souvent alimenté par la pluie ou les sources.",
+    "description_ar":"الجدول هو مجرى مائي صغير غالبًا ما يغذيه المطر أو الينابيع.",
+    "description_en":"A stream is a small watercourse often fed by rain or springs."
+  },
+  {
+    "id":18,"title":"Cascade","title_ar":"شلال","title_en":"Waterfall","src":"assets/puzzles/nature/cascade.png",
+    "description_fr":"Une cascade est un endroit où l'eau tombe en chute libre d'une hauteur.",
+    "description_ar":"الشلال هو مكان تتساقط فيه المياه من ارتفاع.",
+    "description_en":"A waterfall is a place where water falls freely from a height."
+  },
+  {
+    "id":19,"title":"Source","title_ar":"ينبوع","title_en":"Spring","src":"assets/puzzles/nature/source.png",
+    "description_fr":"Une source est le point d'où l'eau jaillit naturellement du sol.",
+    "description_ar":"الينبوع هو النقطة التي يخرج منها الماء طبيعيًا من الأرض.",
+    "description_en":"A spring is the point where water naturally flows from the ground."
+  },
+  {
+    "id":20,"title":"Plage","title_ar":"شاطئ","title_en":"Beach","src":"assets/puzzles/nature/plage.png",
+    "description_fr":"Une plage est une étendue de sable au bord de la mer ou d'un lac.",
+    "description_ar":"الشاطئ هو مساحة من الرمال على حافة البحر أو البحيرة.",
+    "description_en":"A beach is a sandy area at the edge of the sea or a lake."
+  },
+  {
+    "id":21,"title":"Glacier","title_ar":"جبل جليدي","title_en":"Glacier","src":"assets/puzzles/nature/glacier.png",
+    "description_fr":"Un glacier est une masse de glace qui se déplace lentement sur la terre.",
+    "description_ar":"الجبل الجليدي هو كتلة من الجليد تتحرك ببطء على الأرض.",
+    "description_en":"A glacier is a mass of ice that slowly moves over the land."
+  },
+  {
+    "id":22,"title":"Montagne","title_ar":"جبل","title_en":"Mountain","src":"assets/puzzles/nature/montagne.png",
+    "description_fr":"Une montagne est une grande élévation naturelle de la surface de la Terre.",
+    "description_ar":"الجبل هو ارتفاع طبيعي كبير على سطح الأرض.",
+    "description_en":"A mountain is a large natural elevation of the Earth's surface."
+  },
+  {
+    "id":23,"title":"Colline","title_ar":"تل","title_en":"Hill","src":"assets/puzzles/nature/colline.png",
+    "description_fr":"Une colline est une élévation de terrain plus petite qu'une montagne.",
+    "description_ar":"التل هو ارتفاع أرضي أصغر من الجبل.",
+    "description_en":"A hill is a land elevation smaller than a mountain."
+  },
+  {
+    "id":24,"title":"Volcan","title_ar":"بركان","title_en":"Volcano","src":"assets/puzzles/nature/volcan.png",
+    "description_fr":"Un volcan est une montagne qui peut émettre de la lave et des cendres.",
+    "description_ar":"البركان هو جبل يمكن أن يطلق الحمم والرماد.",
+    "description_en":"A volcano is a mountain that can emit lava and ash."
+  },
+  {
+    "id":25,"title":"Canyon","title_ar":"وادي عميق","title_en":"Canyon","src":"assets/puzzles/nature/canyon.png",
+    "description_fr":"Un canyon est une vallée profonde creusée par une rivière.",
+    "description_ar":"الوادي العميق هو وادٍ محفور بواسطة نهر.",
+    "description_en":"A canyon is a deep valley carved by a river."
+  },
+  {
+    "id":26,"title":"Roche","title_ar":"صخرة","title_en":"Rock","src":"assets/puzzles/nature/roche.png",
+    "description_fr":"Une roche est un solide naturel formé de minéraux.",
+    "description_ar":"الصخرة هي صلب طبيعي يتكون من المعادن.",
+    "description_en":"A rock is a natural solid made of minerals."
+  },
+  {
+    "id":27,"title":"Pierre","title_ar":"حجر","title_en":"Stone","src":"assets/puzzles/nature/pierre.png",
+    "description_fr":"Une pierre est un morceau de roche utilisé pour la construction ou décoration.",
+    "description_ar":"الحجر هو قطعة من الصخور تُستخدم للبناء أو الزينة.",
+    "description_en":"A stone is a piece of rock used for construction or decoration."
+  },
+  {
+    "id":28,"title":"Caillou","title_ar":"حصاة","title_en":"Pebble","src":"assets/puzzles/nature/caillou.png",
+    "description_fr":"Un caillou est un petit morceau de pierre, souvent arrondi par l'eau.",
+    "description_ar":"الحصاة هي قطعة صغيرة من الحجر غالبًا ما تكون مستديرة بفعل الماء.",
+    "description_en":"A pebble is a small piece of stone, often rounded by water."
+  },
+  {
+    "id":29,"title":"Grotte","title_ar":"كهف","title_en":"Cave","src":"assets/puzzles/nature/grotte.png",
+    "description_fr":"Une grotte est un abri naturel souterrain formé dans la roche.",
+    "description_ar":"الكهف هو ملجأ طبيعي تحت الأرض تكون في الصخور.",
+    "description_en":"A cave is a natural underground shelter formed in rock."
+  },
+  {
+    "id":30,"title":"Feuille","title_ar":"ورقة شجرة","title_en":"Leaf","src":"assets/puzzles/nature/feuille.png",
+    "description_fr":"Une feuille est l'organe vert d'une plante qui réalise la photosynthèse.",
+    "description_ar":"ورقة الشجرة هي العضو الأخضر للنبات الذي يقوم بعملية البناء الضوئي.",
+    "description_en":"A leaf is the green organ of a plant that performs photosynthesis."
+  }, 
+  {
+    "id":31,"title":"Herbe","title_ar":"عشب","title_en":"Grass","src":"assets/puzzles/nature/herbe.png",
+    "description_fr":"L'herbe est une plante verte qui couvre souvent le sol des prairies.",
+    "description_ar":"العشب نبات أخضر يغطي غالبًا أرض المروج.",
+    "description_en":"Grass is a green plant that often covers the ground of meadows."
+  },
+  {
+    "id":32,"title":"Prairie","title_ar":"مرج","title_en":"Meadow","src":"assets/puzzles/nature/prairie.png",
+    "description_fr":"Une prairie est un terrain couvert d'herbes et de fleurs sauvages.",
+    "description_ar":"المرج هو أرض مغطاة بالعشب والأزهار البرية.",
+    "description_en":"A meadow is land covered with grasses and wildflowers."
+  },
+  {
+    "id":33,"title":"Champ sauvage","title_ar":"حقل بري","title_en":"Wild Field","src":"assets/puzzles/nature/champ.png",
+    "description_fr":"Un champ sauvage est un terrain non cultivé avec végétation naturelle.",
+    "description_ar":"الحقل البري هو أرض غير مزروعة ذات نباتات طبيعية.",
+    "description_en":"A wild field is uncultivated land with natural vegetation."
+  },
+  {
+    "id":34,"title":"Désert","title_ar":"صحراء","title_en":"Desert","src":"assets/puzzles/nature/desert.png",
+    "description_fr":"Le désert est une vaste étendue aride avec peu de végétation.",
+    "description_ar":"الصحراء هي مساحة شاسعة جافة تحتوي على نباتات قليلة.",
+    "description_en":"The desert is a vast dry area with little vegetation."
+  },
+  {
+    "id":35,"title":"Sable","title_ar":"رمل","title_en":"Sand","src":"assets/puzzles/nature/sable.png",
+    "description_fr":"Le sable est composé de petites particules de roche et minéraux.",
+    "description_ar":"الرمل يتكون من جزيئات صغيرة من الصخور والمعادن.",
+    "description_en":"Sand is made up of small particles of rock and minerals."
+  },
+  {
+    "id":36,"title":"Boue","title_ar":"طين","title_en":"Mud","src":"assets/puzzles/nature/boue.png",
+    "description_fr":"La boue est un mélange d'eau et de terre humide.",
+    "description_ar":"الطين هو مزيج من الماء والتربة الرطبة.",
+    "description_en":"Mud is a mixture of water and wet soil."
+  },
+  {
+    "id":37,"title":"Ciel","title_ar":"سماء","title_en":"Sky","src":"assets/puzzles/nature/ciel.png",
+    "description_fr":"Le ciel est l'étendue au-dessus de la Terre que l'on voit de jour ou de nuit.",
+    "description_ar":"السماء هي الامتداد فوق الأرض الذي يُرى نهارًا أو ليلًا.",
+    "description_en":"The sky is the expanse above the Earth seen by day or night."
+  },
+  {
+    "id":38,"title":"Nuage","title_ar":"سحابة","title_en":"Cloud","src":"assets/puzzles/nature/nuage.png",
+    "description_fr":"Un nuage est une masse visible de vapeur d'eau dans le ciel.",
+    "description_ar":"السحابة هي كتلة مرئية من بخار الماء في السماء.",
+    "description_en":"A cloud is a visible mass of water vapor in the sky."
+  },
+  {
+    "id":39,"title":"Soleil","title_ar":"شمس","title_en":"Sun","src":"assets/puzzles/nature/soleil.png",
+    "description_fr":"Le soleil est l'étoile qui éclaire et réchauffe la Terre.",
+    "description_ar":"الشمس هي النجم الذي يضيء ويُدفئ الأرض.",
+    "description_en":"The sun is the star that lights and warms the Earth."
+  },
+  {
+    "id":40,"title":"Lune","title_ar":"قمر","title_en":"Moon","src":"assets/puzzles/nature/lune.png",
+    "description_fr":"La lune est le satellite naturel de la Terre visible la nuit.",
+    "description_ar":"القمر هو القمر الطبيعي للأرض يُرى ليلاً.",
+    "description_en":"The moon is Earth's natural satellite visible at night."
+  },
+  {
+    "id":41,"title":"Étoile","title_ar":"نجمة","title_en":"Star","src":"assets/puzzles/nature/etoile.png",
+    "description_fr":"Une étoile est un corps céleste lumineux dans l'espace.",
+    "description_ar":"النجمة هي جسم سماوي مضيء في الفضاء.",
+    "description_en":"A star is a luminous celestial body in space."
+  },
+  {
+    "id":42,"title":"Arc-en-ciel","title_ar":"قوس قزح","title_en":"Rainbow","src":"assets/puzzles/nature/arc_en_ciel.png",
+    "description_fr":"Un arc-en-ciel est un phénomène optique formé par la lumière et l'eau.",
+    "description_ar":"قوس قزح هو ظاهرة بصرية تتكون من الضوء والماء.",
+    "description_en":"A rainbow is an optical phenomenon formed by light and water."
+  },
+  {
+    "id":43,"title":"Aurore boréale","title_ar":"شفق قطبي","title_en":"Northern Lights","src":"assets/puzzles/nature/aurore_boreale.png",
+    "description_fr":"Une aurore boréale est une lumière colorée dans le ciel des régions polaires.",
+    "description_ar":"الشفق القطبي هو ضوء ملون يظهر في سماء المناطق القطبية.",
+    "description_en":"The northern lights are colorful lights appearing in polar skies."
+  },
+  {
+    "id":44,"title":"Pluie","title_ar":"مطر","title_en":"Rain","src":"assets/puzzles/nature/pluie.png",
+    "description_fr":"La pluie est de l'eau qui tombe du ciel en gouttes.",
+    "description_ar":"المطر هو ماء يتساقط من السماء على شكل قطرات.",
+    "description_en":"Rain is water that falls from the sky in drops."
+  },
+  {
+    "id":45,"title":"Neige","title_ar":"ثلج","title_en":"Snow","src":"assets/puzzles/nature/neige.png",
+    "description_fr":"La neige est de l'eau gelée qui tombe en flocons.",
+    "description_ar":"الثلج هو ماء متجمد يتساقط على شكل رقاقات.",
+    "description_en":"Snow is frozen water that falls in flakes."
+  },
+  {
+    "id":46,"title":"Orage","title_ar":"عاصفة","title_en":"Thunderstorm","src":"assets/puzzles/nature/orage.png",
+    "description_fr":"Un orage est un phénomène atmosphérique avec pluie, vent et éclairs.",
+    "description_ar":"العاصفة هي ظاهرة جوية مصحوبة بالمطر والرياح والبرق.",
+    "description_en":"A thunderstorm is a weather phenomenon with rain, wind, and lightning."
+  },
+  {
+    "id":47,"title":"Brouillard","title_ar":"ضباب","title_en":"Fog","src":"assets/puzzles/nature/brouillard.png",
+    "description_fr":"Le brouillard est une suspension de fines gouttelettes d'eau réduisant la visibilité.",
+    "description_ar":"الضباب هو تعليق قطرات ماء دقيقة يقلل من الرؤية.",
+    "description_en":"Fog is a suspension of tiny water droplets reducing visibility."
+  },
+  {
+    "id":48,"title":"Vent","title_ar":"ريح","title_en":"Wind","src":"assets/puzzles/nature/vent.png",
+    "description_fr":"Le vent est le mouvement de l'air d'une zone vers une autre.",
+    "description_ar":"الريح هي حركة الهواء من منطقة إلى أخرى.",
+    "description_en":"Wind is the movement of air from one area to another."
+  },
+  {
+    "id":49,"title":"Grêle","title_ar":"بَرَد","title_en":"Hail","src":"assets/puzzles/nature/grele.png",
+    "description_fr":"La grêle est constituée de petites boules de glace tombant du ciel.",
+    "description_ar":"البَرَد عبارة عن كرات صغيرة من الجليد تتساقط من السماء.",
+    "description_en":"Hail consists of small balls of ice falling from the sky."
+  },
+  {
+    "id":50,"title":"Foudre","title_ar":"صاعقة","title_en":"Lightning","src":"assets/puzzles/nature/foudre.png",
+    "description_fr":"La foudre est une décharge électrique dans l'atmosphère.",
+    "description_ar":"الصاعقة هي تفريغ كهربائي في الغلاف الجوي.",
+    "description_en":"Lightning is an electric discharge in the atmosphere."
+  },
+  {
+    "id":51,"title":"Tornade","title_ar":"إعصار","title_en":"Tornado","src":"assets/puzzles/nature/tornade.png",
+    "description_fr":"Une tornade est une colonne d'air en rotation rapide, destructrice.",
+    "description_ar":"الإعصار هو عمود هواء دوار سريع ومدمر.",
+    "description_en":"A tornado is a rapidly rotating column of air, destructive."
+  },
+  {
+    "id":52,"title":"Tempête","title_ar":"عاصفة بحرية","title_en":"Storm","src":"assets/puzzles/nature/tempete.png",
+    "description_fr":"Une tempête est un phénomène météorologique violent avec vent et pluie.",
+    "description_ar":"العاصفة البحرية هي ظاهرة جوية عنيفة مع الرياح والمطر.",
+    "description_en":"A storm is a violent weather phenomenon with wind and rain."
+  },
+  {
+    "id":53,"title":"Roseau","title_ar":"قصب","title_en":"Reed","src":"assets/puzzles/nature/roseau.png",
+    "description_fr":"Le roseau est une plante aquatique aux tiges flexibles.",
+    "description_ar":"القصب نبات مائي ذو سيقان مرنة.",
+    "description_en":"Reed is an aquatic plant with flexible stems."
+  },
+  {
+    "id":54,"title":"Liane","title_ar":"لينا","title_en":"Liana","src":"assets/puzzles/nature/liane.png",
+    "description_fr":"Une liane est une plante grimpante tropicale qui s'accroche aux arbres.",
+    "description_ar":"اللينا نبات متسلق استوائي يتسلق الأشجار.",
+    "description_en":"A liana is a tropical climbing plant that attaches to trees."
+  },
+  {
+    "id":55,"title":"Mousse","title_ar":"طحلب أرضي","title_en":"Moss","src":"assets/puzzles/nature/mousse.png",
+    "description_fr":"La mousse est une petite plante verte qui pousse sur les pierres ou le sol humide.",
+    "description_ar":"الطحلب الأرضي نبات صغير أخضر ينمو على الصخور أو الأرض الرطبة.",
+    "description_en":"Moss is a small green plant that grows on stones or wet soil."
+  },
+  {
+    "id":56,"title":"Champignon sauvage","title_ar":"فطر بري","title_en":"Wild Mushroom","src":"assets/puzzles/nature/champignon.png",
+    "description_fr":"Un champignon sauvage pousse naturellement dans la forêt ou les prairies.",
+    "description_ar":"الفطر البري ينمو طبيعيًا في الغابة أو المروج.",
+    "description_en":"A wild mushroom grows naturally in forests or meadows."
+  },
+  {
+    "id":57,"title":"Marais","title_ar":"مستنقع","title_en":"Marsh","src":"assets/puzzles/nature/marais.png",
+    "description_fr":"Un marais est un terrain humide avec végétation aquatique.",
+    "description_ar":"المستنقع أرض رطبة بها نباتات مائية.",
+    "description_en":"A marsh is a wetland area with aquatic vegetation."
+  },
+  {
+    "id":58,"title":"Tourbière","title_ar":"مستنقع تورب","title_en":"Peat Bog","src":"assets/puzzles/nature/tourbiere.png",
+    "description_fr":"Une tourbière est une zone humide riche en matière organique accumulée.",
+    "description_ar":"المستنقع التوربي منطقة رطبة غنية بالمادة العضوية المتراكمة.",
+    "description_en":"A peat bog is a wet area rich in accumulated organic matter."
+  },
+  {
+    "id":59,"title":"Falaises","title_ar":"منحدرات","title_en":"Cliffs","src":"assets/puzzles/nature/falaises.png",
+    "description_fr":"Les falaises sont des parois rocheuses abruptes souvent au bord de la mer.",
+    "description_ar":"المنحدرات هي جدران صخرية شديدة الانحدار غالبًا على حافة البحر.",
+    "description_en":"Cliffs are steep rock faces often at the edge of the sea."
+  },
+  {
+    "id":60,"title":"Geyser","title_ar":"نافورة حارة","title_en":"Geyser","src":"assets/puzzles/nature/geyser.png",
+    "description_fr":"Un geyser est une source d'eau chaude projetant de la vapeur et de l'eau.",
+    "description_ar":"النافورة الحارة هي مصدر ماء ساخن يقذف البخار والماء.",
+    "description_en":"A geyser is a hot spring that shoots out steam and water."
+  },
+  {
+    "id":61,"title":"Vallée","title_ar":"وادي","title_en":"Valley","src":"assets/puzzles/nature/vallee.png",
+    "description_fr":"Une vallée est une dépression entre des montagnes ou des collines.",
+    "description_ar":"الوادي هو منخفض بين الجبال أو التلال.",
+    "description_en":"A valley is a low area between mountains or hills."
+  },
+  {
+    "id":62,"title":"Plateau","title_ar":"هضبة","title_en":"Plateau","src":"assets/puzzles/nature/plateau.png",
+    "description_fr":"Un plateau est une étendue de terre élevée et plate.",
+    "description_ar":"الهضبة هي مساحة مرتفعة ومسطحة من الأرض.",
+    "description_en":"A plateau is a flat elevated area of land."
+  },
+  {
+    "id":63,"title":"Grotte de glace","title_ar":"كهف جليدي","title_en":"Ice Cave","src":"assets/puzzles/nature/grotte_glace.png",
+    "description_fr":"Une grotte de glace est une cavité naturelle formée dans la glace.",
+    "description_ar":"الكهف الجليدي هو تجويف طبيعي يتشكل في الجليد.",
+    "description_en":"An ice cave is a natural cavity formed in ice."
+  },
+  {
+    "id":64,"title":"Volcan éteint","title_ar":"بركان خامد","title_en":"Extinct Volcano","src":"assets/puzzles/nature/volcan_eteint.png",
+    "description_fr":"Un volcan éteint est un volcan qui n'a plus d'activité.",
+    "description_ar":"البركان الخامد هو بركان لم يعد نشطًا.",
+    "description_en":"An extinct volcano is a volcano that no longer erupts."
+  },
+  {
+    "id":65,"title":"Caverne","title_ar":"مغارة","title_en":"Cavern","src":"assets/puzzles/nature/caverne.png",
+    "description_fr":"Une caverne est une grande cavité naturelle dans la terre ou la roche.",
+    "description_ar":"المغارة هي تجويف طبيعي كبير في الأرض أو الصخر.",
+    "description_en":"A cavern is a large natural cavity in the earth or rock."
+  },
+  {
+    "id":66,"title":"Geyser","title_ar":"نافورة حارة","title_en":"Geyser","src":"assets/puzzles/nature/geyser.png",
+    "description_fr":"Un geyser est une source d'eau chaude projetant de l'eau et de la vapeur.",
+    "description_ar":"النافورة الحارة هي مصدر ماء ساخن يقذف الماء والبخار.",
+    "description_en":"A geyser is a hot spring that ejects water and steam."
+  },
+  {
+    "id":67,"title":"Chute d’eau","title_ar":"شلال ماء","title_en":"Waterfall","src":"assets/puzzles/nature/chute_eau.png",
+    "description_fr":"Une chute d’eau est une cascade où l’eau tombe verticalement.",
+    "description_ar":"شلال الماء هو مكان تتساقط فيه المياه عموديًا.",
+    "description_en":"A waterfall is a cascade where water falls vertically."
+  },
+  {
+    "id":68,"title":"Plante carnivore","title_ar":"نبات آكل للحوم","title_en":"Carnivorous Plant","src":"assets/puzzles/nature/plante_carnivore.png",
+    "description_fr":"Une plante carnivore capture et digère des insectes.",
+    "description_ar":"النبات الآكل للحوم يصطاد الحشرات ويهضمها.",
+    "description_en":"A carnivorous plant captures and digests insects."
+  },
+  {
+    "id":69,"title":"Lichen","title_ar":"طحلب صخري","title_en":"Lichen","src":"assets/puzzles/nature/lichen.png",
+    "description_fr":"Le lichen est une association symbiotique entre champignons et algues.",
+    "description_ar":"الطحلب الصخري هو اتحاد تكافلي بين الفطريات والطحالب.",
+    "description_en":"Lichen is a symbiotic association between fungi and algae."
+  },
+  {
+    "id":70,"title":"Falaise de roche","title_ar":"جرف صخري","title_en":"Rock Cliff","src":"assets/puzzles/nature/falaise_roche.png",
+    "description_fr":"Une falaise de roche est une paroi verticale ou escarpée en pierre.",
+    "description_ar":"الجرف الصخري هو جدار عمودي أو شديد الانحدار من الصخور.",
+    "description_en":"A rock cliff is a vertical or steep stone face."
+  },
+  {
+    "id":71,"title":"Sable mouvant","title_ar":"رمل متحرك","title_en":"Quicksand","src":"assets/puzzles/nature/sable_mouvant.png",
+    "description_fr":"Le sable mouvant est du sable saturé d'eau qui peut engloutir des objets.",
+    "description_ar":"الرمل المتحرك هو رمل مشبع بالماء يمكن أن يغمر الأشياء.",
+    "description_en":"Quicksand is water-saturated sand that can engulf objects."
+  },
+  {
+    "id":72,"title":"Glace","title_ar":"جليد","title_en":"Ice","src":"assets/puzzles/nature/glace.png",
+    "description_fr":"La glace est de l'eau solidifiée à basse température.",
+    "description_ar":"الجليد هو ماء متجمد عند درجات حرارة منخفضة.",
+    "description_en":"Ice is water frozen at low temperatures."
+  },
+  {
+    "id":73,"title":"Geyser de vapeur","title_ar":"نافورة بخارية","title_en":"Steam Geyser","src":"assets/puzzles/nature/geyser_vapeur.png",
+    "description_fr":"Un geyser de vapeur projette principalement de la vapeur plutôt que de l'eau.",
+    "description_ar":"النافورة البخارية تطلق البخار بشكل أساسي بدل الماء.",
+    "description_en":"A steam geyser ejects mainly steam rather than water."
+  },
+  {
+    "id":74,"title":"Torrent","title_ar":"سيل","title_en":"Torrent","src":"assets/puzzles/nature/torrent.png",
+    "description_fr":"Un torrent est un cours d'eau rapide et violent descendant la montagne.",
+    "description_ar":"سيل هو مجرى ماء سريع وعنيف ينحدر من الجبل.",
+    "description_en":"A torrent is a fast, violent stream descending a mountain."
+  },
+  {
+    "id":75,"title":"Crique","title_ar":"خليج صغير","title_en":"Cove","src":"assets/puzzles/nature/crique.png",
+    "description_fr":"Une crique est une petite baie protégée par des rochers.",
+    "description_ar":"الخليج الصغير هو خليج صغير محمي بالصخور.",
+    "description_en":"A cove is a small bay protected by rocks."
+  },
+  {
+    "id":76,"title":"Île","title_ar":"جزيرة","title_en":"Island","src":"assets/puzzles/nature/ile.png",
+    "description_fr":"Une île est une étendue de terre entourée d'eau.",
+    "description_ar":"الجزيرة هي مساحة أرض محاطة بالماء.",
+    "description_en":"An island is a land area surrounded by water."
+  },
+  {
+    "id":77,"title":"Atoll","title_ar":"حلقة مرجانية","title_en":"Atoll","src":"assets/puzzles/nature/atoll.png",
+    "description_fr":"Un atoll est un anneau de corail entourant un lagon.",
+    "description_ar":"الحلقة المرجانية هي حلقة من الشعاب المرجانية تحيط بالبحيرة.",
+    "description_en":"An atoll is a coral ring surrounding a lagoon."
+  },
+  {
+    "id":78,"title":"Dune","title_ar":"كثيب","title_en":"Dune","src":"assets/puzzles/nature/dune.png",
+    "description_fr":"Une dune est une colline de sable formée par le vent.",
+    "description_ar":"الكثيب هو تل من الرمال يتشكل بفعل الرياح.",
+    "description_en":"A dune is a hill of sand formed by the wind."
+  },
+  {
+    "id":79,"title":"Roche volcanique","title_ar":"صخر بركاني","title_en":"Volcanic Rock","src":"assets/puzzles/nature/roche_volcanique.png",
+    "description_fr":"La roche volcanique se forme à partir de la lave refroidie.",
+    "description_ar":"الصخر البركاني يتشكل من الحمم البركانية المبردة.",
+    "description_en":"Volcanic rock forms from cooled lava."
+  },
+  {
+    "id":80,"title":"Pierre précieuse","title_ar":"حجر كريم","title_en":"Gemstone","src":"assets/puzzles/nature/pierre_precieuse.png",
+    "description_fr":"Une pierre précieuse est un minéral rare utilisé en bijouterie.",
+    "description_ar":"الحجر الكريم هو معدن نادر يُستخدم في المجوهرات.",
+    "description_en":"A gemstone is a rare mineral used in jewelry."
+  },
+  {
+    "id":81,"title":"Cristal","title_ar":"بلورة","title_en":"Crystal","src":"assets/puzzles/nature/cristal.png",
+    "description_fr":"Le cristal est un solide transparent avec une structure régulière.",
+    "description_ar":"البلورة هي صلب شفاف ذو بنية منتظمة.",
+    "description_en":"Crystal is a transparent solid with a regular structure."
+  },
+  {
+    "id":82,"title":"Falaise de glace","title_ar":"جرف جليدي","title_en":"Ice Cliff","src":"assets/puzzles/nature/falaise_glace.png",
+    "description_fr":"Une falaise de glace est un mur vertical de glace, souvent en montagne ou en glacier.",
+    "description_ar":"الجرف الجليدي هو جدار عمودي من الجليد غالبًا في الجبال أو الأنهار الجليدية.",
+    "description_en":"An ice cliff is a vertical wall of ice, often in mountains or glaciers."
+  },
+  {
+    "id":83,"title":"Grotte marine","title_ar":"كهف بحري","title_en":"Sea Cave","src":"assets/puzzles/nature/grotte_marine.png",
+    "description_fr":"Une grotte marine est une cavité formée par l’érosion des vagues sur les falaises côtières.",
+    "description_ar":"الكهف البحري هو تجويف يتشكل بفعل تآكل الأمواج على المنحدرات الساحلية.",
+    "description_en":"A sea cave is a cavity formed by wave erosion on coastal cliffs."
+  },
+  {
+    "id":84,"title":"Cliff côtier","title_ar":"منحدر ساحلي","title_en":"Coastal Cliff","src":"assets/puzzles/nature/cliff_cotier.png",
+    "description_fr":"Un cliff côtier est une falaise le long de la côte, façonnée par l’océan.",
+    "description_ar":"المنحدر الساحلي هو جرف على طول الساحل تشكّل بفعل المحيط.",
+    "description_en":"A coastal cliff is a cliff along the shore shaped by the ocean."
+  },
+  {
+    "id":85,"title":"Vallée glaciaire","title_ar":"وادي جليدي","title_en":"Glacial Valley","src":"assets/puzzles/nature/vallee_glaciaire.png",
+    "description_fr":"Une vallée glaciaire est creusée par le mouvement des glaciers.",
+    "description_ar":"الوادي الجليدي ينحفر بفعل حركة الأنهار الجليدية.",
+    "description_en":"A glacial valley is carved by moving glaciers."
+  },
+  {
+    "id":86,"title":"Fjord","title_ar":"فيورد","title_en":"Fjord","src":"assets/puzzles/nature/fjord.png",
+    "description_fr":"Un fjord est une vallée glaciaire inondée par la mer.",
+    "description_ar":"الفيورد هو وادٍ جليدي غمره البحر.",
+    "description_en":"A fjord is a glacial valley flooded by the sea."
+  },
+  {
+    "id":87,"title":"Îlot rocheux","title_ar":"جزيرة صخرية","title_en":"Rocky Islet","src":"assets/puzzles/nature/ilot_rocheux.png",
+    "description_fr":"Un îlot rocheux est une petite île composée principalement de rochers.",
+    "description_ar":"الجزيرة الصخرية هي جزيرة صغيرة مكونة أساسًا من الصخور.",
+    "description_en":"A rocky islet is a small island made mostly of rocks."
+  },
+  {
+    "id":88,"title":"Geyser de boue","title_ar":"نافورة طينية","title_en":"Mud Geyser","src":"assets/puzzles/nature/geyser_boue.png",
+    "description_fr":"Un geyser de boue est une source qui projette de la boue et des gaz.",
+    "description_ar":"النافورة الطينية هي مصدر يقذف الطين والغازات.",
+    "description_en":"A mud geyser is a source that ejects mud and gases."
+  },
+  {
+    "id":89,"title":"Érosion","title_ar":"تعرية","title_en":"Erosion","src":"assets/puzzles/nature/erosion.png",
+    "description_fr":"L’érosion est le processus de détérioration des roches et du sol par l’eau, le vent ou la glace.",
+    "description_ar":"التعرية هي عملية تآكل الصخور والتربة بواسطة الماء أو الرياح أو الجليد.",
+    "description_en":"Erosion is the process of rock and soil wearing away by water, wind, or ice."
+  },
+  {
+    "id":90,"title":"Falaises côtières","title_ar":"منحدرات ساحلية","title_en":"Coastal Cliffs","src":"assets/puzzles/nature/falaises_cotieres.png",
+    "description_fr":"Les falaises côtières sont des parois abruptes formées par l’océan le long de la côte.",
+    "description_ar":"المنحدرات الساحلية هي جدران شديدة الانحدار تشكلت بفعل المحيط على طول الساحل.",
+    "description_en":"Coastal cliffs are steep walls formed by the ocean along the shore."
+  },
+  {
+    "id":91,"title":"Grotte souterraine","title_ar":"كهف تحت الأرض","title_en":"Underground Cave","src":"assets/puzzles/nature/grotte_souterraine.png",
+    "description_fr":"Une grotte souterraine est une cavité naturelle sous la surface terrestre.",
+    "description_ar":"الكهف تحت الأرض هو تجويف طبيعي تحت سطح الأرض.",
+    "description_en":"An underground cave is a natural cavity beneath the earth's surface."
+  },
+  {
+    "id":92,"title":"Soleil couchant","title_ar":"غروب الشمس","title_en":"Sunset","src":"assets/puzzles/nature/soleil_couchant.png",
+    "description_fr":"Le soleil couchant est le moment où le soleil disparaît à l’horizon le soir.",
+    "description_ar":"غروب الشمس هو الوقت الذي يختفي فيه الشمس عند الأفق مساءً.",
+    "description_en":"Sunset is the time when the sun disappears at the horizon in the evening."
+  },
+  {
+    "id":93,"title":"Soleil levant","title_ar":"شروق الشمس","title_en":"Sunrise","src":"assets/puzzles/nature/soleil_levant.png",
+    "description_fr":"Le soleil levant est le moment où le soleil apparaît à l’horizon le matin.",
+    "description_ar":"شروق الشمس هو الوقت الذي يظهر فيه الشمس عند الأفق صباحًا.",
+    "description_en":"Sunrise is the time when the sun appears at the horizon in the morning."
+  },
+  {
+    "id":94,"title":"Nuage orageux","title_ar":"سحابة عاصفة","title_en":"Storm Cloud","src":"assets/puzzles/nature/nuage_orageux.png",
+    "description_fr":"Un nuage orageux est un nuage dense apportant pluie, éclairs et tonnerre.",
+    "description_ar":"السحابة العاصفة هي سحابة كثيفة تجلب المطر والبرق والرعد.",
+    "description_en":"A storm cloud is a dense cloud bringing rain, lightning, and thunder."
+  },
+  {
+    "id":95,"title":"Orage électrique","title_ar":"عاصفة كهربائية","title_en":"Electrical Storm","src":"assets/puzzles/nature/orage_electrique.png",
+    "description_fr":"Un orage électrique est un orage avec des éclairs intenses.",
+    "description_ar":"العاصفة الكهربائية هي عاصفة مع برق شديد.",
+    "description_en":"An electrical storm is a storm with intense lightning."
+  },
+  {
+    "id":96,"title":"Vent fort","title_ar":"رياح شديدة","title_en":"Strong Wind","src":"assets/puzzles/nature/vent_fort.png",
+    "description_fr":"Le vent fort est un vent violent pouvant déplacer des objets.",
+    "description_ar":"الرياح الشديدة هي رياح قوية يمكنها تحريك الأشياء.",
+    "description_en":"Strong wind is a violent wind capable of moving objects."
+  },
+  {
+    "id":97,"title":"Brise","title_ar":"نسيم","title_en":"Breeze","src":"assets/puzzles/nature/brise.png",
+    "description_fr":"Une brise est un vent léger agréable.",
+    "description_ar":"النسيم هو ريح خفيفة لطيفة.",
+    "description_en":"A breeze is a gentle, pleasant wind."
+  },
+  {
+    "id":98,"title":"Cyclone","title_ar":"إعصار مداري","title_en":"Cyclone","src":"assets/puzzles/nature/cyclone.png",
+    "description_fr":"Un cyclone est une tempête tropicale avec vents très forts et pluies intenses.",
+    "description_ar":"الإعصار المداري هو عاصفة استوائية مع رياح قوية جدًا وأمطار غزيرة.",
+    "description_en":"A cyclone is a tropical storm with very strong winds and heavy rain."
+  },
+  {
+    "id":99,"title":"Tsunami","title_ar":"تسونامي","title_en":"Tsunami","src":"assets/puzzles/nature/tsunami.png",
+    "description_fr":"Un tsunami est une vague géante causée par un tremblement de terre ou une éruption sous-marine.",
+    "description_ar":"التسونامي هو موجة عملاقة تحدث بسبب زلزال أو ثوران تحت الماء.",
+    "description_en":"A tsunami is a giant wave caused by an earthquake or underwater eruption."
+  },
+  {
+    "id":100,"title":"Avalanche","title_ar":"انهيار جليدي","title_en":"Avalanche","src":"assets/puzzles/nature/avalanche.png",
+    "description_fr":"Une avalanche est une masse de neige dévalant une montagne rapidement.",
+    "description_ar":"الانهيار الجليدي هو كتلة من الثلج تنحدر بسرعة من الجبل.",
+    "description_en":"An avalanche is a mass of snow rapidly descending a mountain."
+  }, 
+  {
+    "id":101,"title":"Geyser de vapeur d’eau","title_ar":"نافورة بخار ماء","title_en":"Water Steam Geyser","src":"assets/puzzles/nature/geyser_vapeur_eau.png",
+    "description_fr":"Un geyser projetant principalement de la vapeur d'eau.",
+    "description_ar":"النافورة التي تطلق بشكل أساسي بخار الماء.",
+    "description_en":"A geyser that mainly ejects water vapor."
+  },
+  {
+    "id":102,"title":"Falaise de sable","title_ar":"جرف رملي","title_en":"Sand Cliff","src":"assets/puzzles/nature/falaise_sable.png",
+    "description_fr":"Une falaise formée de sable, souvent instable.",
+    "description_ar":"جرف مكون من الرمال، غالبًا غير مستقر.",
+    "description_en":"A cliff made of sand, often unstable."
+  },
+  {
+    "id":103,"title":"Lagune","title_ar":"بحيرة ساحلية","title_en":"Lagoon","src":"assets/puzzles/nature/lagune.png",
+    "description_fr":"Une lagune est une étendue d'eau peu profonde séparée de la mer par un cordon de sable ou de corail.",
+    "description_ar":"ال lagune هي مساحة مائية ضحلة تفصلها عن البحر شريط من الرمال أو المرجان.",
+    "description_en":"A lagoon is a shallow body of water separated from the sea by a sandbar or coral reef."
+  },
+  {
+    "id":104,"title":"Marée haute","title_ar":"مد عالي","title_en":"High Tide","src":"assets/puzzles/nature/maree_haute.png",
+    "description_fr":"Le moment où le niveau de la mer est le plus élevé.",
+    "description_ar":"الوقت الذي يكون فيه مستوى البحر في أعلى مستوياته.",
+    "description_en":"The time when the sea level is at its highest."
+  },
+  {
+    "id":105,"title":"Marée basse","title_ar":"مد منخفض","title_en":"Low Tide","src":"assets/puzzles/nature/maree_basse.png",
+    "description_fr":"Le moment où le niveau de la mer est le plus bas.",
+    "description_ar":"الوقت الذي يكون فيه مستوى البحر في أدنى مستوياته.",
+    "description_en":"The time when the sea level is at its lowest."
+  },
+  {
+    "id":106,"title":"Vapeur","title_ar":"بخار","title_en":"Steam","src":"assets/puzzles/nature/vapeur.png",
+    "description_fr":"De l'eau à l'état gazeux, souvent chaude.",
+    "description_ar":"الماء في حالة غازية، غالبًا ساخن.",
+    "description_en":"Water in a gaseous state, often hot."
+  },
+  {
+    "id":107,"title":"Plante aquatique sauvage","title_ar":"نبات مائي بري","title_en":"Wild Aquatic Plant","src":"assets/puzzles/nature/plante_aquatique.png",
+    "description_fr":"Plante poussant naturellement dans l'eau.",
+    "description_ar":"نبات ينمو طبيعيًا في الماء.",
+    "description_en":"A plant that naturally grows in water."
+  },
+  {
+    "id":108,"title":"Roseau sauvage","title_ar":"قصب بري","title_en":"Wild Reed","src":"assets/puzzles/nature/roseau.png",
+    "description_fr":"Une plante longue et fine qui pousse dans les zones humides.",
+    "description_ar":"نبات طويل ورقيق ينمو في المناطق الرطبة.",
+    "description_en":"A tall, thin plant that grows in wetlands."
+  },
+  {
+    "id":109,"title":"Mousse de rocher","title_ar":"طحلب صخري","title_en":"Rock Moss","src":"assets/puzzles/nature/mousse_rocher.png",
+    "description_fr":"Une mousse qui pousse sur les rochers et pierres.",
+    "description_ar":"طحلب ينمو على الصخور والحجارة.",
+    "description_en":"Moss that grows on rocks and stones."
+  },
+  {
+    "id":110,"title":"Liane sauvage","title_ar":"لينا بري","title_en":"Wild Vine","src":"assets/puzzles/nature/liane_sauvage.png",
+    "description_fr":"Plante grimpante sauvage trouvée en forêt.",
+    "description_ar":"نبات متسلق بري يوجد في الغابة.",
+    "description_en":"A wild climbing plant found in forests."
+  },
+  {
+    "id":111,"title":"Champignon de forêt","title_ar":"فطر الغابة","title_en":"Forest Mushroom","src":"assets/puzzles/nature/champignon_foret.png",
+    "description_fr":"Champignon qui pousse naturellement dans les forêts.",
+    "description_ar":"فطر ينمو طبيعيًا في الغابات.",
+    "description_en":"A mushroom that naturally grows in forests."
+  },
+  {
+    "id":112,"title":"Stalactite","title_ar":"قطرة جيرية","title_en":"Stalactite","src":"assets/puzzles/nature/stalactite.png",
+    "description_fr":"Formation calcaire suspendue au plafond des grottes.",
+    "description_ar":"تشكيل كلسي معلق من سقف الكهوف.",
+    "description_en":"A limestone formation hanging from the ceiling of caves."
+  },
+  {
+    "id":113,"title":"Stalagmite","title_ar":"نبتة جيرية","title_en":"Stalagmite","src":"assets/puzzles/nature/stalagmite.png",
+    "description_fr":"Formation calcaire qui pousse du sol vers le plafond dans les grottes.",
+    "description_ar":"تشكيل كلسي ينمو من الأرض نحو سقف الكهوف.",
+    "description_en":"A limestone formation rising from the floor toward the ceiling in caves."
+  },
+  {
+    "id":114,"title":"Granit","title_ar":"جرانيت","title_en":"Granite","src":"assets/puzzles/nature/granit.png",
+    "description_fr":"Roche ignée dure et résistante, souvent utilisée en construction.",
+    "description_ar":"صخر ناري صلب وقوي، غالبًا يستخدم في البناء.",
+    "description_en":"A hard, durable igneous rock often used in construction."
+  },
+  {
+    "id":115,"title":"Calcaire","title_ar":"حجر جيري","title_en":"Limestone","src":"assets/puzzles/nature/calcaire.png",
+    "description_fr":"Roche sédimentaire composée principalement de carbonate de calcium.",
+    "description_ar":"صخر رسوبي يتكون أساسًا من كربونات الكالسيوم.",
+    "description_en":"A sedimentary rock mainly composed of calcium carbonate."
+  },
+  {
+    "id":116,"title":"Marbre","title_ar":"رخام","title_en":"Marble","src":"assets/puzzles/nature/marbre.png",
+    "description_fr":"Roche métamorphique lisse et colorée utilisée en sculpture et construction.",
+    "description_ar":"صخر متحول ناعم وملون يستخدم في النحت والبناء.",
+    "description_en":"A smooth, colored metamorphic rock used in sculpture and construction."
+  },
+  {
+    "id":117,"title":"Toundra","title_ar":"التندرا","title_en":"Tundra","src":"assets/puzzles/nature/toundra.png",
+    "description_fr":"Région froide avec sol gelé et végétation basse.",
+    "description_ar":"منطقة باردة بتربة مجمدة ونباتات منخفضة.",
+    "description_en":"A cold region with frozen soil and low vegetation."
+  },
+  {
+    "id":118,"title":"Taïga","title_ar":"تايغا","title_en":"Taiga","src":"assets/puzzles/nature/taiga.png",
+    "description_fr":"Forêt de conifères située dans les régions froides.",
+    "description_ar":"غابة من أشجار مخروطية في المناطق الباردة.",
+    "description_en":"A coniferous forest in cold regions."
+  },
+  {
+    "id":119,"title":"Savane","title_ar":"سافانا","title_en":"Savannah","src":"assets/puzzles/nature/savane.png",
+    "description_fr":"Vaste plaine herbeuse avec quelques arbres, typique des régions tropicales.",
+    "description_ar":"سهول عشبية واسعة مع بعض الأشجار، نموذجية للمناطق الاستوائية.",
+    "description_en":"A large grassy plain with scattered trees, typical of tropical regions."
+  },
+  {
+    "id":120,"title":"Steppe","title_ar":"سهوب","title_en":"Steppe","src":"assets/puzzles/nature/steppe.png",
+    "description_fr":"Vaste plaine semi-aride avec peu d’arbres.",
+    "description_ar":"سهل واسع شبه جاف مع عدد قليل من الأشجار.",
+    "description_en":"A vast semi-arid plain with few trees."
+  },
+  {
+    "id":121,"title":"Marais salant","title_ar":"مستنقع مالح","title_en":"Salt Marsh","src":"assets/puzzles/nature/marais_salent.png",
+    "description_fr":"Zone humide où l’eau salée s’évapore pour former du sel.",
+    "description_ar":"منطقة رطبة تتبخر فيها المياه المالحة لتشكل الملح.",
+    "description_en":"A wetland where salty water evaporates to form salt."
+  },
+  {
+    "id":122,"title":"Lagune salée","title_ar":"بحيرة مالحة","title_en":"Salt Lagoon","src":"assets/puzzles/nature/lagune_salee.png",
+    "description_fr":"Plan d’eau fermé contenant une forte concentration de sel.",
+    "description_ar":"مسطح مائي مغلق يحتوي على تركيز عالي من الملح.",
+    "description_en":"A closed body of water with a high salt concentration."
+  },
+  {
+    "id":123,"title":"Rivière souterraine","title_ar":"نهر تحت الأرض","title_en":"Underground River","src":"assets/puzzles/nature/riviere_souterraine.png",
+    "description_fr":"Rivière qui coule sous la surface de la terre.",
+    "description_ar":"نهر يتدفق تحت سطح الأرض.",
+    "description_en":"A river that flows beneath the earth's surface."
+  },
+  {
+    "id":124,"title":"Grotte de glace","title_ar":"كهف جليدي","title_en":"Ice Cave","src":"assets/puzzles/nature/grotte_glace2.png",
+    "description_fr":"Une cavité naturelle formée dans la glace.",
+    "description_ar":"تجويف طبيعي يتشكل في الجليد.",
+    "description_en":"A natural cavity formed in ice."
+  },
+  {
+    "id":125,"title":"Geyser de boue","title_ar":"نافورة طينية","title_en":"Mud Geyser","src":"assets/puzzles/nature/geyser_boue2.png",
+    "description_fr":"Geyser qui projette de la boue au lieu d’eau.",
+    "description_ar":"نافورة تطلق الطين بدل الماء.",
+    "description_en":"A geyser that ejects mud instead of water."
+  },
+  {
+    "id":126,"title":"Falaise de roche","title_ar":"جرف صخري","title_en":"Rock Cliff","src":"assets/puzzles/nature/falaise_roche2.png",
+    "description_fr":"Paroi rocheuse verticale ou abrupte.",
+    "description_ar":"جدار صخري عمودي أو شديد الانحدار.",
+    "description_en":"A vertical or steep rock wall."
+  },
+  {
+    "id":127,"title":"Canyon profond","title_ar":"وادي عميق","title_en":"Deep Canyon","src":"assets/puzzles/nature/canyon_profond.png",
+    "description_fr":"Vallée étroite et profonde creusée par une rivière.",
+    "description_ar":"وادي ضيق وعميق نحتته نهر.",
+    "description_en":"A narrow, deep valley carved by a river."
+  },
+  {
+    "id":128,"title":"Grotte marine","title_ar":"كهف بحري","title_en":"Sea Cave","src":"assets/puzzles/nature/grotte_marine2.png",
+    "description_fr":"Cavité creusée par l’érosion marine le long des côtes.",
+    "description_ar":"تجويف نحتته التعرية البحرية على طول الساحل.",
+    "description_en":"A cavity eroded by the sea along the coast."
+  },
+  {
+    "id":129,"title":"Cliff côtier","title_ar":"منحدر ساحلي","title_en":"Coastal Cliff","src":"assets/puzzles/nature/cliff_cotier2.png",
+    "description_fr":"Falaise le long de la côte, façonnée par l’océan.",
+    "description_ar":"جرف على طول الساحل تشكّل بفعل المحيط.",
+    "description_en":"A cliff along the shore shaped by the ocean."
+  },
+  {
+    "id":130,"title":"Vallée glaciaire","title_ar":"وادي جليدي","title_en":"Glacial Valley","src":"assets/puzzles/nature/vallee_glaciaire2.png",
+    "description_fr":"Une vallée glaciaire est creusée par le mouvement des glaciers.",
+    "description_ar":"الوادي الجليدي ينحفر بفعل حركة الأنهار الجليدية.",
+    "description_en":"A glacial valley is carved by moving glaciers."
+  },
+  {
+    "id":131,"title":"Fjord profond","title_ar":"فيورد عميق","title_en":"Deep Fjord","src":"assets/puzzles/nature/fjord2.png",
+    "description_fr":"Un fjord très profond formé par un glacier.",
+    "description_ar":"فيورد عميق تشكّل بواسطة نهر جليدي.",
+    "description_en":"A very deep fjord formed by a glacier."
+  },
+  {
+    "id":132,"title":"Îlot rocheux","title_ar":"جزيرة صخرية","title_en":"Rocky Islet","src":"assets/puzzles/nature/ilot_rocheux2.png",
+    "description_fr":"Petit îlot composé principalement de rochers.",
+    "description_ar":"جزيرة صغيرة مكونة أساسًا من الصخور.",
+    "description_en":"A small islet mostly made of rocks."
+  },
+  {
+    "id":133,"title":"Érosion côtière","title_ar":"تعرية ساحلية","title_en":"Coastal Erosion","src":"assets/puzzles/nature/erosion_cotiere.png",
+    "description_fr":"Usure de la côte par l’action de la mer et du vent.",
+    "description_ar":"تآكل الساحل بفعل البحر والرياح.",
+    "description_en":"Wear of the coast by the action of sea and wind."
+  },
+  {
+    "id":134,"title":"Crique rocheuse","title_ar":"خليج صخري","title_en":"Rocky Cove","src":"assets/puzzles/nature/crique_rocheuse.png",
+    "description_fr":"Petit repli côtier avec des rochers.",
+    "description_ar":"خليج صغير على الساحل يحتوي على الصخور.",
+    "description_en":"A small coastal inlet with rocks."
+  },
+  {
+    "id":135,"title":"Caverne souterraine","title_ar":"مغارة تحت الأرض","title_en":"Underground Cavern","src":"assets/puzzles/nature/caverne_souterraine.png",
+    "description_fr":"Grande cavité naturelle sous terre.",
+    "description_ar":"تجويف طبيعي كبير تحت الأرض.",
+    "description_en":"A large natural cavity underground."
+  }, 
+  {
+    "id":136,"title":"Plante alpine","title_ar":"نبات جبلي","title_en":"Alpine Plant","src":"assets/puzzles/nature/plante_alpine.png",
+    "description_fr":"Plante adaptée aux régions de haute montagne.",
+    "description_ar":"نبات متكيف مع المناطق الجبلية العالية.",
+    "description_en":"Plant adapted to high mountain regions."
+  },
+  {
+    "id":137,"title":"Fougère rare","title_ar":"سرخس نادر","title_en":"Rare Fern","src":"assets/puzzles/nature/fougere_rare.png",
+    "description_fr":"Fougère peu commune trouvée dans des habitats spécifiques.",
+    "description_ar":"سرخس نادر يوجد في بيئات محددة.",
+    "description_en":"An uncommon fern found in specific habitats."
+  },
+  {
+    "id":138,"title":"Lichen","title_ar":"طحلب صخري","title_en":"Lichen","src":"assets/puzzles/nature/lichen2.png",
+    "description_fr":"Symbiose entre algue et champignon sur les rochers.",
+    "description_ar":"تعايش بين الطحلب والفطر على الصخور.",
+    "description_en":"Symbiosis between algae and fungus on rocks."
+  },
+  {
+    "id":139,"title":"Mousse forestière","title_ar":"طحلب الغابة","title_en":"Forest Moss","src":"assets/puzzles/nature/mousse_forestiere.png",
+    "description_fr":"Mousse qui recouvre le sol et les troncs dans les forêts humides.",
+    "description_ar":"طحلب يغطي الأرض والجذوع في الغابات الرطبة.",
+    "description_en":"Moss covering the ground and trunks in wet forests."
+  },
+  {
+    "id":140,"title":"Algues marines","title_ar":"طحالب بحرية","title_en":"Seaweed","src":"assets/puzzles/nature/algues_marines.png",
+    "description_fr":"Plantes aquatiques marines souvent comestibles.",
+    "description_ar":"نباتات مائية بحرية غالبًا صالحة للأكل.",
+    "description_en":"Marine aquatic plants, often edible."
+  },
+  {
+    "id":141,"title":"Roseau sauvage","title_ar":"قصب بري","title_en":"Wild Reed","src":"assets/puzzles/nature/roseau2.png",
+    "description_fr":"Plante longue et fine poussant près des étangs ou rivières.",
+    "description_ar":"نبات طويل ورفيع ينمو قرب البرك أو الأنهار.",
+    "description_en":"Tall, thin plant growing near ponds or rivers."
+  },
+  {
+    "id":142,"title":"Liane tropicale","title_ar":"لينا استوائية","title_en":"Tropical Vine","src":"assets/puzzles/nature/liane_tropicale.png",
+    "description_fr":"Plante grimpante typique des forêts tropicales.",
+    "description_ar":"نبات متسلق نموذجي للغابات الاستوائية.",
+    "description_en":"Climbing plant typical of tropical forests."
+  },
+  {
+    "id":143,"title":"Champs de fleurs sauvages","title_ar":"حقول أزهار برية","title_en":"Wildflower Fields","src":"assets/puzzles/nature/champs_fleurs_sauvages.png",
+    "description_fr":"Grande étendue de fleurs non cultivées.",
+    "description_ar":"مساحة واسعة من الزهور البرية غير المزروعة.",
+    "description_en":"Large area of uncultivated flowers."
+  },
+  {
+    "id":144,"title":"Prairie alpine","title_ar":"مرج جبلي","title_en":"Alpine Meadow","src":"assets/puzzles/nature/prairie_alpine.png",
+    "description_fr":"Prairie située en montagne, avec fleurs et herbes.",
+    "description_ar":"مرج يقع في الجبال يحتوي على الزهور والأعشاب.",
+    "description_en":"Meadow in the mountains with flowers and grasses."
+  },
+  {
+    "id":145,"title":"Brume matinale","title_ar":"ضباب الصباح","title_en":"Morning Mist","src":"assets/puzzles/nature/brume_matin.png",
+    "description_fr":"Nuage bas et léger visible le matin.",
+    "description_ar":"سحابة منخفضة وخفيفة تظهر في الصباح.",
+    "description_en":"Low, light cloud visible in the morning."
+  },
+  {
+    "id":146,"title":"Brouillard épais","title_ar":"ضباب كثيف","title_en":"Thick Fog","src":"assets/puzzles/nature/brouillard_epais.png",
+    "description_fr":"Condensation dense réduisant la visibilité.",
+    "description_ar":"تكاثف كثيف يقلل من الرؤية.",
+    "description_en":"Dense condensation reducing visibility."
+  },
+  {
+    "id":147,"title":"Vent violent","title_ar":"رياح عنيفة","title_en":"Strong Wind","src":"assets/puzzles/nature/vent_violent.png",
+    "description_fr":"Vent très rapide pouvant causer des dégâts.",
+    "description_ar":"ريح شديدة السرعة قد تسبب أضرار.",
+    "description_en":"Very fast wind that can cause damage."
+  },
+  {
+    "id":148,"title":"Tornade de poussière","title_ar":"إعصار غباري","title_en":"Dust Tornado","src":"assets/puzzles/nature/tornade_poussiere.png",
+    "description_fr":"Tourbillon de poussière se formant sur les terres sèches.",
+    "description_ar":"دوامة من الغبار تتشكل على الأراضي الجافة.",
+    "description_en":"Whirlwind of dust forming over dry lands."
+  },
+  {
+    "id":149,"title":"Cyclone tropical","title_ar":"إعصار مداري","title_en":"Tropical Cyclone","src":"assets/puzzles/nature/cyclone_tropical.png",
+    "description_fr":"Tempête tropicale intense avec vents et pluies fortes.",
+    "description_ar":"عاصفة استوائية قوية مع رياح وأمطار غزيرة.",
+    "description_en":"Intense tropical storm with strong winds and heavy rain."
+  },
+  {
+    "id":150,"title":"Avalanche de neige","title_ar":"انهيار ثلجي","title_en":"Snow Avalanche","src":"assets/puzzles/nature/avalanche_neige.png",
+    "description_fr":"Déferlement rapide de neige sur les pentes.",
+    "description_ar":"انهيار سريع للثلوج على المنحدرات.",
+    "description_en":"Rapid flow of snow down slopes."
+  },
+  {
+    "id":151,"title":"Glacier mouvant","title_ar":"نهر جليدي متحرك","title_en":"Moving Glacier","src":"assets/puzzles/nature/glacier_mouvant.png",
+    "description_fr":"Masse de glace se déplaçant lentement sur la terre.",
+    "description_ar":"كتلة جليدية تتحرك ببطء على الأرض.",
+    "description_en":"Mass of ice slowly moving over land."
+  },
+  {
+    "id":152,"title":"Ruisseau de montagne","title_ar":"جدول جبلي","title_en":"Mountain Stream","src":"assets/puzzles/nature/ruisseau_montagne.png",
+    "description_fr":"Petit cours d’eau descendant des montagnes.",
+    "description_ar":"مجري صغير ينحدر من الجبال.",
+    "description_en":"Small watercourse flowing down mountains."
+  },
+  {
+    "id":153,"title":"Cascade de montagne","title_ar":"شلال جبلي","title_en":"Mountain Waterfall","src":"assets/puzzles/nature/cascade_montagne.png",
+    "description_fr":"Chute d’eau dans un environnement montagneux.",
+    "description_ar":"سقوط مياه في بيئة جبلية.",
+    "description_en":"Waterfall in a mountain environment."
+  },
+  {
+    "id":154,"title":"Plage isolée","title_ar":"شاطئ معزول","title_en":"Isolated Beach","src":"assets/puzzles/nature/plage_iso.png",
+    "description_fr":"Plage éloignée peu fréquentée par les humains.",
+    "description_ar":"شاطئ بعيد قليل التردد من البشر.",
+    "description_en":"Remote beach rarely visited by humans."
+  },
+  {
+    "id":155,"title":"Île déserte","title_ar":"جزيرة مهجورة","title_en":"Deserted Island","src":"assets/puzzles/nature/ile_deserte.png",
+    "description_fr":"Île sans habitants humains.",
+    "description_ar":"جزيرة بدون سكان بشريين.",
+    "description_en":"Island without human inhabitants."
+  },
+  {
+    "id":156,"title":"Roche volcanique noire","title_ar":"صخر بركاني أسود","title_en":"Black Volcanic Rock","src":"assets/puzzles/nature/roche_volcanique_noire.png",
+    "description_fr":"Roche formée par le refroidissement de la lave noire.",
+    "description_ar":"صخر تشكّل من تبريد الحمم السوداء.",
+    "description_en":"Rock formed by cooling black lava."
+  },
+  {
+    "id":157,"title":"Roche volcanique rouge","title_ar":"صخر بركاني أحمر","title_en":"Red Volcanic Rock","src":"assets/puzzles/nature/roche_volcanique_rouge.png",
+    "description_fr":"Roche formée par le refroidissement de la lave rouge.",
+    "description_ar":"صخر تشكّل من تبريد الحمم الحمراء.",
+    "description_en":"Rock formed by cooling red lava."
+  },
+  {
+    "id":158,"title":"Caverne de cristal","title_ar":"كهف بلوري","title_en":"Crystal Cavern","src":"assets/puzzles/nature/caverne_cristal.png",
+    "description_fr":"Grotte avec formations cristallines brillantes.",
+    "description_ar":"كهف يحتوي على تكوينات بلورية لامعة.",
+    "description_en":"Cave with shiny crystalline formations."
+  },
+  {
+    "id":159,"title":"Dunes rouges","title_ar":"كثبان حمراء","title_en":"Red Dunes","src":"assets/puzzles/nature/dunes_rouges.png",
+    "description_fr":"Collines de sable rouge dans le désert.",
+    "description_ar":"تلّات رملية حمراء في الصحراء.",
+    "description_en":"Red sand hills in the desert."
+  },
+  {
+    "id":160,"title":"Dunes jaunes","title_ar":"كثبان صفراء","title_en":"Yellow Dunes","src":"assets/puzzles/nature/dunes_jaunes.png",
+    "description_fr":"Collines de sable jaune dans le désert.",
+    "description_ar":"تلّات رملية صفراء في الصحراء.",
+    "description_en":"Yellow sand hills in the desert."
+  },
+  {
+    "id":161,"title":"Nuage cumulus","title_ar":"سحابة كومولوس","title_en":"Cumulus Cloud","src":"assets/puzzles/nature/nuage_cumulus.png",
+    "description_fr":"Nuage blanc et gonflé souvent associé au beau temps.",
+    "description_ar":"سحابة بيضاء ومنتفخة غالبًا مرتبطة بالطقس الجيد.",
+    "description_en":"White, puffy cloud often associated with fair weather."
+  },
+  {
+    "id":162,"title":"Nuage stratus","title_ar":"سحابة ستراتوس","title_en":"Stratus Cloud","src":"assets/puzzles/nature/nuage_stratus.png",
+    "description_fr":"Nuage bas et étendu formant un voile gris dans le ciel.",
+    "description_ar":"سحابة منخفضة وواسعة تشكّل غطاءً رماديًا في السماء.",
+    "description_en":"Low, wide cloud forming a gray veil in the sky."
+  },
+  {
+    "id":163,"title":"Nuage cirrus","title_ar":"سحابة سيروس","title_en":"Cirrus Cloud","src":"assets/puzzles/nature/nuage_cirrus.png",
+    "description_fr":"Nuage fin et effilé, souvent en haute altitude.",
+    "description_ar":"سحابة رقيقة ومدببة غالبًا في ارتفاعات عالية.",
+    "description_en":"Thin, wispy cloud, often at high altitude."
+  },
+  {
+    "id":164,"title":"Orage électrique","title_ar":"عاصفة كهربائية","title_en":"Electric Storm","src":"assets/puzzles/nature/orage_electrique.png",
+    "description_fr":"Orage avec éclairs et tonnerre.",
+    "description_ar":"عاصفة مع برق ورعد.",
+    "description_en":"Storm with lightning and thunder."
+  },
+  {
+    "id":165,"title":"Foudre en ciel","title_ar":"صاعقة في السماء","title_en":"Lightning Strike","src":"assets/puzzles/nature/foudre_ciel.png",
+    "description_fr":"Éclair frappant dans le ciel ou vers le sol.",
+    "description_ar":"برق يضرب في السماء أو نحو الأرض.",
+    "description_en":"Lightning striking in the sky or towards the ground."
+  },
+  {
+    "id":166,"title":"Cyclone","title_ar":"إعصار","title_en":"Cyclone","src":"assets/puzzles/nature/cyclone.png",
+    "description_fr":"Tempête très puissante avec vents tournants.",
+    "description_ar":"عاصفة قوية جدًا مع رياح دوّارة.",
+    "description_en":"Very powerful storm with rotating winds."
+  },
+  {
+    "id":167,"title":"Typhon","title_ar":"تايفون","title_en":"Typhoon","src":"assets/puzzles/nature/typhon.png",
+    "description_fr":"Cyclone tropical se produisant dans l’ouest du Pacifique.",
+    "description_ar":"إعصار استوائي يحدث في غرب المحيط الهادئ.",
+    "description_en":"Tropical cyclone occurring in the western Pacific."
+  },
+  {
+    "id":168,"title":"Tsunami","title_ar":"تسونامي","title_en":"Tsunami","src":"assets/puzzles/nature/tsunami.png",
+    "description_fr":"Vague géante causée par un séisme sous-marin.",
+    "description_ar":"موجة عملاقة ناتجة عن زلزال تحت البحر.",
+    "description_en":"Giant wave caused by an undersea earthquake."
+  },
+  {
+    "id":169,"title":"Avalanche de roche","title_ar":"انهيار صخري","title_en":"Rock Avalanche","src":"assets/puzzles/nature/avalanche_roche.png",
+    "description_fr":"Chute rapide de rochers sur une pente.",
+    "description_ar":"انهيار سريع للصخور على المنحدر.",
+    "description_en":"Rapid fall of rocks down a slope."
+  },
+  {
+    "id":170,"title":"Geyser","title_ar":"نافورة مياه ساخنة","title_en":"Geyser","src":"assets/puzzles/nature/geyser.png",
+    "description_fr":"Source d’eau chaude jaillissant du sol à intervalles réguliers.",
+    "description_ar":"ينبوع ماء ساخن ينفجر من الأرض على فترات منتظمة.",
+    "description_en":"Hot water spring that erupts from the ground at regular intervals."
+  },
+  {
+    "id":171,"title":"Sources thermales","title_ar":"ينابيع حارة","title_en":"Hot Springs","src":"assets/puzzles/nature/sources_thermales.png",
+    "description_fr":"Eaux naturellement chaudes provenant de la terre.",
+    "description_ar":"مياه دافئة طبيعية تنبع من الأرض.",
+    "description_en":"Naturally hot water emerging from the earth."
+  },
+  {
+    "id":172,"title":"Lagune","title_ar":"بحيرة صغيرة","title_en":"Lagoon","src":"assets/puzzles/nature/lagune.png",
+    "description_fr":"Petit plan d’eau séparé de la mer par une barrière.",
+    "description_ar":"مسطح مائي صغير مفصول عن البحر بحاجز.",
+    "description_en":"Small water body separated from the sea by a barrier."
+  },
+  {
+    "id":173,"title":"Marécage","title_ar":"مستنقع","title_en":"Swamp","src":"assets/puzzles/nature/marecage.png",
+    "description_fr":"Terrain humide couvert de végétation aquatique.",
+    "description_ar":"أرض رطبة مغطاة بالنباتات المائية.",
+    "description_en":"Wetland covered with aquatic vegetation."
+  },
+  {
+    "id":174,"title":"Tourbière","title_ar":"مستنقع نباتي","title_en":"Peat Bog","src":"assets/puzzles/nature/tourbiere.png",
+    "description_fr":"Marécage avec accumulation de tourbe végétale.",
+    "description_ar":"مستنقع يحتوي على تراكم للطين النباتي.",
+    "description_en":"Swamp with accumulation of plant peat."
+  },
+  {
+    "id":175,"title":"Plateau rocheux","title_ar":"هضبة صخرية","title_en":"Rocky Plateau","src":"assets/puzzles/nature/plateau_rocheux.png",
+    "description_fr":"Surface plane surélevée composée principalement de roches.",
+    "description_ar":"سطح مستو مرتفع يتكون أساسًا من الصخور.",
+    "description_en":"Elevated flat surface mainly composed of rocks."
+  },
+  {
+    "id":176,"title":"Falaise","title_ar":"جرف","title_en":"Cliff","src":"assets/puzzles/nature/falaise.png",
+    "description_fr":"Paroi rocheuse abrupte souvent au bord de la mer.",
+    "description_ar":"جدار صخري حاد غالبًا على شاطئ البحر.",
+    "description_en":"Steep rock face often at the seaside."
+  },
+  {
+    "id":177,"title":"Geyser de glace","title_ar":"نافورة جليدية","title_en":"Ice Geyser","src":"assets/puzzles/nature/geyser_glace.png",
+    "description_fr":"Geyser dont l’eau jaillit et gèle rapidement.",
+    "description_ar":"ينبوع مياه يتجمد بسرعة بعد اندفاعه.",
+    "description_en":"Geyser whose water erupts and freezes quickly."
+  },
+  {
+    "id":178,"title":"Cratère volcanique","title_ar":"فوهة بركان","title_en":"Volcanic Crater","src":"assets/puzzles/nature/cratere_volcanique.png",
+    "description_fr":"Dépression formée par l’activité volcanique.",
+    "description_ar":"حفرة تشكلت بفعل النشاط البركاني.",
+    "description_en":"Depression formed by volcanic activity."
+  },
+  {
+    "id":179,"title":"Lac de montagne","title_ar":"بحيرة جبلية","title_en":"Mountain Lake","src":"assets/puzzles/nature/lac_montagne.png",
+    "description_fr":"Plan d’eau situé en altitude dans les montagnes.",
+    "description_ar":"مسطح مائي يقع على ارتفاع في الجبال.",
+    "description_en":"Water body located at high altitude in mountains."
+  },
+  {
+    "id":180,"title":"Fleuve","title_ar":"نهر كبير","title_en":"River","src":"assets/puzzles/nature/fleuve.png",
+    "description_fr":"Cours d’eau important se jetant dans la mer ou l’océan.",
+    "description_ar":"مجري مائي كبير يصب في البحر أو المحيط.",
+    "description_en":"Large watercourse flowing into the sea or ocean."
+  },
+  {
+    "id":181,"title":"Delta","title_ar":"دلتا","title_en":"Delta","src":"assets/puzzles/nature/delta.png",
+    "description_fr":"Embouchure d’un fleuve formant des bras et îlots.",
+    "description_ar":"مصب نهر يشكل فروع وجزر صغيرة.",
+    "description_en":"River mouth forming branches and small islands."
+  },
+  {
+    "id":182,"title":"Mangrove","title_ar":"مانغروف","title_en":"Mangrove","src":"assets/puzzles/nature/mangrove.png",
+    "description_fr":"Forêt tropicale en bord de mer avec racines immergées.",
+    "description_ar":"غابة استوائية ساحلية ذات جذور غارقة في الماء.",
+    "description_en":"Tropical coastal forest with submerged roots."
+  },
+  {
+    "id":183,"title":"Baie","title_ar":"خليج","title_en":"Bay","src":"assets/puzzles/nature/baie.png",
+    "description_fr":"Étendue d’eau partiellement entourée de terre.",
+    "description_ar":"مسطح مائي محاط جزئيًا بالأرض.",
+    "description_en":"Water body partially surrounded by land."
+  },
+  {
+    "id":184,"title":"Estuaire","title_ar":"مصب النهر","title_en":"Estuary","src":"assets/puzzles/nature/estuaire.png",
+    "description_fr":"Zone où un fleuve rencontre la mer.",
+    "description_ar":"منطقة يلتقي فيها النهر بالبحر.",
+    "description_en":"Area where a river meets the sea."
+  },
+  {
+    "id":185,"title":"Récif corallien","title_ar":"شعاب مرجانية","title_en":"Coral Reef","src":"assets/puzzles/nature/recif_corallien.png",
+    "description_fr":"Structure sous-marine formée par des coraux vivants.",
+    "description_ar":"هيكل بحري يتكون من الشعاب المرجانية الحية.",
+    "description_en":"Underwater structure formed by living corals."
+  },
+  {
+    "id":186,"title":"Grotte marine","title_ar":"كهف بحري","title_en":"Sea Cave","src":"assets/puzzles/nature/grotte_marine.png",
+    "description_fr":"Caverne formée par l’érosion de la mer.",
+    "description_ar":"كهف تشكّل بفعل تآكل البحر.",
+    "description_en":"Cave formed by sea erosion."
+  },
+  {
+    "id":187,"title":"Falaises côtières","title_ar":"منحدرات ساحلية","title_en":"Coastal Cliffs","src":"assets/puzzles/nature/falaises_cotieres.png",
+    "description_fr":"Falaises situées le long du littoral.",
+    "description_ar":"منحدرات تقع على طول الساحل.",
+    "description_en":"Cliffs located along the coastline."
+  },
+  {
+    "id":188,"title":"Île tropicale","title_ar":"جزيرة استوائية","title_en":"Tropical Island","src":"assets/puzzles/nature/ile_tropicale.png",
+    "description_fr":"Île située dans une zone tropicale avec végétation luxuriante.",
+    "description_ar":"جزيرة تقع في منطقة استوائية مع نباتات كثيفة.",
+    "description_en":"Island in a tropical zone with lush vegetation."
+  },
+  {
+    "id":189,"title":"Forêt tropicale","title_ar":"غابة استوائية","title_en":"Tropical Forest","src":"assets/puzzles/nature/foret_tropicale.png",
+    "description_fr":"Forêt dense située en zone tropicale humide.",
+    "description_ar":"غابة كثيفة تقع في المنطقة الاستوائية الرطبة.",
+    "description_en":"Dense forest located in humid tropical zone."
+  },
+  {
+    "id":190,"title":"Forêt tempérée","title_ar":"غابة معتدلة","title_en":"Temperate Forest","src":"assets/puzzles/nature/foret_temperee.png",
+    "description_fr":"Forêt située dans les régions tempérées avec saisons distinctes.",
+    "description_ar":"غابة تقع في المناطق المعتدلة مع فصول مميزة.",
+    "description_en":"Forest in temperate regions with distinct seasons."
+  },
+  {
+    "id":191,"title":"Forêt boréale","title_ar":"غابة شمالية","title_en":"Boreal Forest","src":"assets/puzzles/nature/foret_boreale.png",
+    "description_fr":"Forêt composée principalement de conifères dans les hautes latitudes.",
+    "description_ar":"غابة تتكون أساسًا من أشجار الصنوبر في المناطق الشمالية.",
+    "description_en":"Forest mainly of conifers in high latitude regions."
+  },
+  {
+    "id":192,"title":"Prairie tempérée","title_ar":"مرج معتدل","title_en":"Temperate Grassland","src":"assets/puzzles/nature/prairie_temperee.png",
+    "description_fr":"Étendue d’herbe située dans les régions tempérées.",
+    "description_ar":"مسطح عشبي يقع في المناطق المعتدلة.",
+    "description_en":"Grassland located in temperate regions."
+  },
+  {
+    "id":193,"title":"Champs de fleurs","title_ar":"حقول أزهار","title_en":"Flower Fields","src":"assets/puzzles/nature/champs_fleurs.png",
+    "description_fr":"Grandes étendues de fleurs colorées.",
+    "description_ar":"مساحات واسعة من الزهور الملونة.",
+    "description_en":"Large areas of colorful flowers."
+  },
+  {
+    "id":194,"title":"Savane africaine","title_ar":"سافانا أفريقية","title_en":"African Savanna","src":"assets/puzzles/nature/savane_africaine.png",
+    "description_fr":"Vaste prairie tropicale avec herbes et quelques arbres.",
+    "description_ar":"مرج استوائي واسع يحتوي على أعشاب وبعض الأشجار.",
+    "description_en":"Vast tropical grassland with grasses and scattered trees."
+  },
+  {
+    "id":195,"title":"Taïga sibérienne","title_ar":"تايغا سيبيرية","title_en":"Siberian Taiga","src":"assets/puzzles/nature/taiga_siberienne.png",
+    "description_fr":"Forêt de conifères située en Sibérie, au climat froid.",
+    "description_ar":"غابة من أشجار الصنوبر تقع في سيبيريا ذات مناخ بارد.",
+    "description_en":"Coniferous forest in Siberia with cold climate."
+  },
+  {
+    "id":196,"title":"Montagne enneigée","title_ar":"جبل مغطى بالثلوج","title_en":"Snowy Mountain","src":"assets/puzzles/nature/montagne_enneigee.png",
+    "description_fr":"Montagne recouverte de neige toute l’année.",
+    "description_ar":"جبل مغطى بالثلوج على مدار السنة.",
+    "description_en":"Mountain covered with snow all year round."
+  },
+  {
+    "id":197,"title":"Désert de sable","title_ar":"صحراء رملية","title_en":"Sandy Desert","src":"assets/puzzles/nature/desert_sable.png",
+    "description_fr":"Vaste étendue aride avec sable et peu de végétation.",
+    "description_ar":"مساحة واسعة جافة تحتوي على الرمال وقليل من النباتات.",
+    "description_en":"Vast arid area with sand and little vegetation."
+  },
+  {
+    "id":198,"title":"Dunes de sable","title_ar":"كثبان رملية","title_en":"Sand Dunes","src":"assets/puzzles/nature/dunes_sable.png",
+    "description_fr":"Collines de sable formées par le vent.",
+    "description_ar":"تلال من الرمال تتشكل بفعل الرياح.",
+    "description_en":"Sand hills formed by wind."
+  },
+  {
+    "id":199,"title":"Climat aride","title_ar":"مناخ جاف","title_en":"Arid Climate","src":"assets/puzzles/nature/climat_aride.png",
+    "description_fr":"Climat caractérisé par peu de précipitations et chaleur.",
+    "description_ar":"مناخ يتميز بقلة الأمطار والحرارة.",
+    "description_en":"Climate characterized by low rainfall and heat."
+  },
+  {
+    "id":200,"title":"Climat humide","title_ar":"مناخ رطب","title_en":"Humid Climate","src":"assets/puzzles/nature/climat_humide.png",
+    "description_fr":"Climat avec fortes précipitations et humidité élevée.",
+    "description_ar":"مناخ يحتوي على أمطار غزيرة ورطوبة عالية.",
+    "description_en":"Climate with heavy rainfall and high humidity."
+  }
+]

@@ -1,0 +1,592 @@
+[
+  {
+    "id":1,
+    "title":"Football",
+    "title_ar":"كرة القدم",
+    "title_en":"Football",
+    "src":"assets/puzzles/sports/football.png",
+    "description":"Le football est un sport collectif où deux équipes s'affrontent pour marquer des buts avec un ballon rond.",
+    "description_ar":"كرة القدم هي رياضة جماعية يتنافس فيها فريقان لتسجيل الأهداف باستخدام كرة مستديرة.",
+    "description_en":"Football is a team sport where two teams compete to score goals with a round ball."
+  },
+  {
+    "id":2,
+    "title":"Basketball",
+    "title_ar":"كرة السلة",
+    "title_en":"Basketball",
+    "src":"assets/puzzles/sports/basketball.png",
+    "description":"Le basketball se joue entre deux équipes qui essaient de lancer le ballon dans le panier adverse.",
+    "description_ar":"كرة السلة تُلعب بين فريقين يحاولان إدخال الكرة في سلة الفريق المنافس.",
+    "description_en":"Basketball is played between two teams trying to shoot the ball into the opponent's hoop."
+  },
+  {
+    "id":3,
+    "title":"Volleyball",
+    "title_ar":"كرة الطائرة",
+    "title_en":"Volleyball",
+    "src":"assets/puzzles/sports/volleyball.png",
+    "description":"Le volleyball est un sport où deux équipes s'affrontent en envoyant le ballon au-dessus du filet pour marquer des points.",
+    "description_ar":"كرة الطائرة هي رياضة يتنافس فيها فريقان لإرسال الكرة فوق الشبكة لتسجيل النقاط.",
+    "description_en":"Volleyball is a sport where two teams hit the ball over a net to score points."
+  },
+  {
+    "id":4,
+    "title":"Handball",
+    "title_ar":"كرة اليد",
+    "title_en":"Handball",
+    "src":"assets/puzzles/sports/handball.png",
+    "description":"Le handball se joue avec une balle que les joueurs doivent lancer dans le but adverse.",
+    "description_ar":"كرة اليد تُلعب بالكرة حيث يجب على اللاعبين رمي الكرة في هدف الفريق المنافس.",
+    "description_en":"Handball is played with a ball that players throw into the opponent's goal."
+  },
+  {
+    "id":5,
+    "title":"Rugby",
+    "title_ar":"الرجبي",
+    "title_en":"Rugby",
+    "src":"assets/puzzles/sports/rugby.png",
+    "description":"Le rugby est un sport de contact où deux équipes essaient de marquer des essais en portant ou en lançant le ballon.",
+    "description_ar":"الرجبي هي رياضة تلامسية حيث يحاول فريقان تسجيل النقاط عن طريق حمل أو رمي الكرة.",
+    "description_en":"Rugby is a contact sport where two teams try to score tries by carrying or passing the ball."
+  },
+  {
+    "id":6,
+    "title":"Cricket",
+    "title_ar":"كريكت",
+    "title_en":"Cricket",
+    "src":"assets/puzzles/sports/cricket.png",
+    "description":"Le cricket est un sport où une équipe frappe la balle et l'autre équipe essaie de l'arrêter et de marquer des points.",
+    "description_ar":"الكريكت هي رياضة حيث تضرب إحدى الفرق الكرة وتحاول الأخرى إيقافها وتسجيل النقاط.",
+    "description_en":"Cricket is a sport where one team bats and the other team tries to stop the ball and score points."
+  },
+  {
+    "id":7,
+    "title":"Baseball",
+    "title_ar":"البيسبول",
+    "title_en":"Baseball",
+    "src":"assets/puzzles/sports/baseball.png",
+    "description":"Le baseball est un sport où le batteur frappe la balle pour courir sur les bases et marquer des points.",
+    "description_ar":"البيسبول هي رياضة حيث يضرب اللاعب الكرة للجري حول القواعد وتسجيل النقاط.",
+    "description_en":"Baseball is a sport where the batter hits the ball and runs bases to score points."
+  },
+  {
+    "id":8,
+    "title":"Softball",
+    "title_ar":"سوفتبول",
+    "title_en":"Softball",
+    "src":"assets/puzzles/sports/softball.png",
+    "description":"Le softball est similaire au baseball mais se joue avec une balle plus grande et plus molle.",
+    "description_ar":"سوفتبول مشابه للبيسبول ولكنه يُلعب بكرة أكبر وأكثر نعومة.",
+    "description_en":"Softball is similar to baseball but played with a larger and softer ball."
+  },
+  {
+    "id":9,
+    "title":"Tennis",
+    "title_ar":"تنس",
+    "title_en":"Tennis",
+    "src":"assets/puzzles/sports/tennis.png",
+    "description":"Le tennis se joue avec une raquette pour frapper une balle au-dessus du filet et marquer des points.",
+    "description_ar":"التنس تُلعب بالمضرب لضرب الكرة فوق الشبكة وتسجيل النقاط.",
+    "description_en":"Tennis is played with a racket to hit the ball over a net and score points."
+  },
+  {
+    "id":10,
+    "title":"Badminton",
+    "title_ar":"بادمينتون",
+    "title_en":"Badminton",
+    "src":"assets/puzzles/sports/badminton.png",
+    "description":"Le badminton se joue avec une raquette et un volant, où les joueurs doivent envoyer le volant dans le camp adverse.",
+    "description_ar":"البادمينتون تُلعب بالمضرب والطائر حيث يجب على اللاعبين إرسال الطائر إلى ملعب الفريق المنافس.",
+    "description_en":"Badminton is played with a racket and shuttlecock, where players hit the shuttlecock into the opponent's court."
+  },
+  {
+    "id":11,
+    "title":"Squash",
+    "title_ar":"سكواش",
+    "title_en":"Squash",
+    "src":"assets/puzzles/sports/squash.png",
+    "description":"Le squash est un sport de raquette joué dans une petite salle où les joueurs frappent la balle contre le mur avant de la renvoyer.",
+    "description_ar":"السكواش هي رياضة مضرب تُلعب في غرفة صغيرة حيث يضرب اللاعبون الكرة على الجدار ويردونها.",
+    "description_en":"Squash is a racket sport played in a small court where players hit the ball against the wall and return it."
+  },
+  {
+    "id":12,
+    "title":"Golf",
+    "title_ar":"غولف",
+    "title_en":"Golf",
+    "src":"assets/puzzles/sports/golf.png",
+    "description":"Le golf consiste à frapper une balle avec un club pour la faire entrer dans un trou en un minimum de coups.",
+    "description_ar":"الغولف هي رياضة تهدف لضرب الكرة بالعصا وإدخالها في الحفرة بأقل عدد ممكن من الضربات.",
+    "description_en":"Golf involves hitting a ball with a club to get it into a hole in as few strokes as possible."
+  },
+  {
+    "id":13,
+    "title":"Boxe",
+    "title_ar":"ملاكمة",
+    "title_en":"Boxing",
+    "src":"assets/puzzles/sports/boxe.png",
+    "description":"La boxe est un sport de combat où deux adversaires s'affrontent avec des gants pour marquer des points ou provoquer un KO.",
+    "description_ar":"الملاكمة هي رياضة قتال حيث يتنافس خصمان باستخدام القفازات لتسجيل النقاط أو تحقيق الضربة القاضية.",
+    "description_en":"Boxing is a combat sport where two opponents fight using gloves to score points or achieve a knockout."
+  },
+  {
+    "id":14,
+    "title":"Judo",
+    "title_ar":"جودو",
+    "title_en":"Judo",
+    "src":"assets/puzzles/sports/judo.png",
+    "description":"Le judo est un art martial japonais où les pratiquants projettent ou immobilisent leur adversaire au sol.",
+    "description_ar":"الجودو هو فن قتالي ياباني حيث يقوم الممارسون بإسقاط أو تثبيت خصمهم على الأرض.",
+    "description_en":"Judo is a Japanese martial art where practitioners throw or immobilize their opponent on the ground."
+  },
+  {
+    "id":15,
+    "title":"Karate",
+    "title_ar":"كاراتيه",
+    "title_en":"Karate",
+    "src":"assets/puzzles/sports/karate.png",
+    "description":"Le karaté est un art martial japonais qui utilise des coups de poing, de pied et des blocages pour se défendre.",
+    "description_ar":"الكاراتيه هو فن قتالي ياباني يستخدم اللكمات والركلات والحواجز للدفاع عن النفس.",
+    "description_en":"Karate is a Japanese martial art using punches, kicks, and blocks for self-defense."
+  },
+  {
+    "id":16,
+    "title":"Taekwondo",
+    "title_ar":"تايكواندو",
+    "title_en":"Taekwondo",
+    "src":"assets/puzzles/sports/taekwondo.png",
+    "description":"Le taekwondo est un art martial coréen basé sur des coups de pied et des techniques de combat rapides.",
+    "description_ar":"التايكوندو هو فن قتالي كوري يعتمد على الركلات وتقنيات القتال السريعة.",
+    "description_en":"Taekwondo is a Korean martial art based on kicks and fast combat techniques."
+  },
+  {
+    "id":17,
+    "title":"Lutte",
+    "title_ar":"مصارعة",
+    "title_en":"Wrestling",
+    "src":"assets/puzzles/sports/lutte.png",
+    "description":"La lutte est un sport de combat où les adversaires essaient de mettre l'autre au sol pour marquer des points.",
+    "description_ar":"المصارعة هي رياضة قتال حيث يحاول الخصمان وضع الآخر على الأرض لتسجيل النقاط.",
+    "description_en":"Wrestling is a combat sport where opponents try to bring each other to the ground to score points."
+  },
+  {
+    "id":18,
+    "title":"Escrime",
+    "title_ar":"مبارزة",
+    "title_en":"Fencing",
+    "src":"assets/puzzles/sports/escrime.png",
+    "description":"L'escrime est un sport de combat avec des épées où les adversaires touchent le corps de l'autre pour marquer des points.",
+    "description_ar":"المبارزة هي رياضة قتالية باستخدام السيوف حيث يلمس الخصم جسم الآخر لتسجيل النقاط.",
+    "description_en":"Fencing is a combat sport with swords where opponents touch each other’s body to score points."
+  },
+  {
+    "id":19,
+    "title":"Gymnastique",
+    "title_ar":"جمباز",
+    "title_en":"Gymnastics",
+    "src":"assets/puzzles/sports/gymnastique.png",
+    "description":"La gymnastique est un sport qui combine force, souplesse et équilibre à travers différents exercices et figures.",
+    "description_ar":"الجمباز هو رياضة تجمع بين القوة والمرونة والتوازن من خلال تمارين وحركات مختلفة.",
+    "description_en":"Gymnastics is a sport combining strength, flexibility, and balance through various exercises and routines."
+  },
+  {
+    "id":20,
+    "title":"Natation",
+    "title_ar":"سباحة",
+    "title_en":"Swimming",
+    "src":"assets/puzzles/sports/natation.png",
+    "description":"La natation est un sport où les athlètes nagent dans l'eau pour parcourir une distance le plus rapidement possible.",
+    "description_ar":"السباحة هي رياضة حيث يسبح الرياضيون في الماء لتغطية مسافة بأسرع وقت ممكن.",
+    "description_en":"Swimming is a sport where athletes swim in water to cover a distance as fast as possible."
+  },
+  {
+    "id":21,
+    "title":"Plongée",
+    "title_ar":"غوص",
+    "title_en":"Diving",
+    "src":"assets/puzzles/sports/plongee.png",
+    "description":"La plongée est un sport aquatique où les plongeurs explorent les profondeurs sous-marines à l'aide de bouteilles d'air ou en apnée.",
+    "description_ar":"الغوص هو رياضة مائية حيث يستكشف الغواصون أعماق البحر باستخدام أسطوانات هواء أو الغطس الحر.",
+    "description_en":"Diving is an aquatic sport where divers explore underwater depths using air tanks or free diving."
+  },
+  {
+    "id":22,
+    "title":"Athlétisme",
+    "title_ar":"رياضة ألعاب القوى",
+    "title_en":"Athletics",
+    "src":"assets/puzzles/sports/athletisme.png",
+    "description":"L'athlétisme regroupe des disciplines comme la course, le saut et le lancer, testant la vitesse, la force et l'endurance.",
+    "description_ar":"رياضة ألعاب القوى تشمل مسابقات الجري والقفز والرمي لاختبار السرعة والقوة والتحمل.",
+    "description_en":"Athletics includes disciplines like running, jumping, and throwing, testing speed, strength, and endurance."
+  },
+  {
+    "id":23,
+    "title":"Cyclisme",
+    "title_ar":"ركوب الدراجات",
+    "title_en":"Cycling",
+    "src":"assets/puzzles/sports/cyclisme.png",
+    "description":"Le cyclisme est un sport où les participants parcourent des distances sur route, piste ou montagne à vélo.",
+    "description_ar":"ركوب الدراجات هي رياضة حيث يقطع المشاركون مسافات على الطرق أو المضمار أو الجبال بالدراجة.",
+    "description_en":"Cycling is a sport where participants travel distances on road, track, or mountain bike."
+  },
+  {
+    "id":24,
+    "title":"Triathlon",
+    "title_ar":"ترياتلون",
+    "title_en":"Triathlon",
+    "src":"assets/puzzles/sports/triathlon.png",
+    "description":"Le triathlon combine natation, cyclisme et course à pied, testant l'endurance et la polyvalence de l'athlète.",
+    "description_ar":"الترياتلون يجمع بين السباحة وركوب الدراجات والجري لاختبار قدرة التحمل وتنوع المهارات.",
+    "description_en":"Triathlon combines swimming, cycling, and running, testing the athlete's endurance and versatility."
+  },
+  {
+    "id":25,
+    "title":"Ski alpin",
+    "title_ar":"تزلج جبلي",
+    "title_en":"Alpine skiing",
+    "src":"assets/puzzles/sports/ski_alpin.png",
+    "description":"Le ski alpin consiste à descendre des pentes enneigées à grande vitesse tout en contrôlant ses virages.",
+    "description_ar":"التزلج الجبلي هو النزول على المنحدرات الثلجية بسرعة كبيرة مع التحكم في المنعطفات.",
+    "description_en":"Alpine skiing involves descending snowy slopes at high speed while controlling turns."
+  },
+  {
+    "id":26,
+    "title":"Ski de fond",
+    "title_ar":"تزلج كلاسيكي",
+    "title_en":"Cross-country skiing",
+    "src":"assets/puzzles/sports/ski_fond.png",
+    "description":"Le ski de fond est une discipline d'endurance où les skieurs parcourent des distances sur terrain plat ou vallonné.",
+    "description_ar":"التزلج الكلاسيكي هو رياضة تحمّل حيث يقطع المتزلجون مسافات على أرض مسطحة أو متموجة.",
+    "description_en":"Cross-country skiing is an endurance sport where skiers cover distances on flat or hilly terrain."
+  },
+  {
+    "id":27,
+    "title":"Snowboard",
+    "title_ar":"سنوبورد",
+    "title_en":"Snowboarding",
+    "src":"assets/puzzles/sports/snowboard.png",
+    "description":"Le snowboard consiste à descendre des pentes enneigées sur une planche, en réalisant figures et sauts.",
+    "description_ar":"رياضة السنوبورد هي النزول على المنحدرات الثلجية على لوح مع تنفيذ الحركات والقفزات.",
+    "description_en":"Snowboarding involves descending snowy slopes on a board while performing tricks and jumps."
+  },
+  {
+    "id":28,
+    "title":"Patinage artistique",
+    "title_ar":"تزلج فني",
+    "title_en":"Figure skating",
+    "src":"assets/puzzles/sports/patinage.png",
+    "description":"Le patinage artistique combine vitesse, grâce et acrobaties sur glace pour réaliser des chorégraphies.",
+    "description_ar":"التزلج الفني يجمع بين السرعة والرشاقة والحركات البهلوانية على الجليد لأداء عروض.",
+    "description_en":"Figure skating combines speed, grace, and acrobatics on ice to perform choreographed routines."
+  },
+  {
+    "id":29,
+    "title":"Hockey sur glace",
+    "title_ar":"هوكي على الجليد",
+    "title_en":"Ice hockey",
+    "src":"assets/puzzles/sports/hockey_glace.png",
+    "description":"Le hockey sur glace est un sport d'équipe où les joueurs frappent un palet avec des crosses pour marquer des buts.",
+    "description_ar":"هوكي الجليد هي رياضة جماعية حيث يضرب اللاعبون قرصًا بالعصي لتسجيل الأهداف.",
+    "description_en":"Ice hockey is a team sport where players hit a puck with sticks to score goals."
+  },
+  {
+    "id":30,
+    "title":"Curling",
+    "title_ar":"كرلينغ",
+    "title_en":"Curling",
+    "src":"assets/puzzles/sports/curling.png",
+    "description":"Le curling est un sport d'équipe où des pierres sont glissées sur la glace vers une cible, avec l'aide de balais pour diriger.",
+    "description_ar":"الكرلينغ هي رياضة جماعية حيث تنزلق الحجارة على الجليد نحو الهدف باستخدام المكانس لتوجيهها.",
+    "description_en":"Curling is a team sport where stones slide on ice towards a target, guided by brooms."
+  },
+  {
+    "id":31,
+    "title":"Bobsleigh",
+    "title_ar":"بوبسلي",
+    "title_en":"Bobsleigh",
+    "src":"assets/puzzles/sports/bobsleigh.png",
+    "description":"Le bobsleigh est un sport d'hiver où une équipe descend une piste glacée à grande vitesse dans un traîneau.",
+    "description_ar":"رياضة البوبسلي هي رياضة شتوية حيث ينزل الفريق على مضمار جليدي بسرعة كبيرة في مزلقة.",
+    "description_en":"Bobsleigh is a winter sport where a team slides down an icy track at high speed in a sled."
+  },
+  {
+    "id":32,
+    "title":"Luge",
+    "title_ar":"زلاجة",
+    "title_en":"Luge",
+    "src":"assets/puzzles/sports/luge.png",
+    "description":"La luge est un sport où l’athlète descend une piste glacée allongé sur un petit traîneau, contrôlant la vitesse et la direction.",
+    "description_ar":"رياضة الزلاجة هي رياضة ينزل فيها الرياضي على مضمار جليدي مستلقيًا على زلاجة صغيرة، مع التحكم في السرعة والاتجاه.",
+    "description_en":"Luge is a sport where the athlete slides down an icy track lying on a small sled, controlling speed and direction."
+  },
+  {
+    "id":33,
+    "title":"Surf",
+    "title_ar":"ركوب الأمواج",
+    "title_en":"Surfing",
+    "src":"assets/puzzles/sports/surf.png",
+    "description":"Le surf consiste à se tenir debout sur une planche et glisser sur les vagues de l'océan.",
+    "description_ar":"رياضة ركوب الأمواج هي الوقوف على لوح والانزلاق على أمواج المحيط.",
+    "description_en":"Surfing involves standing on a board and riding the waves of the ocean."
+  },
+  {
+    "id":34,
+    "title":"Planche à voile",
+    "title_ar":"ركوب الشراع",
+    "title_en":"Windsurfing",
+    "src":"assets/puzzles/sports/planche_voile.png",
+    "description":"La planche à voile combine surf et voile, où l'athlète manœuvre une voile attachée à une planche sur l'eau.",
+    "description_ar":"رياضة ركوب الشراع تجمع بين ركوب الأمواج والإبحار، حيث يوجه الرياضي شراعًا مثبتًا على لوح على الماء.",
+    "description_en":"Windsurfing combines surfing and sailing, where the athlete maneuvers a sail attached to a board on water."
+  },
+  {
+    "id":35,
+    "title":"Kitesurf",
+    "title_ar":"كايت سيرف",
+    "title_en":"Kitesurfing",
+    "src":"assets/puzzles/sports/kitesurf.png",
+    "description":"Le kitesurf utilise un cerf-volant pour propulser le surfeur sur l'eau et effectuer des figures.",
+    "description_ar":"رياضة الكايت سيرف تستخدم طائرة ورقية لدفع الراكب على الماء وأداء الحركات.",
+    "description_en":"Kitesurfing uses a kite to propel the surfer on water and perform tricks."
+  },
+  {
+    "id":36,
+    "title":"Canoë",
+    "title_ar":"كانوي",
+    "title_en":"Canoeing",
+    "src":"assets/puzzles/sports/canoe.png",
+    "description":"Le canoë est une activité nautique où l'on pagaye dans une embarcation étroite sur un lac, une rivière ou la mer.",
+    "description_ar":"رياضة الكانوي هي نشاط مائي حيث يتم التجديف في قارب ضيق على بحيرة أو نهر أو بحر.",
+    "description_en":"Canoeing is a water activity where one paddles in a narrow boat on a lake, river, or sea."
+  },
+  {
+    "id":37,
+    "title":"Kayak",
+    "title_ar":"كاياك",
+    "title_en":"Kayaking",
+    "src":"assets/puzzles/sports/kayak.png",
+    "description":"Le kayak consiste à pagayer dans une embarcation légère et étroite, souvent pour explorer des rivières ou des rapides.",
+    "description_ar":"رياضة الكاياك هي التجديف في قارب خفيف وضيق غالبًا لاستكشاف الأنهار أو المنحدرات المائية.",
+    "description_en":"Kayaking involves paddling a light, narrow boat, often to explore rivers or rapids."
+  },
+  {
+    "id":38,
+    "title":"Aviron",
+    "title_ar":"تجديف",
+    "title_en":"Rowing",
+    "src":"assets/puzzles/sports/aviron.png",
+    "description":"L’aviron est un sport où les athlètes propulsent un bateau à l’aide de rames sur une étendue d'eau.",
+    "description_ar":"رياضة التجديف هي رياضة يقوم فيها الرياضيون بدفع القارب باستخدام المجاديف على المياه.",
+    "description_en":"Rowing is a sport where athletes propel a boat using oars on a body of water."
+  },
+  {
+    "id":39,
+    "title":"Voile",
+    "title_ar":"إبحار",
+    "title_en":"Sailing",
+    "src":"assets/puzzles/sports/voile.png",
+    "description":"La voile consiste à diriger un voilier en utilisant le vent comme force motrice sur l'eau.",
+    "description_ar":"رياضة الإبحار هي توجيه قارب شراعي باستخدام الرياح كمصدر قوة على الماء.",
+    "description_en":"Sailing involves steering a sailboat using the wind as the driving force on water."
+  },
+  {
+    "id":40,
+    "title":"Escalade",
+    "title_ar":"تسلق الجبال",
+    "title_en":"Climbing",
+    "src":"assets/puzzles/sports/escalade.png",
+    "description":"L’escalade est un sport où l’athlète grimpe sur des parois naturelles ou artificielles en utilisant force et technique.",
+    "description_ar":"رياضة التسلق هي حيث يتسلق الرياضي جدران طبيعية أو صناعية باستخدام القوة والتقنية.",
+    "description_en":"Climbing is a sport where the athlete climbs natural or artificial walls using strength and technique."
+  },
+  {
+    "id":41,
+    "title":"Alpinisme",
+    "title_ar":"تسلق جبال",
+    "title_en":"Mountaineering",
+    "src":"assets/puzzles/sports/alpinisme.png",
+    "description":"L'alpinisme consiste à gravir des montagnes souvent enneigées ou rocheuses, en utilisant corde et équipement spécialisé.",
+    "description_ar":"رياضة تسلق الجبال هي تسلق الجبال المغطاة بالثلوج أو الصخور باستخدام الحبال والمعدات الخاصة.",
+    "description_en":"Mountaineering involves climbing mountains, often snowy or rocky, using ropes and specialized equipment."
+  },
+  {
+    "id":42,
+    "title":"Randonnée",
+    "title_ar":"المشي لمسافات طويلة",
+    "title_en":"Hiking",
+    "src":"assets/puzzles/sports/randonnee.png",
+    "description":"La randonnée consiste à marcher sur des sentiers ou terrains naturels pour le loisir ou le sport.",
+    "description_ar":"رياضة المشي لمسافات طويلة هي المشي على مسارات أو تضاريس طبيعية للترفيه أو الرياضة.",
+    "description_en":"Hiking involves walking on trails or natural terrains for leisure or sport."
+  },
+  {
+    "id":43,
+    "title":"Trail running",
+    "title_ar":"الجري على الطرق الوعرة",
+    "title_en":"Trail Running",
+    "src":"assets/puzzles/sports/trail.png",
+    "description":"Le trail running est une course à pied sur des sentiers naturels, souvent en montagne ou en forêt, demandant endurance et agilité.",
+    "description_ar":"رياضة الجري على الطرق الوعرة هي جري على مسارات طبيعية غالبًا في الجبال أو الغابات وتتطلب التحمل والرشاقة.",
+    "description_en":"Trail running is running on natural trails, often in mountains or forests, requiring endurance and agility."
+  },
+  {
+    "id":44,
+    "title":"Parapente",
+    "title_ar":"طيران شراعي",
+    "title_en":"Paragliding",
+    "src":"assets/puzzles/sports/parapente.png",
+    "description":"Le parapente consiste à voler avec une voile spécialement conçue depuis un sommet ou une pente en utilisant le vent.",
+    "description_ar":"رياضة الطيران الشراعي هي الطيران بمظلة خاصة من قمة أو منحدر باستخدام الرياح.",
+    "description_en":"Paragliding involves flying with a specially designed wing from a hill or slope using the wind."
+  },
+  {
+    "id":45,
+    "title":"Spéléologie",
+    "title_ar":"استكشاف الكهوف",
+    "title_en":"Caving / Speleology",
+    "src":"assets/puzzles/sports/speleologie.png",
+    "description":"La spéléologie consiste à explorer des grottes et cavités souterraines en utilisant corde, lampe et équipement spécialisé.",
+    "description_ar":"رياضة استكشاف الكهوف هي استكشاف الكهوف والفراغات تحت الأرض باستخدام الحبال والمصابيح والمعدات الخاصة.",
+    "description_en":"Caving involves exploring caves and underground cavities using ropes, lamps, and specialized equipment."
+  },
+  {
+    "id":46,
+    "title":"Yoga",
+    "title_ar":"يوغا",
+    "title_en":"Yoga",
+    "src":"assets/puzzles/sports/yoga.png",
+    "description":"Le yoga est une pratique physique et mentale combinant postures, respiration et méditation pour le bien-être.",
+    "description_ar":"رياضة اليوغا هي ممارسة جسدية وعقلية تجمع بين الوضعيات والتنفس والتأمل للصحة والعافية.",
+    "description_en":"Yoga is a physical and mental practice combining postures, breathing, and meditation for well-being."
+  },
+  {
+    "id":47,
+    "title":"Pilates",
+    "title_ar":"بيلاتس",
+    "title_en":"Pilates",
+    "src":"assets/puzzles/sports/pilates.png",
+    "description":"Le Pilates est une méthode d'exercices physiques centrée sur le renforcement musculaire, la posture et la respiration.",
+    "description_ar":"رياضة بيلاتس هي طريقة تمارين بدنية تركز على تقوية العضلات وتحسين القامة والتنفس.",
+    "description_en":"Pilates is a physical exercise method focused on muscle strengthening, posture, and breathing."
+  },
+  {
+    "id":48,
+    "title":"Tai-chi",
+    "title_ar":"تاي تشي",
+    "title_en":"Tai Chi",
+    "src":"assets/puzzles/sports/taichi.png",
+    "description":"Le Tai-chi est un art martial chinois doux pratiqué pour la santé, la méditation et la souplesse.",
+    "description_ar":"رياضة تاي تشي هي فنون قتالية صينية ناعمة تُمارس للصحة والتأمل والمرونة.",
+    "description_en":"Tai Chi is a gentle Chinese martial art practiced for health, meditation, and flexibility."
+  },
+  {
+    "id":49,
+    "title":"Moto-cross",
+    "title_ar":"موتوكروس",
+    "title_en":"Motocross",
+    "src":"assets/puzzles/sports/motocross.png",
+    "description":"Le motocross est une course de motos sur terrain accidenté avec des sauts et obstacles.",
+    "description_ar":"رياضة الموتوكروس هي سباق الدراجات النارية على تضاريس وعرة مع القفزات والعقبات.",
+    "description_en":"Motocross is a motorcycle race on rough terrain with jumps and obstacles."
+  },
+  {
+    "id":50,
+    "title":"Formule 1",
+    "title_ar":"فورمولا 1",
+    "title_en":"Formula 1",
+    "src":"assets/puzzles/sports/formule1.png",
+    "description":"La Formule 1 est un sport automobile où des pilotes conduisent des monoplaces très rapides sur circuits spécialisés.",
+    "description_ar":"رياضة الفورمولا 1 هي سباق سيارات حيث يقود السائقون سيارات أحادية المقعد سريعة جدًا على مضامير متخصصة.",
+    "description_en":"Formula 1 is a motorsport where drivers race very fast single-seater cars on specialized tracks."
+  },
+  {
+    "id":51,
+    "title":"Karting",
+    "title_ar":"تسابق الكارت",
+    "title_en":"Karting",
+    "src":"assets/puzzles/sports/karting.png",
+    "description":"Le karting est une course de petits véhicules légers appelés karts sur des circuits fermés.",
+    "description_ar":"رياضة الكارتينغ هي سباق مركبات صغيرة وخفيفة تسمى كارت على مضامير مغلقة.",
+    "description_en":"Karting is racing small, lightweight vehicles called karts on closed circuits."
+  },
+  {
+    "id":52,
+    "title":"Rallye automobile",
+    "title_ar":"رالي السيارات",
+    "title_en":"Car Rally",
+    "src":"assets/puzzles/sports/rallye.png",
+    "description":"Le rallye automobile est une compétition de conduite sur routes ouvertes ou terrains variés, souvent chronométrée.",
+    "description_ar":"سباق الرالي هو منافسة قيادة على طرق مفتوحة أو تضاريس متنوعة وغالبًا مع توقيت.",
+    "description_en":"Car rally is a driving competition on open roads or varied terrains, often timed."
+  },
+  {
+    "id":53,
+    "title":"VTT",
+    "title_ar":"دراجات جبلية",
+    "title_en":"Mountain Biking",
+    "src":"assets/puzzles/sports/vtt.png",
+    "description":"Le VTT consiste à rouler à vélo sur des sentiers ou terrains accidentés en montagne ou campagne.",
+    "description_ar":"رياضة الدراجات الجبلية هي ركوب الدراجات على مسارات أو تضاريس وعرة في الجبال أو الريف.",
+    "description_en":"Mountain biking involves riding bicycles on trails or rough terrain in mountains or countryside."
+  },
+  {
+    "id":54,
+    "title":"BMX",
+    "title_ar":"دراجات BMX",
+    "title_en":"BMX",
+    "src":"assets/puzzles/sports/bmx.png",
+    "description":"Le BMX est une discipline cycliste sur de petites pistes ou en terrain urbain avec figures acrobatiques.",
+    "description_ar":"رياضة BMX هي ركوب الدراجات على مضامير صغيرة أو في المدن مع القيام بحركات بهلوانية.",
+    "description_en":"BMX is a cycling discipline on small tracks or urban terrain with acrobatic stunts."
+  },
+  {
+    "id":55,
+    "title":"Tir à l’arc",
+    "title_ar":"رماية بالقوس",
+    "title_en":"Archery",
+    "src":"assets/puzzles/sports/tir_arc.png",
+    "description":"Le tir à l’arc consiste à tirer des flèches sur une cible avec précision et contrôle.",
+    "description_ar":"رياضة الرماية بالقوس هي إطلاق السهام على الهدف بدقة وتحكم.",
+    "description_en":"Archery involves shooting arrows at a target with precision and control."
+  },
+  {
+    "id":56,
+    "title":"Tir sportif",
+    "title_ar":"رماية رياضية",
+    "title_en":"Shooting Sport",
+    "src":"assets/puzzles/sports/tir_sportif.png",
+    "description":"Le tir sportif consiste à viser et tirer avec des armes à feu ou pistolets sur des cibles fixes ou mobiles.",
+    "description_ar":"رياضة الرماية هي التصويب وإطلاق النار بالأسلحة النارية أو المسدسات على أهداف ثابتة أو متحركة.",
+    "description_en":"Shooting sport involves aiming and shooting with firearms or pistols at fixed or moving targets."
+  },
+  {
+    "id":57,
+    "title":"Équitation",
+    "title_ar":"فروسية",
+    "title_en":"Horse Riding / Equestrian",
+    "src":"assets/puzzles/sports/equitation.png",
+    "description":"L'équitation consiste à monter et contrôler un cheval pour le loisir, le sport ou la compétition.",
+    "description_ar":"رياضة الفروسية هي ركوب الخيل والتحكم فيه للترفيه أو الرياضة أو المنافسة.",
+    "description_en":"Horse riding involves mounting and controlling a horse for leisure, sport, or competition."
+  },
+  {
+    "id":58,
+    "title":"Polo",
+    "title_ar":"البولو",
+    "title_en":"Polo",
+    "src":"assets/puzzles/sports/polo.png",
+    "description":"Le polo est un sport collectif à cheval où les joueurs utilisent un maillet pour frapper une balle dans le but adverse.",
+    "description_ar":"رياضة البولو هي رياضة جماعية على ظهر الخيل حيث يستخدم اللاعبون مضرب لضرب الكرة في هدف الخصم.",
+    "description_en":"Polo is a team sport on horseback where players use a mallet to hit a ball into the opponent's goal."
+  },
+  {
+    "id":59,
+    "title":"Parachutisme",
+    "title_ar":"القفز بالمظلات",
+    "title_en":"Parachuting / Skydiving",
+    "src":"assets/puzzles/sports/parachutisme.png",
+    "description":"Le parachutisme consiste à sauter d'un avion et à utiliser un parachute pour descendre en toute sécurité.",
+    "description_ar":"رياضة القفز بالمظلات هي القفز من الطائرة واستخدام المظلة للنزول بأمان.",
+    "description_en":"Parachuting involves jumping from an airplane and using a parachute to descend safely."
+  }
+]

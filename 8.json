@@ -1,0 +1,1934 @@
+[
+  {
+    "id": 1,
+    "title_fr": "Afghanistan",
+    "title_en": "Afghanistan",
+    "title_ar": "أفغانستان",
+    "description_fr": "L'Afghanistan est un pays enclavé situé en Asie centrale, bordé par six pays.",
+    "description_en": "Afghanistan is a landlocked country in Central Asia, bordered by six countries.",
+    "description_ar": "أفغانستان هي دولة غير ساحلية تقع في آسيا الوسطى، تحدها ست دول.",
+    "src": "/assets/puzzles/8/afghanistan.png"
+  },
+  {
+    "id": 2,
+    "title_fr": "Afrique du Sud",
+    "title_en": "South Africa",
+    "title_ar": "جنوب أفريقيا",
+    "description_fr": "L'Afrique du Sud est située à l'extrémité sud du continent africain et est connue pour sa diversité culturelle.",
+    "description_en": "South Africa is located at the southern tip of Africa and is known for its cultural diversity.",
+    "description_ar": "تقع جنوب أفريقيا في الطرف الجنوبي من القارة الإفريقية وتشتهر بتنوعها الثقافي.",
+    "src": "/assets/puzzles/8/afrique_du_sud.png"
+  },
+  {
+    "id": 3,
+    "title_fr": "Albanie",
+    "title_en": "Albania",
+    "title_ar": "ألبانيا",
+    "description_fr": "L'Albanie est un pays des Balkans avec une riche histoire et des paysages montagneux.",
+    "description_en": "Albania is a Balkan country with a rich history and mountainous landscapes.",
+    "description_ar": "ألبانيا هي دولة في البلقان ذات تاريخ غني ومناظر جبلية.",
+    "src": "/assets/puzzles/8/albanie.png"
+  },
+  {
+    "id": 4,
+    "title_fr": "Algérie",
+    "title_en": "Algeria",
+    "title_ar": "الجزائر",
+    "description_fr": "L'Algérie est le plus grand pays d'Afrique, connu pour le désert du Sahara.",
+    "description_en": "Algeria is the largest country in Africa, known for the Sahara Desert.",
+    "description_ar": "الجزائر هي أكبر دولة في إفريقيا، وتشتهر بصحراء الصحراء الكبرى.",
+    "src": "/assets/puzzles/8/algerie.png"
+  },
+  {
+    "id": 5,
+    "title_fr": "Allemagne",
+    "title_en": "Germany",
+    "title_ar": "ألمانيا",
+    "description_fr": "L'Allemagne est un pays d'Europe centrale, célèbre pour sa culture et son industrie.",
+    "description_en": "Germany is a Central European country, famous for its culture and industry.",
+    "description_ar": "ألمانيا هي دولة في وسط أوروبا، مشهورة بثقافتها وصناعتها.",
+    "src": "/assets/puzzles/8/allemagne.png"
+  },
+  {
+    "id": 6,
+    "title_fr": "Andorre",
+    "title_en": "Andorra",
+    "title_ar": "أندورا",
+    "description_fr": "Andorre est un petit pays situé dans les Pyrénées entre la France et l'Espagne.",
+    "description_en": "Andorra is a small country located in the Pyrenees between France and Spain.",
+    "description_ar": "أندورا هي دولة صغيرة تقع في جبال البرانس بين فرنسا وإسبانيا.",
+    "src": "/assets/puzzles/8/andorre.png"
+  },
+  {
+    "id": 7,
+    "title_fr": "Angola",
+    "title_en": "Angola",
+    "title_ar": "أنغولا",
+    "description_fr": "L'Angola est un pays d'Afrique australe riche en ressources naturelles et en histoire coloniale.",
+    "description_en": "Angola is a country in Southern Africa rich in natural resources and colonial history.",
+    "description_ar": "أنغولا هي دولة في جنوب إفريقيا غنية بالموارد الطبيعية وتاريخها الاستعماري.",
+    "src": "/assets/puzzles/8/angola.png"
+  },
+  {
+    "id": 8,
+    "title_fr": "Antigua-et-Barbuda",
+    "title_en": "Antigua and Barbuda",
+    "title_ar": "أنتيغوا وباربودا",
+    "description_fr": "Antigua-et-Barbuda est un pays insulaire des Caraïbes connu pour ses plages et son tourisme.",
+    "description_en": "Antigua and Barbuda is a Caribbean island nation known for its beaches and tourism.",
+    "description_ar": "أنتيغوا وباربودا هي دولة جزرية في الكاريبي معروفة بشواطئها والسياحة.",
+    "src": "/assets/puzzles/8/antigua-et-barbuda.png"
+  },
+  {
+    "id": 9,
+    "title_fr": "Arabie saoudite",
+    "title_en": "Saudi Arabia",
+    "title_ar": "المملكة العربية السعودية",
+    "description_fr": "L'Arabie saoudite est un pays du Moyen-Orient connu pour ses ressources pétrolières et La Mecque.",
+    "description_en": "Saudi Arabia is a Middle Eastern country known for its oil resources and Mecca.",
+    "description_ar": "المملكة العربية السعودية هي دولة في الشرق الأوسط معروفة بمواردها النفطية ومكة.",
+    "src": "/assets/puzzles/8/arabie_saoudite.png"
+  },
+  {
+    "id": 10,
+    "title_fr": "Argentine",
+    "title_en": "Argentina",
+    "title_ar": "الأرجنتين",
+    "description_fr": "L'Argentine est un pays d'Amérique du Sud célèbre pour le tango, le football et les Andes.",
+    "description_en": "Argentina is a South American country famous for tango, football, and the Andes mountains.",
+    "description_ar": "الأرجنتين هي دولة في أمريكا الجنوبية مشهورة بالتانغو وكرة القدم وجبال الأنديز.",
+    "src": "/assets/puzzles/8/argentine.png"
+  },
+  {
+    "id": 11,
+    "title_fr": "Arménie",
+    "title_en": "Armenia",
+    "title_ar": "أرمينيا",
+    "description_fr": "L'Arménie est un pays du Caucase avec une riche histoire et de nombreux monastères.",
+    "description_en": "Armenia is a Caucasus country with a rich history and many monasteries.",
+    "description_ar": "أرمينيا هي دولة في القوقاز ذات تاريخ غني والعديد من الأديرة.",
+    "src": "/assets/puzzles/8/armenie.png"
+  },
+  {
+    "id": 12,
+    "title_fr": "Australie",
+    "title_en": "Australia",
+    "title_ar": "أستراليا",
+    "description_fr": "L'Australie est un pays-continent connu pour sa faune unique et ses paysages variés.",
+    "description_en": "Australia is a continent-country known for its unique wildlife and diverse landscapes.",
+    "description_ar": "أستراليا هي دولة-قارة مشهورة بحياتها البرية الفريدة ومناظرها المتنوعة.",
+    "src": "/assets/puzzles/8/australie.png"
+  },
+  {
+    "id": 13,
+    "title_fr": "Autriche",
+    "title_en": "Austria",
+    "title_ar": "النمسا",
+    "description_fr": "L'Autriche est un pays d'Europe centrale célèbre pour ses montagnes et sa musique classique.",
+    "description_en": "Austria is a Central European country famous for its mountains and classical music.",
+    "description_ar": "النمسا هي دولة في وسط أوروبا مشهورة بجبالها وموسيقاها الكلاسيكية.",
+    "src": "/assets/puzzles/8/autriche.png"
+  },
+  {
+    "id": 14,
+    "title_fr": "Azerbaïdjan",
+    "title_en": "Azerbaijan",
+    "title_ar": "أذربيجان",
+    "description_fr": "L'Azerbaïdjan est un pays du Caucase situé entre l'Europe et l'Asie, riche en pétrole et culture.",
+    "description_en": "Azerbaijan is a Caucasus country between Europe and Asia, rich in oil and culture.",
+    "description_ar": "أذربيجان هي دولة في القوقاز تقع بين أوروبا وآسيا، غنية بالنفط والثقافة.",
+    "src": "/assets/puzzles/8/azerbaidjan.png"
+  },
+  {
+    "id": 15,
+    "title_fr": "Bahamas",
+    "title_en": "Bahamas",
+    "title_ar": "الباهاماس",
+    "description_fr": "Les Bahamas sont un pays insulaire des Caraïbes connu pour ses plages et le tourisme.",
+    "description_en": "The Bahamas is a Caribbean island country known for its beaches and tourism.",
+    "description_ar": "الباهاماس هي دولة جزرية في الكاريبي معروفة بشواطئها والسياحة.",
+    "src": "/assets/puzzles/8/bahamas.png"
+  },
+  {
+    "id": 16,
+    "title_fr": "Bahreïn",
+    "title_en": "Bahrain",
+    "title_ar": "البحرين",
+    "description_fr": "Bahreïn est un petit royaume insulaire du Golfe persique connu pour son pétrole et sa finance.",
+    "description_en": "Bahrain is a small island kingdom in the Persian Gulf known for oil and finance.",
+    "description_ar": "البحرين هي مملكة جزيرية صغيرة في الخليج الفارسي مشهورة بالنفط والمالية.",
+    "src": "/assets/puzzles/8/bahrein.png"
+  },
+  {
+    "id": 17,
+    "title_fr": "Bangladesh",
+    "title_en": "Bangladesh",
+    "title_ar": "بنغلاديش",
+    "description_fr": "Le Bangladesh est un pays d'Asie du Sud connu pour ses rivières, sa culture et sa densité de population.",
+    "description_en": "Bangladesh is a South Asian country known for its rivers, culture, and population density.",
+    "description_ar": "بنغلاديش هي دولة في جنوب آسيا مشهورة بأنهارها وثقافتها وكثافتها السكانية.",
+    "src": "/assets/puzzles/8/bangladesh.png"
+  },
+  {
+    "id": 18,
+    "title_fr": "Barbade",
+    "title_en": "Barbados",
+    "title_ar": "بربادوس",
+    "description_fr": "La Barbade est une île des Caraïbes connue pour ses plages et le tourisme.",
+    "description_en": "Barbados is a Caribbean island known for its beaches and tourism.",
+    "description_ar": "بربادوس هي جزيرة في الكاريبي مشهورة بشواطئها والسياحة.",
+    "src": "/assets/puzzles/8/barbade.png"
+  },
+  {
+    "id": 19,
+    "title_fr": "Belgique",
+    "title_en": "Belgium",
+    "title_ar": "بلجيكا",
+    "description_fr": "La Belgique est un pays d'Europe occidentale connu pour ses villes médiévales et son chocolat.",
+    "description_en": "Belgium is a Western European country known for its medieval towns and chocolate.",
+    "description_ar": "بلجيكا هي دولة في غرب أوروبا مشهورة بمدنها الوسطى وشوكولاتتها.",
+    "src": "/assets/puzzles/8/belgique.png"
+  },
+  {
+    "id": 20,
+    "title_fr": "Belize",
+    "title_en": "Belize",
+    "title_ar": "بليز",
+    "description_fr": "Le Belize est un pays d'Amérique centrale avec des récifs coralliens et une riche biodiversité.",
+    "description_en": "Belize is a Central American country with coral reefs and rich biodiversity.",
+    "description_ar": "بليز هي دولة في أمريكا الوسطى بها شعاب مرجانية وتنوع بيولوجي غني.",
+    "src": "/assets/puzzles/8/belize.png"
+  },
+  {
+    "id": 21,
+    "title_fr": "Bénin",
+    "title_en": "Benin",
+    "title_ar": "بنين",
+    "description_fr": "Le Bénin est un pays d'Afrique de l'Ouest connu pour son histoire et ses cultures traditionnelles.",
+    "description_en": "Benin is a West African country known for its history and traditional cultures.",
+    "description_ar": "بنين هي دولة في غرب إفريقيا مشهورة بتاريخها وثقافاتها التقليدية.",
+    "src": "/assets/puzzles/8/benin.png"
+  },
+  {
+    "id": 22,
+    "title_fr": "Bhoutan",
+    "title_en": "Bhutan",
+    "title_ar": "بوتان",
+    "description_fr": "Le Bhoutan est un petit royaume himalayen célèbre pour sa culture bouddhiste et ses paysages montagneux.",
+    "description_en": "Bhutan is a small Himalayan kingdom famous for its Buddhist culture and mountainous landscapes.",
+    "description_ar": "بوتان هي مملكة هيمالايا صغيرة مشهورة بثقافتها البوذية ومناظرها الجبلية.",
+    "src": "/assets/puzzles/8/bhoutan.png"
+  },
+  {
+    "id": 23,
+    "title_fr": "Biélorussie",
+    "title_en": "Belarus",
+    "title_ar": "بيلاروسيا",
+    "description_fr": "La Biélorussie est un pays d'Europe de l'Est connu pour ses forêts et ses châteaux historiques.",
+    "description_en": "Belarus is an Eastern European country known for its forests and historic castles.",
+    "description_ar": "بيلاروسيا هي دولة في شرق أوروبا مشهورة بغاباتها وقلاعها التاريخية.",
+    "src": "/assets/puzzles/8/bielorussie.png"
+  },
+  {
+    "id": 24,
+    "title_fr": "Birmanie (Myanmar)",
+    "title_en": "Myanmar",
+    "title_ar": "ميانمار",
+    "description_fr": "La Birmanie, ou Myanmar, est un pays d'Asie du Sud-Est connu pour ses pagodes et sa culture bouddhiste.",
+    "description_en": "Myanmar is a Southeast Asian country known for its pagodas and Buddhist culture.",
+    "description_ar": "ميانمار هي دولة في جنوب شرق آسيا مشهورة بمعابدها وثقافتها البوذية.",
+    "src": "/assets/puzzles/8/birmanie_myanmar.png"
+  },
+  {
+    "id": 25,
+    "title_fr": "Bolivie",
+    "title_en": "Bolivia",
+    "title_ar": "بوليفيا",
+    "description_fr": "La Bolivie est un pays d'Amérique du Sud avec des montagnes, des forêts tropicales et une riche culture indigène.",
+    "description_en": "Bolivia is a South American country with mountains, tropical forests, and a rich indigenous culture.",
+    "description_ar": "بوليفيا هي دولة في أمريكا الجنوبية بها جبال وغابات استوائية وثقافة أصلية غنية.",
+    "src": "/assets/puzzles/8/bolivie.png"
+  },
+  {
+    "id": 26,
+    "title_fr": "Bosnie-Herzégovine",
+    "title_en": "Bosnia and Herzegovina",
+    "title_ar": "البوسنة والهرسك",
+    "description_fr": "La Bosnie-Herzégovine est un pays des Balkans connu pour ses montagnes, ses rivières et son patrimoine historique.",
+    "description_en": "Bosnia and Herzegovina is a Balkan country known for its mountains, rivers, and historical heritage.",
+    "description_ar": "البوسنة والهرسك هي دولة في البلقان مشهورة بجبالها وأنهارها وتراثها التاريخي.",
+    "src": "/assets/puzzles/8/bosnie-herzegovine.png"
+  },
+  {
+    "id": 27,
+    "title_fr": "Botswana",
+    "title_en": "Botswana",
+    "title_ar": "بوتسوانا",
+    "description_fr": "Le Botswana est un pays d'Afrique australe réputé pour sa faune abondante et ses parcs nationaux.",
+    "description_en": "Botswana is a Southern African country famous for its abundant wildlife and national parks.",
+    "description_ar": "بوتسوانا هي دولة في جنوب إفريقيا مشهورة بحياتها البرية الوفيرة والمتنزهات الوطنية.",
+    "src": "/assets/puzzles/8/botswana.png"
+  },
+  {
+    "id": 28,
+    "title_fr": "Brésil",
+    "title_en": "Brazil",
+    "title_ar": "البرازيل",
+    "description_fr": "Le Brésil est le plus grand pays d'Amérique du Sud, connu pour l'Amazonie et le carnaval de Rio.",
+    "description_en": "Brazil is the largest country in South America, known for the Amazon and Rio Carnival.",
+    "description_ar": "البرازيل هي أكبر دولة في أمريكا الجنوبية، مشهورة بالأمازون وكارنفال ريو.",
+    "src": "/assets/puzzles/8/bresil.png"
+  },
+  {
+    "id": 29,
+    "title_fr": "Brunei",
+    "title_en": "Brunei",
+    "title_ar": "بروناي",
+    "description_fr": "Brunei est un petit sultanat en Asie du Sud-Est connu pour son pétrole et sa prospérité.",
+    "description_en": "Brunei is a small Southeast Asian sultanate known for its oil and prosperity.",
+    "description_ar": "بروناي هو سلطنة صغيرة في جنوب شرق آسيا مشهورة بالنفط وازدهارها.",
+    "src": "/assets/puzzles/8/brunei.png"
+  },
+  {
+    "id": 30,
+    "title_fr": "Bulgarie",
+    "title_en": "Bulgaria",
+    "title_ar": "بلغاريا",
+    "description_fr": "La Bulgarie est un pays d'Europe de l'Est connu pour ses montagnes, son littoral de la mer Noire et son folklore.",
+    "description_en": "Bulgaria is an Eastern European country known for its mountains, Black Sea coast, and folklore.",
+    "description_ar": "بلغاريا هي دولة في شرق أوروبا مشهورة بجبالها وساحلها على البحر الأسود وفولكلورها.",
+    "src": "/assets/puzzles/8/bulgarie.png"
+  },
+  {
+    "id": 31,
+    "title_fr": "Burkina Faso",
+    "title_en": "Burkina Faso",
+    "title_ar": "بوركينا فاسو",
+    "description_fr": "Le Burkina Faso est un pays d'Afrique de l'Ouest connu pour ses cultures traditionnelles et sa musique.",
+    "description_en": "Burkina Faso is a West African country known for its traditional cultures and music.",
+    "description_ar": "بوركينا فاسو هي دولة في غرب إفريقيا مشهورة بثقافتها التقليدية وموسيقاها.",
+    "src": "/assets/puzzles/8/burkina_faso.png"
+  },
+  {
+    "id": 32,
+    "title_fr": "Burundi",
+    "title_en": "Burundi",
+    "title_ar": "بوروندي",
+    "description_fr": "Le Burundi est un petit pays d'Afrique de l'Est avec des collines, des lacs et une riche culture.",
+    "description_en": "Burundi is a small East African country with hills, lakes, and a rich culture.",
+    "description_ar": "بوروندي هي دولة صغيرة في شرق إفريقيا بها تلال وبحيرات وثقافة غنية.",
+    "src": "/assets/puzzles/8/burundi.png"
+  },
+  {
+    "id": 33,
+    "title_fr": "Cambodge",
+    "title_en": "Cambodia",
+    "title_ar": "كمبوديا",
+    "description_fr": "Le Cambodge est un pays d'Asie du Sud-Est célèbre pour les temples d'Angkor et son patrimoine culturel.",
+    "description_en": "Cambodia is a Southeast Asian country famous for the Angkor temples and its cultural heritage.",
+    "description_ar": "كمبوديا هي دولة في جنوب شرق آسيا مشهورة بمعابد أنغكور وتراثها الثقافي.",
+    "src": "/assets/puzzles/8/cambodge.png"
+  },
+  {
+    "id": 34,
+    "title_fr": "Cameroun",
+    "title_en": "Cameroon",
+    "title_ar": "الكاميرون",
+    "description_fr": "Le Cameroun est un pays d'Afrique centrale avec des paysages variés et une riche diversité culturelle.",
+    "description_en": "Cameroon is a Central African country with varied landscapes and rich cultural diversity.",
+    "description_ar": "الكاميرون هي دولة في وسط إفريقيا ذات مناظر طبيعية متنوعة وتنوع ثقافي غني.",
+    "src": "/assets/puzzles/8/cameroun.png"
+  },
+  {
+    "id": 35,
+    "title_fr": "Canada",
+    "title_en": "Canada",
+    "title_ar": "كندا",
+    "description_fr": "Le Canada est un pays d'Amérique du Nord connu pour ses vastes forêts, lacs et sa diversité culturelle.",
+    "description_en": "Canada is a North American country known for its vast forests, lakes, and cultural diversity.",
+    "description_ar": "كندا هي دولة في أمريكا الشمالية مشهورة بغاباتها الواسعة وبحيراتها وتنوعها الثقافي.",
+    "src": "/assets/puzzles/8/canada.png"
+  },
+  {
+    "id": 36,
+    "title_fr": "Cap-Vert",
+    "title_en": "Cape Verde",
+    "title_ar": "الرأس الأخضر",
+    "description_fr": "Le Cap-Vert est un archipel de l'Atlantique connu pour ses plages et sa musique.",
+    "description_en": "Cape Verde is an Atlantic archipelago known for its beaches and music.",
+    "description_ar": "الرأس الأخضر هو أرخبيل في المحيط الأطلسي مشهور بشواطئه وموسيقاه.",
+    "src": "/assets/puzzles/8/cap-vert.png"
+  },
+  {
+    "id": 37,
+    "title_fr": "Chili",
+    "title_en": "Chile",
+    "title_ar": "تشيلي",
+    "description_fr": "Le Chili est un pays long et étroit d'Amérique du Sud avec des montagnes, des déserts et des glaciers.",
+    "description_en": "Chile is a long, narrow South American country with mountains, deserts, and glaciers.",
+    "description_ar": "تشيلي هي دولة طويلة وضيقة في أمريكا الجنوبية بها جبال وصحاري وانهار جليدية.",
+    "src": "/assets/puzzles/8/chili.png"
+  },
+  {
+    "id": 38,
+    "title_fr": "Chine",
+    "title_en": "China",
+    "title_ar": "الصين",
+    "description_fr": "La Chine est un pays d'Asie de l'Est avec une histoire millénaire et une grande diversité géographique.",
+    "description_en": "China is an East Asian country with a millennial history and great geographical diversity.",
+    "description_ar": "الصين هي دولة في شرق آسيا ذات تاريخ يمتد لآلاف السنين وتنوع جغرافي كبير.",
+    "src": "/assets/puzzles/8/chine.png"
+  },
+  {
+    "id": 39,
+    "title_fr": "Chypre",
+    "title_en": "Cyprus",
+    "title_ar": "قبرص",
+    "description_fr": "Chypre est une île méditerranéenne avec une riche histoire et une culture influencée par l'Europe et le Moyen-Orient.",
+    "description_en": "Cyprus is a Mediterranean island with a rich history and culture influenced by Europe and the Middle East.",
+    "description_ar": "قبرص هي جزيرة في البحر الأبيض المتوسط ذات تاريخ غني وثقافة متأثرة بأوروبا والشرق الأوسط.",
+    "src": "/assets/puzzles/8/chypre.png"
+  },
+  {
+    "id": 40,
+    "title_fr": "Colombie",
+    "title_en": "Colombia",
+    "title_ar": "كولومبيا",
+    "description_fr": "La Colombie est un pays d'Amérique du Sud connu pour ses montagnes, ses plages et sa culture vivante.",
+    "description_en": "Colombia is a South American country known for its mountains, beaches, and vibrant culture.",
+    "description_ar": "كولومبيا هي دولة في أمريكا الجنوبية مشهورة بجبالها وشواطئها وثقافتها النابضة بالحياة.",
+    "src": "/assets/puzzles/8/colombie.png"
+  },
+  {
+    "id": 41,
+    "title_fr": "Comores",
+    "title_en": "Comoros",
+    "title_ar": "جزر القمر",
+    "description_fr": "Les Comores sont un archipel de l'océan Indien avec des plages tropicales et une riche biodiversité.",
+    "description_en": "The Comoros is an Indian Ocean archipelago with tropical beaches and rich biodiversity.",
+    "description_ar": "جزر القمر هي أرخبيل في المحيط الهندي بها شواطئ استوائية وتنوع بيولوجي غني.",
+    "src": "/assets/puzzles/8/comores.png"
+  },
+  {
+    "id": 42,
+    "title_fr": "Congo (Brazzaville)",
+    "title_en": "Republic of the Congo",
+    "title_ar": "الكونغو (برازافيل)",
+    "description_fr": "Le Congo est un pays d'Afrique centrale avec des forêts tropicales et une faune abondante.",
+    "description_en": "The Congo is a Central African country with tropical forests and abundant wildlife.",
+    "description_ar": "الكونغو هي دولة في وسط إفريقيا بها غابات استوائية وحياة برية وفيرة.",
+    "src": "/assets/puzzles/8/congo_brazzaville.png"
+  },
+  {
+    "id": 43,
+    "title_fr": "Congo (Kinshasa)",
+    "title_en": "Democratic Republic of the Congo",
+    "title_ar": "الكونغو (كينشاسا)",
+    "description_fr": "La République démocratique du Congo est un grand pays d'Afrique centrale connu pour ses rivières et sa biodiversité.",
+    "description_en": "The Democratic Republic of the Congo is a large Central African country known for its rivers and biodiversity.",
+    "description_ar": "جمهورية الكونغو الديمقراطية هي دولة كبيرة في وسط إفريقيا مشهورة بأنهارها وتنوعها البيولوجي.",
+    "src": "/assets/puzzles/8/congo_kinshasa.png"
+  },
+  {
+    "id": 44,
+    "title_fr": "Corée du Nord",
+    "title_en": "North Korea",
+    "title_ar": "كوريا الشمالية",
+    "description_fr": "La Corée du Nord est un pays d'Asie de l'Est connu pour son régime politique strict et son histoire récente.",
+    "description_en": "North Korea is an East Asian country known for its strict political regime and recent history.",
+    "description_ar": "كوريا الشمالية هي دولة في شرق آسيا مشهورة بنظامها السياسي الصارم وتاريخها الحديث.",
+    "src": "/assets/puzzles/8/coree_du_nord.png"
+  },
+  {
+    "id": 45,
+    "title_fr": "Corée du Sud",
+    "title_en": "South Korea",
+    "title_ar": "كوريا الجنوبية",
+    "description_fr": "La Corée du Sud est un pays d'Asie de l'Est connu pour sa technologie, sa culture et sa gastronomie.",
+    "description_en": "South Korea is an East Asian country known for its technology, culture, and cuisine.",
+    "description_ar": "كوريا الجنوبية هي دولة في شرق آسيا مشهورة بتقنيتها وثقافتها ومطبخها.",
+    "src": "/assets/puzzles/8/coree_du_sud.png"
+  },
+  {
+    "id": 46,
+    "title_fr": "Costa Rica",
+    "title_en": "Costa Rica",
+    "title_ar": "كوستاريكا",
+    "description_fr": "Le Costa Rica est un pays d'Amérique centrale célèbre pour sa biodiversité et ses parcs nationaux.",
+    "description_en": "Costa Rica is a Central American country famous for its biodiversity and national parks.",
+    "description_ar": "كوستاريكا هي دولة في أمريكا الوسطى مشهورة بتنوعها البيولوجي والمتنزهات الوطنية.",
+    "src": "/assets/puzzles/8/costa_rica.png"
+  },
+  {
+    "id": 47,
+    "title_fr": "Côte d'Ivoire",
+    "title_en": "Ivory Coast",
+    "title_ar": "ساحل العاج",
+    "description_fr": "La Côte d'Ivoire est un pays d'Afrique de l'Ouest connu pour son cacao, sa culture et sa musique.",
+    "description_en": "Ivory Coast is a West African country known for its cocoa, culture, and music.",
+    "description_ar": "ساحل العاج هي دولة في غرب إفريقيا مشهورة بالكاكاو وثقافتها وموسيقاها.",
+    "src": "/assets/puzzles/8/cote_d_ivoire.png"
+  },
+  {
+    "id": 48,
+    "title_fr": "Croatie",
+    "title_en": "Croatia",
+    "title_ar": "كرواتيا",
+    "description_fr": "La Croatie est un pays d'Europe du Sud-Est célèbre pour son littoral Adriatique et ses villes historiques.",
+    "description_en": "Croatia is a Southeastern European country famous for its Adriatic coast and historic towns.",
+    "description_ar": "كرواتيا هي دولة في جنوب شرق أوروبا مشهورة بساحلها الأدرياتيكي ومدنها التاريخية.",
+    "src": "/assets/puzzles/8/croatie.png"
+  },
+  {
+    "id": 49,
+    "title_fr": "Cuba",
+    "title_en": "Cuba",
+    "title_ar": "كوبا",
+    "description_fr": "Cuba est une île des Caraïbes connue pour sa musique, sa danse et son histoire révolutionnaire.",
+    "description_en": "Cuba is a Caribbean island known for its music, dance, and revolutionary history.",
+    "description_ar": "كوبا هي جزيرة في الكاريبي مشهورة بموسيقاها ورقصها وتاريخها الثوري.",
+    "src": "/assets/puzzles/8/cuba.png"
+  },
+  {
+    "id": 50,
+    "title_fr": "Danemark",
+    "title_en": "Denmark",
+    "title_ar": "الدنمارك",
+    "description_fr": "Le Danemark est un pays d'Europe du Nord connu pour son bien-être, ses vélos et ses châteaux.",
+    "description_en": "Denmark is a Northern European country known for its welfare, bicycles, and castles.",
+    "description_ar": "الدنمارك هي دولة في شمال أوروبا مشهورة برفاهيتها ودراجاتها وقلاعها.",
+    "src": "/assets/puzzles/8/danemark.png"
+  },
+
+  {
+    "id": 51,
+    "title_fr": "Djibouti",
+    "title_en": "Djibouti",
+    "title_ar": "جيبوتي",
+    "description_fr": "Djibouti est un petit pays de la Corne de l'Afrique, connu pour son lac salé et sa faune marine.",
+    "description_en": "Djibouti is a small country in the Horn of Africa, known for its salt lake and marine life.",
+    "description_ar": "جيبوتي هي دولة صغيرة في القرن الإفريقي مشهورة ببحيرتها المالحة وحياتها البحرية.",
+    "src": "/assets/puzzles/8/djibouti.png"
+  },
+  {
+    "id": 52,
+    "title_fr": "Dominique",
+    "title_en": "Dominica",
+    "title_ar": "دومينيكا",
+    "description_fr": "La Dominique est une île des Caraïbes connue pour ses forêts tropicales et ses volcans.",
+    "description_en": "Dominica is a Caribbean island known for its tropical forests and volcanoes.",
+    "description_ar": "دومينيكا هي جزيرة في الكاريبي مشهورة بغاباتها الاستوائية وبراكينها.",
+    "src": "/assets/puzzles/8/dominique.png"
+  },
+  {
+    "id": 53,
+    "title_fr": "Égypte",
+    "title_en": "Egypt",
+    "title_ar": "مصر",
+    "description_fr": "L'Égypte est un pays d'Afrique du Nord célèbre pour les pyramides, le Nil et son histoire ancienne.",
+    "description_en": "Egypt is a North African country famous for the pyramids, the Nile, and its ancient history.",
+    "description_ar": "مصر هي دولة في شمال إفريقيا مشهورة بالأهرامات والنيل وتاريخها القديم.",
+    "src": "/assets/puzzles/8/egypte.png"
+  },
+  {
+    "id": 54,
+    "title_fr": "Émirats arabes unis",
+    "title_en": "United Arab Emirates",
+    "title_ar": "الإمارات العربية المتحدة",
+    "description_fr": "Les Émirats arabes unis sont un pays du Moyen-Orient connu pour ses gratte-ciels et son pétrole.",
+    "description_en": "The United Arab Emirates is a Middle Eastern country known for its skyscrapers and oil.",
+    "description_ar": "الإمارات العربية المتحدة هي دولة في الشرق الأوسط مشهورة بناطحات السحاب والنفط.",
+    "src": "/assets/puzzles/8/emirats_arabes_unis.png"
+  },
+  {
+    "id": 55,
+    "title_fr": "Équateur",
+    "title_en": "Ecuador",
+    "title_ar": "الإكوادور",
+    "description_fr": "L'Équateur est un pays d'Amérique du Sud situé sur l'équateur, avec des volcans et la forêt amazonienne.",
+    "description_en": "Ecuador is a South American country located on the equator, with volcanoes and the Amazon rainforest.",
+    "description_ar": "الإكوادور هي دولة في أمريكا الجنوبية تقع على خط الاستواء، بها براكين وغابة الأمازون.",
+    "src": "/assets/puzzles/8/equateur.png"
+  },
+  {
+    "id": 56,
+    "title_fr": "Érythrée",
+    "title_en": "Eritrea",
+    "title_ar": "إريتريا",
+    "description_fr": "L'Érythrée est un pays de la Corne de l'Afrique avec un littoral sur la mer Rouge et une histoire ancienne.",
+    "description_en": "Eritrea is a country in the Horn of Africa with a Red Sea coast and ancient history.",
+    "description_ar": "إريتريا هي دولة في القرن الإفريقي لها ساحل على البحر الأحمر وتاريخ قديم.",
+    "src": "/assets/puzzles/8/erythree.png"
+  },
+  {
+    "id": 57,
+    "title_fr": "Espagne",
+    "title_en": "Spain",
+    "title_ar": "إسبانيا",
+    "description_fr": "L'Espagne est un pays d'Europe du Sud connu pour sa culture, sa gastronomie et ses plages.",
+    "description_en": "Spain is a Southern European country known for its culture, cuisine, and beaches.",
+    "description_ar": "إسبانيا هي دولة في جنوب أوروبا مشهورة بثقافتها ومطبخها وشواطئها.",
+    "src": "/assets/puzzles/8/espagne.png"
+  },
+  {
+    "id": 58,
+    "title_fr": "Estonie",
+    "title_en": "Estonia",
+    "title_ar": "إستونيا",
+    "description_fr": "L'Estonie est un pays d'Europe du Nord connu pour ses forêts, ses lacs et sa technologie avancée.",
+    "description_en": "Estonia is a Northern European country known for its forests, lakes, and advanced technology.",
+    "description_ar": "إستونيا هي دولة في شمال أوروبا مشهورة بغاباتها وبحيراتها وتقنيتها المتقدمة.",
+    "src": "/assets/puzzles/8/estonie.png"
+  },
+  {
+    "id": 59,
+    "title_fr": "Eswatini",
+    "title_en": "Eswatini",
+    "title_ar": "إسواتيني",
+    "description_fr": "Eswatini est un petit pays d'Afrique australe connu pour ses montagnes, sa culture et ses réserves naturelles.",
+    "description_en": "Eswatini is a small Southern African country known for its mountains, culture, and nature reserves.",
+    "description_ar": "إسواتيني هي دولة صغيرة في جنوب إفريقيا مشهورة بجبالها وثقافتها والمحميات الطبيعية.",
+    "src": "/assets/puzzles/8/eswatini.png"
+  },
+  {
+    "id": 60,
+    "title_fr": "États-Unis",
+    "title_en": "United States",
+    "title_ar": "الولايات المتحدة",
+    "description_fr": "Les États-Unis sont un pays d'Amérique du Nord connu pour sa puissance économique, sa culture et sa diversité.",
+    "description_en": "The United States is a North American country known for its economic power, culture, and diversity.",
+    "description_ar": "الولايات المتحدة هي دولة في أمريكا الشمالية مشهورة بقوتها الاقتصادية وثقافتها وتنوعها.",
+    "src": "/assets/puzzles/8/etats-unis.png"
+  },
+  {
+    "id": 61,
+    "title_fr": "Éthiopie",
+    "title_en": "Ethiopia",
+    "title_ar": "إثيوبيا",
+    "description_fr": "L'Éthiopie est un pays d'Afrique de l'Est avec une histoire ancienne, des montagnes et une culture riche.",
+    "description_en": "Ethiopia is an East African country with ancient history, mountains, and rich culture.",
+    "description_ar": "إثيوبيا هي دولة في شرق إفريقيا ذات تاريخ قديم وجبال وثقافة غنية.",
+    "src": "/assets/puzzles/8/ethiopie.png"
+  },
+  {
+    "id": 62,
+    "title_fr": "Fidji",
+    "title_en": "Fiji",
+    "title_ar": "فيجي",
+    "description_fr": "Les Fidji sont un archipel du Pacifique Sud connu pour ses plages, ses lagons et son tourisme.",
+    "description_en": "Fiji is a South Pacific archipelago known for its beaches, lagoons, and tourism.",
+    "description_ar": "فيجي هي أرخبيل في جنوب المحيط الهادئ مشهورة بشواطئها وبحيراتها السياحية.",
+    "src": "/assets/puzzles/8/fidji.png"
+  },
+  {
+    "id": 63,
+    "title_fr": "Finlande",
+    "title_en": "Finland",
+    "title_ar": "فنلندا",
+    "description_fr": "La Finlande est un pays d'Europe du Nord connu pour ses lacs, ses forêts et sa qualité de vie.",
+    "description_en": "Finland is a Northern European country known for its lakes, forests, and quality of life.",
+    "description_ar": "فنلندا هي دولة في شمال أوروبا مشهورة ببحيراتها وغاباتها وجودة الحياة فيها.",
+    "src": "/assets/puzzles/8/finlande.png"
+  },
+  {
+    "id": 64,
+    "title_fr": "France",
+    "title_en": "France",
+    "title_ar": "فرنسا",
+    "description_fr": "La France est un pays d'Europe de l'Ouest célèbre pour sa culture, sa gastronomie et ses monuments historiques.",
+    "description_en": "France is a Western European country famous for its culture, cuisine, and historic landmarks.",
+    "description_ar": "فرنسا هي دولة في غرب أوروبا مشهورة بثقافتها ومطبخها ومعالمها التاريخية.",
+    "src": "/assets/puzzles/8/france.png"
+  },
+  {
+    "id": 65,
+    "title_fr": "Gabon",
+    "title_en": "Gabon",
+    "title_ar": "الغابون",
+    "description_fr": "Le Gabon est un pays d'Afrique centrale connu pour ses forêts tropicales et sa faune.",
+    "description_en": "Gabon is a Central African country known for its tropical forests and wildlife.",
+    "description_ar": "الغابون هي دولة في وسط إفريقيا مشهورة بغاباتها الاستوائية وحياتها البرية.",
+    "src": "/assets/puzzles/8/gabon.png"
+  },
+  {
+    "id": 66,
+    "title_fr": "Gambie",
+    "title_en": "Gambia",
+    "title_ar": "غامبيا",
+    "description_fr": "La Gambie est un petit pays d'Afrique de l'Ouest traversé par le fleuve Gambie et connu pour sa culture.",
+    "description_en": "Gambia is a small West African country crossed by the Gambia River and known for its culture.",
+    "description_ar": "غامبيا هي دولة صغيرة في غرب إفريقيا يعبرها نهر غامبيا ومشهورة بثقافتها.",
+    "src": "/assets/puzzles/8/gambie.png"
+  },
+  {
+    "id": 67,
+    "title_fr": "Géorgie",
+    "title_en": "Georgia",
+    "title_ar": "جورجيا",
+    "description_fr": "La Géorgie est un pays du Caucase avec des montagnes, une histoire ancienne et une culture riche.",
+    "description_en": "Georgia is a Caucasus country with mountains, ancient history, and rich culture.",
+    "description_ar": "جورجيا هي دولة في القوقاز بها جبال وتاريخ قديم وثقافة غنية.",
+    "src": "/assets/puzzles/8/georgie.png"
+  },
+  {
+    "id": 68,
+    "title_fr": "Ghana",
+    "title_en": "Ghana",
+    "title_ar": "غانا",
+    "description_fr": "Le Ghana est un pays d'Afrique de l'Ouest connu pour son histoire, ses plages et sa culture.",
+    "description_en": "Ghana is a West African country known for its history, beaches, and culture.",
+    "description_ar": "غانا هي دولة في غرب إفريقيا مشهورة بتاريخها وشواطئها وثقافتها.",
+    "src": "/assets/puzzles/8/ghana.png"
+  },
+  {
+    "id": 69,
+    "title_fr": "Grèce",
+    "title_en": "Greece",
+    "title_ar": "اليونان",
+    "description_fr": "La Grèce est un pays d'Europe du Sud connu pour son histoire antique, ses îles et sa culture.",
+    "description_en": "Greece is a Southern European country known for its ancient history, islands, and culture.",
+    "description_ar": "اليونان هي دولة في جنوب أوروبا مشهورة بتاريخها القديم وجزرها وثقافتها.",
+    "src": "/assets/puzzles/8/grece.png"
+  },
+  {
+    "id": 70,
+    "title_fr": "Grenade",
+    "title_en": "Grenada",
+    "title_ar": "غرينادا",
+    "description_fr": "Grenade est une île des Caraïbes connue pour ses épices, ses plages et son climat tropical.",
+    "description_en": "Grenada is a Caribbean island known for its spices, beaches, and tropical climate.",
+    "description_ar": "غرينادا هي جزيرة في الكاريبي مشهورة بتوابلها وشواطئها ومناخها الاستوائي.",
+    "src": "/assets/puzzles/8/grenade.png"
+  },
+  {
+    "id": 71,
+    "title_fr": "Guatemala",
+    "title_en": "Guatemala",
+    "title_ar": "غواتيمالا",
+    "description_fr": "Le Guatemala est un pays d'Amérique centrale connu pour ses volcans, ses lacs et sa culture maya.",
+    "description_en": "Guatemala is a Central American country known for its volcanoes, lakes, and Mayan culture.",
+    "description_ar": "غواتيمالا هي دولة في أمريكا الوسطى مشهورة بالبراكين والبحيرات وثقافتها المايا.",
+    "src": "/assets/puzzles/8/guatemala.png"
+  },
+  {
+    "id": 72,
+    "title_fr": "Guinée",
+    "title_en": "Guinea",
+    "title_ar": "غينيا",
+    "description_fr": "La Guinée est un pays d'Afrique de l'Ouest connu pour ses montagnes, ses rivières et sa culture musicale.",
+    "description_en": "Guinea is a West African country known for its mountains, rivers, and musical culture.",
+    "description_ar": "غينيا هي دولة في غرب إفريقيا مشهورة بجبالها وأنهارها وثقافتها الموسيقية.",
+    "src": "/assets/puzzles/8/guinee.png"
+  },
+  {
+    "id": 73,
+    "title_fr": "Guinée-Bissau",
+    "title_en": "Guinea-Bissau",
+    "title_ar": "غينيا بيساو",
+    "description_fr": "La Guinée-Bissau est un pays d'Afrique de l'Ouest connu pour ses îles et sa diversité culturelle.",
+    "description_en": "Guinea-Bissau is a West African country known for its islands and cultural diversity.",
+    "description_ar": "غينيا بيساو هي دولة في غرب إفريقيا مشهورة بجزرها وتنوعها الثقافي.",
+    "src": "/assets/puzzles/8/guinee-bissau.png"
+  },
+  {
+    "id": 74,
+    "title_fr": "Guinée équatoriale",
+    "title_en": "Equatorial Guinea",
+    "title_ar": "غينيا الاستوائية",
+    "description_fr": "La Guinée équatoriale est un pays d'Afrique centrale avec des forêts tropicales et du pétrole.",
+    "description_en": "Equatorial Guinea is a Central African country with tropical forests and oil.",
+    "description_ar": "غينيا الاستوائية هي دولة في وسط إفريقيا بها غابات استوائية ونفط.",
+    "src": "/assets/puzzles/8/guinee_equatoriale.png"
+  },
+  {
+    "id": 75,
+    "title_fr": "Guyana",
+    "title_en": "Guyana",
+    "title_ar": "غيانا",
+    "description_fr": "Le Guyana est un pays d'Amérique du Sud avec des forêts tropicales et des rivières.",
+    "description_en": "Guyana is a South American country with tropical forests and rivers.",
+    "description_ar": "غيانا هي دولة في أمريكا الجنوبية بها غابات استوائية وأنهار.",
+    "src": "/assets/puzzles/8/guyana.png"
+  },
+  {
+    "id": 76,
+    "title_fr": "Haïti",
+    "title_en": "Haiti",
+    "title_ar": "هايتي",
+    "description_fr": "Haïti est un pays des Caraïbes connu pour son histoire, sa culture et sa musique.",
+    "description_en": "Haiti is a Caribbean country known for its history, culture, and music.",
+    "description_ar": "هايتي هي دولة في الكاريبي مشهورة بتاريخها وثقافتها وموسيقاها.",
+    "src": "/assets/puzzles/8/haiti.png"
+  },
+  {
+    "id": 77,
+    "title_fr": "Honduras",
+    "title_en": "Honduras",
+    "title_ar": "هندوراس",
+    "description_fr": "Le Honduras est un pays d'Amérique centrale connu pour ses plages, ses forêts et ses sites mayas.",
+    "description_en": "Honduras is a Central American country known for its beaches, forests, and Mayan sites.",
+    "description_ar": "هندوراس هي دولة في أمريكا الوسطى مشهورة بشواطئها وغاباتها ومواقعها المايا.",
+    "src": "/assets/puzzles/8/honduras.png"
+  },
+  {
+    "id": 78,
+    "title_fr": "Hongrie",
+    "title_en": "Hungary",
+    "title_ar": "المجر",
+    "description_fr": "La Hongrie est un pays d'Europe centrale connu pour ses villes historiques, ses thermes et son Danube.",
+    "description_en": "Hungary is a Central European country known for its historic cities, thermal baths, and the Danube River.",
+    "description_ar": "المجر هي دولة في وسط أوروبا مشهورة بمدنها التاريخية والحمامات الحرارية ونهر الدانوب.",
+    "src": "/assets/puzzles/8/hongrie.png"
+  },
+  {
+    "id": 79,
+    "title_fr": "Inde",
+    "title_en": "India",
+    "title_ar": "الهند",
+    "description_fr": "L'Inde est un pays d'Asie du Sud célèbre pour sa diversité culturelle, sa cuisine et son histoire.",
+    "description_en": "India is a South Asian country famous for its cultural diversity, cuisine, and history.",
+    "description_ar": "الهند هي دولة في جنوب آسيا مشهورة بتنوعها الثقافي ومطبخها وتاريخها.",
+    "src": "/assets/puzzles/8/inde.png"
+  },
+  {
+    "id": 80,
+    "title_fr": "Indonésie",
+    "title_en": "Indonesia",
+    "title_ar": "إندونيسيا",
+    "description_fr": "L'Indonésie est un pays d'Asie du Sud-Est composé de milliers d'îles avec une biodiversité riche.",
+    "description_en": "Indonesia is a Southeast Asian country made up of thousands of islands with rich biodiversity.",
+    "description_ar": "إندونيسيا هي دولة في جنوب شرق آسيا تتكون من آلاف الجزر بها تنوع بيولوجي غني.",
+    "src": "/assets/puzzles/8/indonesie.png"
+  },
+  {
+    "id": 81,
+    "title_fr": "Irak",
+    "title_en": "Iraq",
+    "title_ar": "العراق",
+    "description_fr": "L'Irak est un pays du Moyen-Orient connu pour son histoire ancienne, ses rivières et ses sites archéologiques.",
+    "description_en": "Iraq is a Middle Eastern country known for its ancient history, rivers, and archaeological sites.",
+    "description_ar": "العراق هي دولة في الشرق الأوسط مشهورة بتاريخها القديم وأنهارها ومواقعها الأثرية.",
+    "src": "/assets/puzzles/8/irak.png"
+  },
+  {
+    "id": 82,
+    "title_fr": "Iran",
+    "title_en": "Iran",
+    "title_ar": "إيران",
+    "description_fr": "L'Iran est un pays du Moyen-Orient riche en histoire, en culture et en architecture.",
+    "description_en": "Iran is a Middle Eastern country rich in history, culture, and architecture.",
+    "description_ar": "إيران هي دولة في الشرق الأوسط غنية بالتاريخ والثقافة والهندسة المعمارية.",
+    "src": "/assets/puzzles/8/iran.png"
+  },
+  {
+    "id": 83,
+    "title_fr": "Irlande",
+    "title_en": "Ireland",
+    "title_ar": "أيرلندا",
+    "description_fr": "L'Irlande est un pays d'Europe du Nord-Ouest connu pour ses paysages verts, sa musique et ses légendes celtiques.",
+    "description_en": "Ireland is a Northwestern European country known for its green landscapes, music, and Celtic legends.",
+    "description_ar": "أيرلندا هي دولة في شمال غرب أوروبا مشهورة بمناظرها الخضراء وموسيقاها وأساطيرها السلتية.",
+    "src": "/assets/puzzles/8/irlande.png"
+  },
+  {
+    "id": 84,
+    "title_fr": "Islande",
+    "title_en": "Iceland",
+    "title_ar": "أيسلندا",
+    "description_fr": "L'Islande est un pays nordique célèbre pour ses volcans, glaciers et sources chaudes.",
+    "description_en": "Iceland is a Nordic country famous for its volcanoes, glaciers, and hot springs.",
+    "description_ar": "أيسلندا هي دولة شمالية مشهورة ببركاناتها وانهارها الجليدية والينابيع الساخنة.",
+    "src": "/assets/puzzles/8/islande.png"
+  },
+  {
+    "id": 85,
+    "title_fr": "Palestine",
+    "title_en": "Palestine",
+    "title_ar": "فلسطين",
+    "description_fr": "La Palestine est une région du Moyen-Orient avec une histoire riche et des sites religieux importants.",
+    "description_en": "Palestine is a Middle Eastern region with rich history and important religious sites.",
+    "description_ar": "فلسطين هي منطقة في الشرق الأوسط ذات تاريخ غني ومواقع دينية هامة.",
+    "src": "/assets/puzzles/8/palestine.png"
+  },
+  {
+    "id": 86,
+    "title_fr": "Italie",
+    "title_en": "Italy",
+    "title_ar": "إيطاليا",
+    "description_fr": "L'Italie est un pays d'Europe du Sud célèbre pour sa cuisine, son art et ses monuments historiques.",
+    "description_en": "Italy is a Southern European country famous for its cuisine, art, and historic landmarks.",
+    "description_ar": "إيطاليا هي دولة في جنوب أوروبا مشهورة بمطبخها وفنها ومعالمها التاريخية.",
+    "src": "/assets/puzzles/8/italie.png"
+  },
+  {
+    "id": 87,
+    "title_fr": "Jamaïque",
+    "title_en": "Jamaica",
+    "title_ar": "جامايكا",
+    "description_fr": "La Jamaïque est une île des Caraïbes célèbre pour sa musique reggae, ses plages et sa culture.",
+    "description_en": "Jamaica is a Caribbean island famous for its reggae music, beaches, and culture.",
+    "description_ar": "جامايكا هي جزيرة في الكاريبي مشهورة بموسيقى الريغي وشواطئها وثقافتها.",
+    "src": "/assets/puzzles/8/jamaique.png"
+  },
+  {
+    "id": 88,
+    "title_fr": "Japon",
+    "title_en": "Japan",
+    "title_ar": "اليابان",
+    "description_fr": "Le Japon est un pays d'Asie de l'Est connu pour sa technologie, sa culture traditionnelle et ses cerisiers en fleurs.",
+    "description_en": "Japan is an East Asian country known for its technology, traditional culture, and cherry blossoms.",
+    "description_ar": "اليابان هي دولة في شرق آسيا مشهورة بتقنيتها وثقافتها التقليدية وأزهار الكرز.",
+    "src": "/assets/puzzles/8/japon.png"
+  },
+  {
+    "id": 89,
+    "title_fr": "Jordanie",
+    "title_en": "Jordan",
+    "title_ar": "الأردن",
+    "description_fr": "La Jordanie est un pays du Moyen-Orient célèbre pour Petra, le désert du Wadi Rum et la mer Morte.",
+    "description_en": "Jordan is a Middle Eastern country famous for Petra, the Wadi Rum desert, and the Dead Sea.",
+    "description_ar": "الأردن هي دولة في الشرق الأوسط مشهورة ببترا وصحراء وادي رم والبحر الميت.",
+    "src": "/assets/puzzles/8/jordanie.png"
+  },
+  {
+    "id": 90,
+    "title_fr": "Kazakhstan",
+    "title_en": "Kazakhstan",
+    "title_ar": "كازاخستان",
+    "description_fr": "Le Kazakhstan est un pays d'Asie centrale connu pour ses steppes, ses montagnes et sa culture nomade.",
+    "description_en": "Kazakhstan is a Central Asian country known for its steppes, mountains, and nomadic culture.",
+    "description_ar": "كازاخستان هي دولة في آسيا الوسطى مشهورة بسهولها وجبالها وثقافتها البدوية.",
+    "src": "/assets/puzzles/8/kazakhstan.png"
+  },
+  {
+    "id": 91,
+    "title_fr": "Kenya",
+    "title_en": "Kenya",
+    "title_ar": "كينيا",
+    "description_fr": "Le Kenya est un pays d'Afrique de l'Est célèbre pour ses safaris, sa faune et ses paysages variés.",
+    "description_en": "Kenya is an East African country famous for its safaris, wildlife, and diverse landscapes.",
+    "description_ar": "كينيا هي دولة في شرق إفريقيا مشهورة بسفاريها وحياتها البرية ومناظرها المتنوعة.",
+    "src": "/assets/puzzles/8/kenya.png"
+  },
+  {
+    "id": 92,
+    "title_fr": "Kirghizistan",
+    "title_en": "Kyrgyzstan",
+    "title_ar": "قرغيزستان",
+    "description_fr": "Le Kirghizistan est un pays d'Asie centrale connu pour ses montagnes, lacs et culture nomade.",
+    "description_en": "Kyrgyzstan is a Central Asian country known for its mountains, lakes, and nomadic culture.",
+    "description_ar": "قرغيزستان هي دولة في آسيا الوسطى مشهورة بجبالها وبحيراتها وثقافتها البدوية.",
+    "src": "/assets/puzzles/8/kirghizistan.png"
+  },
+  {
+    "id": 93,
+    "title_fr": "Kiribati",
+    "title_en": "Kiribati",
+    "title_ar": "كيريباتي",
+    "description_fr": "Kiribati est un pays insulaire du Pacifique central connu pour ses atolls et son climat tropical.",
+    "description_en": "Kiribati is a central Pacific island country known for its atolls and tropical climate.",
+    "description_ar": "كيريباتي هي دولة جزرية في وسط المحيط الهادئ مشهورة بأتولاها ومناخها الاستوائي.",
+    "src": "/assets/puzzles/8/kiribati.png"
+  },
+  {
+    "id": 94,
+    "title_fr": "Koweït",
+    "title_en": "Kuwait",
+    "title_ar": "الكويت",
+    "description_fr": "Le Koweït est un pays du Moyen-Orient connu pour son pétrole, ses gratte-ciels et son économie moderne.",
+    "description_en": "Kuwait is a Middle Eastern country known for its oil, skyscrapers, and modern economy.",
+    "description_ar": "الكويت هي دولة في الشرق الأوسط مشهورة بالنفط وناطحات السحاب واقتصادها الحديث.",
+    "src": "/assets/puzzles/8/koweit.png"
+  },
+  {
+    "id": 95,
+    "title_fr": "Laos",
+    "title_en": "Laos",
+    "title_ar": "لاوس",
+    "description_fr": "Le Laos est un pays d'Asie du Sud-Est connu pour ses montagnes, rivières et temples bouddhistes.",
+    "description_en": "Laos is a Southeast Asian country known for its mountains, rivers, and Buddhist temples.",
+    "description_ar": "لاوس هي دولة في جنوب شرق آسيا مشهورة بجبالها وأنهارها ومعابدها البوذية.",
+    "src": "/assets/puzzles/8/laos.png"
+  },
+  {
+    "id": 96,
+    "title_fr": "Lesotho",
+    "title_en": "Lesotho",
+    "title_ar": "ليسوتو",
+    "description_fr": "Le Lesotho est un petit pays enclavé en Afrique australe connu pour ses montagnes et villages traditionnels.",
+    "description_en": "Lesotho is a small landlocked country in Southern Africa known for its mountains and traditional villages.",
+    "description_ar": "ليسوتو هي دولة صغيرة محاطة بدول أخرى في جنوب إفريقيا مشهورة بجبالها وقرىها التقليدية.",
+    "src": "/assets/puzzles/8/lesotho.png"
+  },
+  {
+    "id": 97,
+    "title_fr": "Lettonie",
+    "title_en": "Latvia",
+    "title_ar": "لاتفيا",
+    "description_fr": "La Lettonie est un pays d'Europe du Nord connu pour ses forêts, sa côte et sa culture historique.",
+    "description_en": "Latvia is a Northern European country known for its forests, coast, and historic culture.",
+    "description_ar": "لاتفيا هي دولة في شمال أوروبا مشهورة بغاباتها وساحلها وثقافتها التاريخية.",
+    "src": "/assets/puzzles/8/lettonie.png"
+  },
+  {
+    "id": 98,
+    "title_fr": "Liban",
+    "title_en": "Lebanon",
+    "title_ar": "لبنان",
+    "description_fr": "Le Liban est un pays du Moyen-Orient célèbre pour ses montagnes, sa culture et sa cuisine.",
+    "description_en": "Lebanon is a Middle Eastern country famous for its mountains, culture, and cuisine.",
+    "description_ar": "لبنان هي دولة في الشرق الأوسط مشهورة بجبالها وثقافتها ومطبخها.",
+    "src": "/assets/puzzles/8/liban.png"
+  },
+  {
+    "id": 99,
+    "title_fr": "Libéria",
+    "title_en": "Liberia",
+    "title_ar": "ليبيريا",
+    "description_fr": "Le Libéria est un pays d'Afrique de l'Ouest connu pour son histoire, ses plages et sa forêt tropicale.",
+    "description_en": "Liberia is a West African country known for its history, beaches, and tropical forests.",
+    "description_ar": "ليبيريا هي دولة في غرب إفريقيا مشهورة بتاريخها وشواطئها وغاباتها الاستوائية.",
+    "src": "/assets/puzzles/8/liberia.png"
+  },
+  {
+    "id": 100,
+    "title_fr": "Libye",
+    "title_en": "Libya",
+    "title_ar": "ليبيا",
+    "description_fr": "La Libye est un pays d'Afrique du Nord avec un désert étendu et une riche histoire antique.",
+    "description_en": "Libya is a North African country with vast deserts and rich ancient history.",
+    "description_ar": "ليبيا هي دولة في شمال إفريقيا بها صحارى واسعة وتاريخ قديم غني.",
+    "src": "/assets/puzzles/8/libye.png"
+  },
+  {
+    "id": 101,
+    "title_fr": "Liechtenstein",
+    "title_en": "Liechtenstein",
+    "title_ar": "ليختنشتاين",
+    "description_fr": "Le Liechtenstein est un petit pays d'Europe centrale connu pour ses montagnes et son château médiéval.",
+    "description_en": "Liechtenstein is a small Central European country known for its mountains and medieval castle.",
+    "description_ar": "ليختنشتاين هي دولة صغيرة في وسط أوروبا مشهورة بجبالها وقلعتها القديمة.",
+    "src": "/assets/puzzles/8/liechtenstein.png"
+  },
+  {
+    "id": 102,
+    "title_fr": "Lituanie",
+    "title_en": "Lithuania",
+    "title_ar": "ليتوانيا",
+    "description_fr": "La Lituanie est un pays d'Europe du Nord connu pour ses forêts, ses lacs et sa culture historique.",
+    "description_en": "Lithuania is a Northern European country known for its forests, lakes, and historic culture.",
+    "description_ar": "ليتوانيا هي دولة في شمال أوروبا مشهورة بغاباتها وبحيراتها وثقافتها التاريخية.",
+    "src": "/assets/puzzles/8/lituanie.png"
+  },
+  {
+    "id": 103,
+    "title_fr": "Luxembourg",
+    "title_en": "Luxembourg",
+    "title_ar": "لوكسمبورغ",
+    "description_fr": "Le Luxembourg est un petit pays d'Europe occidentale connu pour sa richesse, ses châteaux et ses vallées.",
+    "description_en": "Luxembourg is a small Western European country known for its wealth, castles, and valleys.",
+    "description_ar": "لوكسمبورغ هي دولة صغيرة في غرب أوروبا مشهورة بثروتها وقلعتها ووديانها.",
+    "src": "/assets/puzzles/8/luxembourg.png"
+  },
+  {
+    "id": 104,
+    "title_fr": "Macédoine du Nord",
+    "title_en": "North Macedonia",
+    "title_ar": "مقدونيا الشمالية",
+    "description_fr": "La Macédoine du Nord est un pays des Balkans connu pour ses montagnes, lacs et sites historiques.",
+    "description_en": "North Macedonia is a Balkan country known for its mountains, lakes, and historic sites.",
+    "description_ar": "مقدونيا الشمالية هي دولة في البلقان مشهورة بجبالها وبحيراتها ومواقعها التاريخية.",
+    "src": "/assets/puzzles/8/macedoine_du_nord.png"
+  },
+  {
+    "id": 105,
+    "title_fr": "Madagascar",
+    "title_en": "Madagascar",
+    "title_ar": "مدغشقر",
+    "description_fr": "Madagascar est une île de l'océan Indien connue pour sa biodiversité unique et ses lémuriens.",
+    "description_en": "Madagascar is an island in the Indian Ocean known for its unique biodiversity and lemurs.",
+    "description_ar": "مدغشقر هي جزيرة في المحيط الهندي مشهورة بتنوعها البيولوجي الفريد والليمور.",
+    "src": "/assets/puzzles/8/madagascar.png"
+  },
+  {
+    "id": 106,
+    "title_fr": "Malaisie",
+    "title_en": "Malaysia",
+    "title_ar": "ماليزيا",
+    "description_fr": "La Malaisie est un pays d'Asie du Sud-Est connu pour ses plages, forêts tropicales et diversité culturelle.",
+    "description_en": "Malaysia is a Southeast Asian country known for its beaches, tropical forests, and cultural diversity.",
+    "description_ar": "ماليزيا هي دولة في جنوب شرق آسيا مشهورة بشواطئها وغاباتها الاستوائية وتنوعها الثقافي.",
+    "src": "/assets/puzzles/8/malaisie.png"
+  },
+  {
+    "id": 107,
+    "title_fr": "Malawi",
+    "title_en": "Malawi",
+    "title_ar": "مالاوي",
+    "description_fr": "Le Malawi est un pays d'Afrique australe connu pour le lac Malawi et ses paysages pittoresques.",
+    "description_en": "Malawi is a Southern African country known for Lake Malawi and its scenic landscapes.",
+    "description_ar": "مالاوي هي دولة في جنوب إفريقيا مشهورة ببحيرة ملاوي ومناظرها الخلابة.",
+    "src": "/assets/puzzles/8/malawi.png"
+  },
+  {
+    "id": 108,
+    "title_fr": "Maldives",
+    "title_en": "Maldives",
+    "title_ar": "جزر المالديف",
+    "description_fr": "Les Maldives sont un archipel de l'océan Indien connu pour ses plages, ses lagons et ses stations balnéaires.",
+    "description_en": "The Maldives is an Indian Ocean archipelago known for its beaches, lagoons, and resorts.",
+    "description_ar": "جزر المالديف هي أرخبيل في المحيط الهندي مشهورة بشواطئها وبحيراتها ومنتجعاتها السياحية.",
+    "src": "/assets/puzzles/8/maldives.png"
+  },
+  {
+    "id": 109,
+    "title_fr": "Mali",
+    "title_en": "Mali",
+    "title_ar": "مالي",
+    "description_fr": "Le Mali est un pays d'Afrique de l'Ouest connu pour le désert du Sahara, le fleuve Niger et sa musique.",
+    "description_en": "Mali is a West African country known for the Sahara desert, the Niger River, and its music.",
+    "description_ar": "مالي هي دولة في غرب إفريقيا مشهورة بصحراء الصحراء ونهر النيجر وموسيقاها.",
+    "src": "/assets/puzzles/8/mali.png"
+  },
+  {
+    "id": 110,
+    "title_fr": "Malte",
+    "title_en": "Malta",
+    "title_ar": "مالطا",
+    "description_fr": "Malte est un pays insulaire en Méditerranée connu pour ses villes historiques, ses temples et ses plages.",
+    "description_en": "Malta is an island country in the Mediterranean known for its historic cities, temples, and beaches.",
+    "description_ar": "مالطا هي دولة جزيرية في البحر المتوسط مشهورة بمدنها التاريخية ومعابدها وشواطئها.",
+    "src": "/assets/puzzles/8/malte.png"
+  },
+  {
+    "id": 111,
+    "title_fr": "Maroc",
+    "title_en": "Morocco",
+    "title_ar": "المغرب",
+    "description_fr": "Le Maroc est un pays d'Afrique du Nord connu pour ses villes impériales, ses montagnes et ses plages.",
+    "description_en": "Morocco is a North African country known for its imperial cities, mountains, and beaches.",
+    "description_ar": "المغرب هو بلد في شمال إفريقيا مشهور بمدنه الإمبراطورية وجباله وشواطئه.",
+    "src": "/assets/puzzles/8/maroc.png"
+  },
+  {
+    "id": 112,
+    "title_fr": "Marshall (îles)",
+    "title_en": "Marshall Islands",
+    "title_ar": "جزر مارشال",
+    "description_fr": "Les îles Marshall sont un pays insulaire du Pacifique connu pour ses atolls et sa culture océanienne.",
+    "description_en": "The Marshall Islands is a Pacific island country known for its atolls and Oceanian culture.",
+    "description_ar": "جزر مارشال هي دولة جزرية في المحيط الهادئ مشهورة بأتولاها وثقافتها الأوقيانية.",
+    "src": "/assets/puzzles/8/marshall_iles.png"
+  },
+  {
+    "id": 113,
+    "title_fr": "Maurice",
+    "title_en": "Mauritius",
+    "title_ar": "موريشيوس",
+    "description_fr": "L'île Maurice est un pays insulaire de l'océan Indien connu pour ses plages, lagons et culture créole.",
+    "description_en": "Mauritius is an Indian Ocean island country known for its beaches, lagoons, and Creole culture.",
+    "description_ar": "موريشيوس هي جزيرة في المحيط الهندي مشهورة بشواطئها وبحيراتها وثقافتها الكريولية.",
+    "src": "/assets/puzzles/8/maurice.png"
+  },
+  {
+    "id": 114,
+    "title_fr": "Mauritanie",
+    "title_en": "Mauritania",
+    "title_ar": "موريتانيا",
+    "description_fr": "La Mauritanie est un pays d'Afrique de l'Ouest connu pour le désert du Sahara et sa culture nomade.",
+    "description_en": "Mauritania is a West African country known for the Sahara desert and its nomadic culture.",
+    "description_ar": "موريتانيا هي دولة في غرب إفريقيا مشهورة بصحراء الصحراء وثقافتها البدوية.",
+    "src": "/assets/puzzles/8/mauritanie.png"
+  },
+  {
+    "id": 115,
+    "title_fr": "Mexique",
+    "title_en": "Mexico",
+    "title_ar": "المكسيك",
+    "description_fr": "Le Mexique est un pays d'Amérique du Nord connu pour sa culture, sa cuisine et ses sites archéologiques.",
+    "description_en": "Mexico is a North American country known for its culture, cuisine, and archaeological sites.",
+    "description_ar": "المكسيك هي دولة في أمريكا الشمالية مشهورة بثقافتها ومأكولاتها ومواقعها الأثرية.",
+    "src": "/assets/puzzles/8/mexique.png"
+  },
+  {
+    "id": 116,
+    "title_fr": "Micronésie",
+    "title_en": "Micronesia",
+    "title_ar": "ميكرونيسيا",
+    "description_fr": "La Micronésie est un pays insulaire du Pacifique connu pour ses atolls, sa culture et sa biodiversité marine.",
+    "description_en": "Micronesia is a Pacific island country known for its atolls, culture, and marine biodiversity.",
+    "description_ar": "ميكرونيسيا هي دولة جزرية في المحيط الهادئ مشهورة بأتولاها وثقافتها وتنوعها البيولوجي البحري.",
+    "src": "/assets/puzzles/8/micronésie.png"
+  },
+  {
+    "id": 117,
+    "title_fr": "Moldavie",
+    "title_en": "Moldova",
+    "title_ar": "مولدوفا",
+    "description_fr": "La Moldavie est un pays d'Europe de l'Est connu pour ses vignobles, collines et monastères.",
+    "description_en": "Moldova is an Eastern European country known for its vineyards, hills, and monasteries.",
+    "description_ar": "مولدوفا هي دولة في شرق أوروبا مشهورة بمزارع الكروم والتلال والأديرة.",
+    "src": "/assets/puzzles/8/moldavie.png"
+  },
+  {
+    "id": 118,
+    "title_fr": "Monaco",
+    "title_en": "Monaco",
+    "title_ar": "موناكو",
+    "description_fr": "Monaco est une petite principauté européenne connue pour son luxe, son casino et ses événements sportifs.",
+    "description_en": "Monaco is a small European principality known for its luxury, casino, and sporting events.",
+    "description_ar": "موناكو هي إمارة صغيرة في أوروبا مشهورة بفخامتها وكازينوها وفعالياتها الرياضية.",
+    "src": "/assets/puzzles/8/monaco.png"
+  },
+  {
+    "id": 119,
+    "title_fr": "Mongolie",
+    "title_en": "Mongolia",
+    "title_ar": "منغوليا",
+    "description_fr": "La Mongolie est un pays d'Asie centrale connu pour ses steppes, sa culture nomade et Gengis Khan.",
+    "description_en": "Mongolia is a Central Asian country known for its steppes, nomadic culture, and Genghis Khan.",
+    "description_ar": "منغوليا هي دولة في آسيا الوسطى مشهورة بسهولها وثقافتها البدوية وتاريخ جنكيز خان.",
+    "src": "/assets/puzzles/8/mongolie.png"
+  },
+  {
+    "id": 120,
+    "title_fr": "Monténégro",
+    "title_en": "Montenegro",
+    "title_ar": "الجبل الأسود",
+    "description_fr": "Le Monténégro est un pays des Balkans connu pour ses montagnes, ses côtes et ses villes médiévales.",
+    "description_en": "Montenegro is a Balkan country known for its mountains, coast, and medieval towns.",
+    "description_ar": "الجبل الأسود هي دولة في البلقان مشهورة بجبالها وساحلها ومدنها القديمة.",
+    "src": "/assets/puzzles/8/montenegro.png"
+  },
+  {
+    "id": 121,
+    "title_fr": "Mozambique",
+    "title_en": "Mozambique",
+    "title_ar": "موزمبيق",
+    "description_fr": "Le Mozambique est un pays d'Afrique australe connu pour ses plages, sa faune et ses parcs nationaux.",
+    "description_en": "Mozambique is a Southern African country known for its beaches, wildlife, and national parks.",
+    "description_ar": "موزمبيق هي دولة في جنوب إفريقيا مشهورة بشواطئها وحياتها البرية والمتنزهات الوطنية.",
+    "src": "/assets/puzzles/8/mozambique.png"
+  },
+  {
+    "id": 122,
+    "title_fr": "Namibie",
+    "title_en": "Namibia",
+    "title_ar": "ناميبيا",
+    "description_fr": "La Namibie est un pays d'Afrique australe connu pour ses déserts, ses dunes et sa faune unique.",
+    "description_en": "Namibia is a Southern African country known for its deserts, dunes, and unique wildlife.",
+    "description_ar": "ناميبيا هي دولة في جنوب إفريقيا مشهورة بصحاريها وكثبانها وحياتها البرية الفريدة.",
+    "src": "/assets/puzzles/8/namibie.png"
+  },
+  {
+    "id": 123,
+    "title_fr": "Nauru",
+    "title_en": "Nauru",
+    "title_ar": "ناورو",
+    "description_fr": "Nauru est une petite île du Pacifique connue pour son phosphate et sa taille réduite.",
+    "description_en": "Nauru is a small Pacific island known for its phosphate and small size.",
+    "description_ar": "ناورو هي جزيرة صغيرة في المحيط الهادئ مشهورة بفوسفاتها وحجمها الصغير.",
+    "src": "/assets/puzzles/8/nauru.png"
+  },
+  {
+    "id": 124,
+    "title_fr": "Népal",
+    "title_en": "Nepal",
+    "title_ar": "نيبال",
+    "description_fr": "Le Népal est un pays d'Asie du Sud connu pour l'Himalaya, y compris le mont Everest, et sa culture bouddhiste et hindoue.",
+    "description_en": "Nepal is a South Asian country known for the Himalayas, including Mount Everest, and its Buddhist and Hindu culture.",
+    "description_ar": "نيبال هي دولة في جنوب آسيا مشهورة بالهيمالايا بما في ذلك جبل إيفرست وثقافتها البوذية والهندوسية.",
+    "src": "/assets/puzzles/8/nepal.png"
+  },
+  {
+    "id": 125,
+    "title_fr": "Nicaragua",
+    "title_en": "Nicaragua",
+    "title_ar": "نيكاراغوا",
+    "description_fr": "Le Nicaragua est un pays d'Amérique centrale connu pour ses volcans, lacs et villes coloniales.",
+    "description_en": "Nicaragua is a Central American country known for its volcanoes, lakes, and colonial towns.",
+    "description_ar": "نيكاراغوا هي دولة في أمريكا الوسطى مشهورة بجبالها البركانية وبحيراتها ومدنها الاستعمارية.",
+    "src": "/assets/puzzles/8/nicaragua.png"
+  },
+  {
+    "id": 126,
+    "title_fr": "Niger",
+    "title_en": "Niger",
+    "title_ar": "النيجر",
+    "description_fr": "Le Niger est un pays d'Afrique de l'Ouest connu pour le désert du Sahara et le fleuve Niger.",
+    "description_en": "Niger is a West African country known for the Sahara desert and the Niger River.",
+    "description_ar": "النيجر هي دولة في غرب إفريقيا مشهورة بصحراء الصحراء ونهر النيجر.",
+    "src": "/assets/puzzles/8/niger.png"
+  },
+  {
+    "id": 127,
+    "title_fr": "Nigeria",
+    "title_en": "Nigeria",
+    "title_ar": "نيجيريا",
+    "description_fr": "Le Nigeria est un pays d'Afrique de l'Ouest connu pour sa population nombreuse, sa culture et son pétrole.",
+    "description_en": "Nigeria is a West African country known for its large population, culture, and oil.",
+    "description_ar": "نيجيريا هي دولة في غرب إفريقيا مشهورة بسكانها الكثر وثقافتها ونفطها.",
+    "src": "/assets/puzzles/8/nigeria.png"
+  },
+  {
+    "id": 128,
+    "title_fr": "Norvège",
+    "title_en": "Norway",
+    "title_ar": "النرويج",
+    "description_fr": "La Norvège est un pays d'Europe du Nord connu pour ses fjords, ses montagnes et sa nature spectaculaire.",
+    "description_en": "Norway is a Northern European country known for its fjords, mountains, and spectacular nature.",
+    "description_ar": "النرويج هي دولة في شمال أوروبا مشهورة بفيورداتها وجبالها وطبيعتها الخلابة.",
+    "src": "/assets/puzzles/8/norvege.png"
+  },
+  {
+    "id": 129,
+    "title_fr": "Nouvelle-Zélande",
+    "title_en": "New Zealand",
+    "title_ar": "نيوزيلندا",
+    "description_fr": "La Nouvelle-Zélande est un pays insulaire du Pacifique connu pour ses paysages, sa faune et sa culture maorie.",
+    "description_en": "New Zealand is a Pacific island country known for its landscapes, wildlife, and Maori culture.",
+    "description_ar": "نيوزيلندا هي دولة جزيرية في المحيط الهادئ مشهورة بمناظرها الطبيعية وحياتها البرية وثقافتها الماورية.",
+    "src": "/assets/puzzles/8/nouvelle_zelande.png"
+  },
+  {
+    "id": 130,
+    "title_fr": "Oman",
+    "title_en": "Oman",
+    "title_ar": "عمان",
+    "description_fr": "Oman est un pays du Moyen-Orient connu pour ses montagnes, ses déserts et ses forts historiques.",
+    "description_en": "Oman is a Middle Eastern country known for its mountains, deserts, and historic forts.",
+    "description_ar": "عمان هي دولة في الشرق الأوسط مشهورة بجبالها وصحاريها وحصونها التاريخية.",
+    "src": "/assets/puzzles/8/oman.png"
+  },
+  {
+    "id": 131,
+    "title_fr": "Ouganda",
+    "title_en": "Uganda",
+    "title_ar": "أوغندا",
+    "description_fr": "L'Ouganda est un pays d'Afrique de l'Est connu pour ses lacs, rivières et biodiversité.",
+    "description_en": "Uganda is an East African country known for its lakes, rivers, and biodiversity.",
+    "description_ar": "أوغندا هي دولة في شرق إفريقيا مشهورة ببحيراتها وأنهارها وتنوعها البيولوجي.",
+    "src": "/assets/puzzles/8/ouganda.png"
+  },
+  {
+    "id": 132,
+    "title_fr": "Ouzbékistan",
+    "title_en": "Uzbekistan",
+    "title_ar": "أوزبكستان",
+    "description_fr": "L'Ouzbékistan est un pays d'Asie centrale connu pour la route de la soie, ses villes historiques et ses monuments islamiques.",
+    "description_en": "Uzbekistan is a Central Asian country known for the Silk Road, historic cities, and Islamic monuments.",
+    "description_ar": "أوزبكستان هي دولة في آسيا الوسطى مشهورة بطريق الحرير ومدنها التاريخية ومعالمها الإسلامية.",
+    "src": "/assets/puzzles/8/ouzbekistan.png"
+  },
+  {
+    "id": 133,
+    "title_fr": "Pakistan",
+    "title_en": "Pakistan",
+    "title_ar": "باكستان",
+    "description_fr": "Le Pakistan est un pays d'Asie du Sud connu pour ses montagnes, sa culture et son histoire ancienne.",
+    "description_en": "Pakistan is a South Asian country known for its mountains, culture, and ancient history.",
+    "description_ar": "باكستان هي دولة في جنوب آسيا مشهورة بجبالها وثقافتها وتاريخها القديم.",
+    "src": "/assets/puzzles/8/pakistan.png"
+  },
+  {
+    "id": 134,
+    "title_fr": "Palaos",
+    "title_en": "Palau",
+    "title_ar": "بالاو",
+    "description_fr": "Les Palaos sont un pays insulaire du Pacifique connu pour ses lagons, récifs coralliens et biodiversité marine.",
+    "description_en": "Palau is a Pacific island country known for its lagoons, coral reefs, and marine biodiversity.",
+    "description_ar": "بالاو هي دولة جزرية في المحيط الهادئ مشهورة ببحيراتها والشعاب المرجانية وتنوعها البحري.",
+    "src": "/assets/puzzles/8/palaos.png"
+  },
+  {
+    "id": 135,
+    "title_fr": "Panama",
+    "title_en": "Panama",
+    "title_ar": "بنما",
+    "description_fr": "Le Panama est un pays d'Amérique centrale connu pour son canal, sa biodiversité et ses plages.",
+    "description_en": "Panama is a Central American country known for its canal, biodiversity, and beaches.",
+    "description_ar": "بنما هي دولة في أمريكا الوسطى مشهورة بقناتها وتنوعها البيولوجي وشواطئها.",
+    "src": "/assets/puzzles/8/panama.png"
+  },
+  {
+    "id": 136,
+    "title_fr": "Papouasie-Nouvelle-Guinée",
+    "title_en": "Papua New Guinea",
+    "title_ar": "بابوا غينيا الجديدة",
+    "description_fr": "La Papouasie-Nouvelle-Guinée est un pays insulaire du Pacifique connu pour ses forêts tropicales, cultures et tribus.",
+    "description_en": "Papua New Guinea is a Pacific island country known for its tropical forests, cultures, and tribes.",
+    "description_ar": "بابوا غينيا الجديدة هي دولة جزرية في المحيط الهادئ مشهورة بغاباتها الاستوائية وثقافتها وقبائلها.",
+    "src": "/assets/puzzles/8/papouasie_nouvelle_guinee.png"
+  },
+  {
+    "id": 137,
+    "title_fr": "Paraguay",
+    "title_en": "Paraguay",
+    "title_ar": "باراغواي",
+    "description_fr": "Le Paraguay est un pays d'Amérique du Sud connu pour ses rivières, forêts et culture guaraní.",
+    "description_en": "Paraguay is a South American country known for its rivers, forests, and Guarani culture.",
+    "description_ar": "باراغواي هي دولة في أمريكا الجنوبية مشهورة أنهارها وغاباتها وثقافة الغواراني.",
+    "src": "/assets/puzzles/8/paraguay.png"
+  },
+  {
+    "id": 138,
+    "title_fr": "Pays-Bas",
+    "title_en": "Netherlands",
+    "title_ar": "هولندا",
+    "description_fr": "Les Pays-Bas sont un pays d'Europe de l'Ouest connu pour ses canaux, moulins à vent et tulipes.",
+    "description_en": "The Netherlands is a Western European country known for its canals, windmills, and tulips.",
+    "description_ar": "هولندا هي دولة في غرب أوروبا مشهورة بقنواتها وطواحينها الهوائية وزهور التوليب.",
+    "src": "/assets/puzzles/8/pays_bas.png"
+  },
+  {
+    "id": 139,
+    "title_fr": "Pérou",
+    "title_en": "Peru",
+    "title_ar": "بيرو",
+    "description_fr": "Le Pérou est un pays d'Amérique du Sud connu pour le Machu Picchu, les Andes et sa culture inca.",
+    "description_en": "Peru is a South American country known for Machu Picchu, the Andes, and Inca culture.",
+    "description_ar": "بيرو هي دولة في أمريكا الجنوبية مشهورة بماشو بيتشو وجبال الأنديز وثقافة الإنكا.",
+    "src": "/assets/puzzles/8/perou.png"
+  },
+  {
+    "id": 140,
+    "title_fr": "Philippines",
+    "title_en": "Philippines",
+    "title_ar": "الفلبين",
+    "description_fr": "Les Philippines sont un pays insulaire d'Asie du Sud-Est connu pour ses plages, volcans et biodiversité marine.",
+    "description_en": "The Philippines is a Southeast Asian island country known for its beaches, volcanoes, and marine biodiversity.",
+    "description_ar": "الفلبين هي دولة جزيرية في جنوب شرق آسيا مشهورة بشواطئها وبراكينها وتنوعها البحري.",
+    "src": "/assets/puzzles/8/philippines.png"
+  },
+  {
+    "id": 141,
+    "title_fr": "Pologne",
+    "title_en": "Poland",
+    "title_ar": "بولندا",
+    "description_fr": "La Pologne est un pays d'Europe centrale connu pour son histoire, ses châteaux et sa culture.",
+    "description_en": "Poland is a Central European country known for its history, castles, and culture.",
+    "description_ar": "بولندا هي دولة في وسط أوروبا مشهورة بتاريخها وقلاعها وثقافتها.",
+    "src": "/assets/puzzles/8/pologne.png"
+  },
+  {
+    "id": 142,
+    "title_fr": "Portugal",
+    "title_en": "Portugal",
+    "title_ar": "البرتغال",
+    "description_fr": "Le Portugal est un pays d'Europe du Sud connu pour ses plages, son vin de Porto et son patrimoine historique.",
+    "description_en": "Portugal is a Southern European country known for its beaches, Port wine, and historic heritage.",
+    "description_ar": "البرتغال هي دولة في جنوب أوروبا مشهورة بشواطئها ونبيذ بورت وتراثها التاريخي.",
+    "src": "/assets/puzzles/8/portugal.png"
+  },
+  {
+    "id": 143,
+    "title_fr": "Qatar",
+    "title_en": "Qatar",
+    "title_ar": "قطر",
+    "description_fr": "Le Qatar est un pays du Moyen-Orient connu pour son pétrole, sa richesse et sa modernité.",
+    "description_en": "Qatar is a Middle Eastern country known for its oil, wealth, and modernity.",
+    "description_ar": "قطر هي دولة في الشرق الأوسط مشهورة بالنفط وغناها وحداثتها.",
+    "src": "/assets/puzzles/8/qatar.png"
+  },
+  {
+    "id": 144,
+    "title_fr": "République centrafricaine",
+    "title_en": "Central African Republic",
+    "title_ar": "جمهورية أفريقيا الوسطى",
+    "description_fr": "La République centrafricaine est un pays d'Afrique centrale connu pour ses forêts tropicales et sa faune.",
+    "description_en": "Central African Republic is a Central African country known for its tropical forests and wildlife.",
+    "description_ar": "جمهورية أفريقيا الوسطى هي دولة في وسط إفريقيا مشهورة بغاباتها الاستوائية وحياتها البرية.",
+    "src": "/assets/puzzles/8/republique_centrafricaine.png"
+  },
+  {
+    "id": 145,
+    "title_fr": "République tchèque",
+    "title_en": "Czech Republic",
+    "title_ar": "جمهورية التشيك",
+    "description_fr": "La République tchèque est un pays d'Europe centrale connu pour Prague, ses châteaux et sa bière.",
+    "description_en": "Czech Republic is a Central European country known for Prague, its castles, and beer.",
+    "description_ar": "جمهورية التشيك هي دولة في وسط أوروبا مشهورة بعاصمتها براغ وقلاعها وبيرها.",
+    "src": "/assets/puzzles/8/republique_tcheque.png"
+  },
+  {
+    "id": 146,
+    "title_fr": "Roumanie",
+    "title_en": "Romania",
+    "title_ar": "رومانيا",
+    "description_fr": "La Roumanie est un pays d'Europe de l'Est connu pour ses Carpates, châteaux et folklore.",
+    "description_en": "Romania is an Eastern European country known for the Carpathians, castles, and folklore.",
+    "description_ar": "رومانيا هي دولة في شرق أوروبا مشهورة بجبالها الكاربات وقلاعها وفلكلورها.",
+    "src": "/assets/puzzles/8/roumanie.png"
+  },
+  {
+    "id": 147,
+    "title_fr": "Royaume-Uni",
+    "title_en": "United Kingdom",
+    "title_ar": "المملكة المتحدة",
+    "description_fr": "Le Royaume-Uni est un pays d'Europe de l'Ouest connu pour Londres, sa monarchie et son histoire.",
+    "description_en": "The United Kingdom is a Western European country known for London, its monarchy, and history.",
+    "description_ar": "المملكة المتحدة هي دولة في غرب أوروبا مشهورة بلندن وملكيتها وتاريخها.",
+    "src": "/assets/puzzles/8/royaume_uni.png"
+  },
+  {
+    "id": 148,
+    "title_fr": "Russie",
+    "title_en": "Russia",
+    "title_ar": "روسيا",
+    "description_fr": "La Russie est le plus grand pays du monde, connue pour Moscou, le lac Baïkal et sa culture riche.",
+    "description_en": "Russia is the largest country in the world, known for Moscow, Lake Baikal, and its rich culture.",
+    "description_ar": "روسيا هي أكبر دولة في العالم مشهورة بموسكو وبحيرة بايكال وثقافتها الغنية.",
+    "src": "/assets/puzzles/8/russie.png"
+  },
+  {
+    "id": 149,
+    "title_fr": "Rwanda",
+    "title_en": "Rwanda",
+    "title_ar": "رواندا",
+    "description_fr": "Le Rwanda est un pays d'Afrique de l'Est connu pour ses collines verdoyantes et ses gorilles de montagne.",
+    "description_en": "Rwanda is an East African country known for its green hills and mountain gorillas.",
+    "description_ar": "رواندا هي دولة في شرق إفريقيا مشهورة بتلالها الخضراء وغوريلا الجبال.",
+    "src": "/assets/puzzles/8/rwanda.png"
+  },
+  {
+    "id": 150,
+    "title_fr": "Saint-Kitts-et-Nevis",
+    "title_en": "Saint Kitts and Nevis",
+    "title_ar": "سانت كيتس ونيفيس",
+    "description_fr": "Saint-Kitts-et-Nevis est un petit pays insulaire des Caraïbes connu pour ses plages et ses paysages tropicaux.",
+    "description_en": "Saint Kitts and Nevis is a small Caribbean island country known for its beaches and tropical landscapes.",
+    "description_ar": "سانت كيتس ونيفيس هي دولة جزرية صغيرة في الكاريبي مشهورة بشواطئها ومناظرها الاستوائية.",
+    "src": "/assets/puzzles/8/saint_kitts_nevis.png"
+  },
+  {
+    "id": 151,
+    "title_fr": "Saint-Marin",
+    "title_en": "San Marino",
+    "title_ar": "سان مارينو",
+    "description_fr": "Saint-Marin est une micro-état européen connu pour sa vieille ville et ses fortifications.",
+    "description_en": "San Marino is a European microstate known for its old town and fortifications.",
+    "description_ar": "سان مارينو هي دولة صغيرة في أوروبا مشهورة بمدينتها القديمة وحصونها.",
+    "src": "/assets/puzzles/8/saint_marin.png"
+  },
+  {
+    "id": 152,
+    "title_fr": "Saint-Vincent-et-les-Grenadines",
+    "title_en": "Saint Vincent and the Grenadines",
+    "title_ar": "سانت فنسنت والغرينادين",
+    "description_fr": "Saint-Vincent-et-les-Grenadines est un pays insulaire des Caraïbes connu pour ses plages et volcans.",
+    "description_en": "Saint Vincent and the Grenadines is a Caribbean island country known for its beaches and volcanoes.",
+    "description_ar": "سانت فنسنت والغرينادين هي دولة جزرية في الكاريبي مشهورة بشواطئها وبراكينها.",
+    "src": "/assets/puzzles/8/saint_vincent_grenadines.png"
+  },
+  {
+    "id": 153,
+    "title_fr": "Sainte-Lucie",
+    "title_en": "Saint Lucia",
+    "title_ar": "سانت لوسيا",
+    "description_fr": "Sainte-Lucie est une île des Caraïbes connue pour ses montagnes Pitons et ses plages tropicales.",
+    "description_en": "Saint Lucia is a Caribbean island known for its Pitons mountains and tropical beaches.",
+    "description_ar": "سانت لوسيا هي جزيرة في الكاريبي مشهورة بجبال بيتون وشواطئها الاستوائية.",
+    "src": "/assets/puzzles/8/sainte_lucie.png"
+  },
+  {
+    "id": 154,
+    "title_fr": "Salomon (îles)",
+    "title_en": "Solomon Islands",
+    "title_ar": "جزر سليمان",
+    "description_fr": "Les îles Salomon sont un pays insulaire du Pacifique connu pour ses récifs coralliens et sa biodiversité marine.",
+    "description_en": "Solomon Islands is a Pacific island country known for its coral reefs and marine biodiversity.",
+    "description_ar": "جزر سليمان هي دولة جزرية في المحيط الهادئ مشهورة بالشعاب المرجانية وتنوعها البحري.",
+    "src": "/assets/puzzles/8/salomon_iles.png"
+  },
+  {
+    "id": 155,
+    "title_fr": "Salvador",
+    "title_en": "El Salvador",
+    "title_ar": "السلفادور",
+    "description_fr": "Le Salvador est un pays d'Amérique centrale connu pour ses volcans, plages et culture.",
+    "description_en": "El Salvador is a Central American country known for its volcanoes, beaches, and culture.",
+    "description_ar": "السلفادور هي دولة في أمريكا الوسطى مشهورة بجبالها البركانية وشواطئها وثقافتها.",
+    "src": "/assets/puzzles/8/salvador.png"
+  },
+  {
+    "id": 156,
+    "title_fr": "Samoa",
+    "title_en": "Samoa",
+    "title_ar": "ساموا",
+    "description_fr": "Samoa est un pays insulaire du Pacifique connu pour ses plages, volcans et culture polynésienne.",
+    "description_en": "Samoa is a Pacific island country known for its beaches, volcanoes, and Polynesian culture.",
+    "description_ar": "ساموا هي دولة جزرية في المحيط الهادئ مشهورة بشواطئها وبراكينها وثقافتها البولينيزية.",
+    "src": "/assets/puzzles/8/samoa.png"
+  },
+  {
+    "id": 157,
+    "title_fr": "São Tomé-et-Principe",
+    "title_en": "Sao Tome and Principe",
+    "title_ar": "ساو تومي وبرينسيبي",
+    "description_fr": "São Tomé-et-Principe est un petit pays insulaire d'Afrique centrale connu pour ses forêts et plages.",
+    "description_en": "Sao Tome and Principe is a small Central African island country known for its forests and beaches.",
+    "description_ar": "ساو تومي وبرينسيبي هي دولة جزرية صغيرة في وسط إفريقيا مشهورة بغاباتها وشواطئها.",
+    "src": "/assets/puzzles/8/sao_tome_principe.png"
+  },
+  {
+    "id": 158,
+    "title_fr": "Sénégal",
+    "title_en": "Senegal",
+    "title_ar": "السنغال",
+    "description_fr": "Le Sénégal est un pays d'Afrique de l'Ouest connu pour Dakar, la musique et ses parcs nationaux.",
+    "description_en": "Senegal is a West African country known for Dakar, music, and its national parks.",
+    "description_ar": "السنغال هي دولة في غرب إفريقيا مشهورة بداكار وموسيقاها والمتنزهات الوطنية.",
+    "src": "/assets/puzzles/8/senegal.png"
+  },
+  {
+    "id": 159,
+    "title_fr": "Serbie",
+    "title_en": "Serbia",
+    "title_ar": "صربيا",
+    "description_fr": "La Serbie est un pays des Balkans connu pour Belgrade, ses monastères et sa culture.",
+    "description_en": "Serbia is a Balkan country known for Belgrade, its monasteries, and culture.",
+    "description_ar": "صربيا هي دولة في البلقان مشهورة ببلغراد وأديرتها وثقافتها.",
+    "src": "/assets/puzzles/8/serbie.png"
+  },
+  {
+    "id": 160,
+    "title_fr": "Seychelles",
+    "title_en": "Seychelles",
+    "title_ar": "سيشيل",
+    "description_fr": "Les Seychelles sont un pays insulaire de l'océan Indien connu pour ses plages et sa biodiversité marine.",
+    "description_en": "Seychelles is an Indian Ocean island country known for its beaches and marine biodiversity.",
+    "description_ar": "سيشيل هي دولة جزرية في المحيط الهندي مشهورة بشواطئها وتنوعها البحري.",
+    "src": "/assets/puzzles/8/seychelles.png"
+  },
+  {
+    "id": 161,
+    "title_fr": "Sierra Leone",
+    "title_en": "Sierra Leone",
+    "title_ar": "سيراليون",
+    "description_fr": "La Sierra Leone est un pays d'Afrique de l'Ouest connu pour ses plages et forêts tropicales.",
+    "description_en": "Sierra Leone is a West African country known for its beaches and tropical forests.",
+    "description_ar": "سيراليون هي دولة في غرب إفريقيا مشهورة بشواطئها وغاباتها الاستوائية.",
+    "src": "/assets/puzzles/8/sierra_leone.png"
+  },
+  {
+    "id": 162,
+    "title_fr": "Singapour",
+    "title_en": "Singapore",
+    "title_ar": "سنغافورة",
+    "description_fr": "Singapour est une cité-État d'Asie du Sud-Est connue pour son architecture moderne et ses jardins.",
+    "description_en": "Singapore is a Southeast Asian city-state known for its modern architecture and gardens.",
+    "description_ar": "سنغافورة هي دولة مدينة في جنوب شرق آسيا مشهورة بمعمارها الحديث وحدائقها.",
+    "src": "/assets/puzzles/8/singapour.png"
+  },
+  {
+    "id": 163,
+    "title_fr": "Slovaquie",
+    "title_en": "Slovakia",
+    "title_ar": "سلوفاكيا",
+    "description_fr": "La Slovaquie est un pays d'Europe centrale connu pour ses châteaux, montagnes et forêts.",
+    "description_en": "Slovakia is a Central European country known for its castles, mountains, and forests.",
+    "description_ar": "سلوفاكيا هي دولة في وسط أوروبا مشهورة بقلاعها وجبالها وغاباتها.",
+    "src": "/assets/puzzles/8/slovaquie.png"
+  },
+  {
+    "id": 164,
+    "title_fr": "Slovénie",
+    "title_en": "Slovenia",
+    "title_ar": "سلوفينيا",
+    "description_fr": "La Slovénie est un pays d'Europe centrale connu pour ses lacs, montagnes et grottes.",
+    "description_en": "Slovenia is a Central European country known for its lakes, mountains, and caves.",
+    "description_ar": "سلوفينيا هي دولة في وسط أوروبا مشهورة ببحيراتها وجبالها وكهوفها.",
+    "src": "/assets/puzzles/8/slovenie.png"
+  },
+  {
+    "id": 165,
+    "title_fr": "Somalie",
+    "title_en": "Somalia",
+    "title_ar": "الصومال",
+    "description_fr": "La Somalie est un pays d'Afrique de l'Est connu pour sa côte longue, ses plages et culture maritime.",
+    "description_en": "Somalia is an East African country known for its long coastline, beaches, and maritime culture.",
+    "description_ar": "الصومال هي دولة في شرق إفريقيا مشهورة بساحلها الطويل وشواطئها وثقافتها البحرية.",
+    "src": "/assets/puzzles/8/somalie.png"
+  },
+  {
+    "id": 166,
+    "title_fr": "Soudan",
+    "title_en": "Sudan",
+    "title_ar": "السودان",
+    "description_fr": "Le Soudan est un pays d'Afrique de l'Est connu pour le Nil, ses déserts et son patrimoine historique.",
+    "description_en": "Sudan is an East African country known for the Nile, deserts, and historic heritage.",
+    "description_ar": "السودان هي دولة في شرق إفريقيا مشهورة بالنيل وصحاريها وتراثها التاريخي.",
+    "src": "/assets/puzzles/8/soudan.png"
+  },
+  {
+    "id": 167,
+    "title_fr": "Soudan du Sud",
+    "title_en": "South Sudan",
+    "title_ar": "جنوب السودان",
+    "description_fr": "Le Soudan du Sud est un pays d'Afrique de l'Est connu pour ses rivières et sa diversité ethnique.",
+    "description_en": "South Sudan is an East African country known for its rivers and ethnic diversity.",
+    "description_ar": "جنوب السودان هي دولة في شرق إفريقيا مشهورة بأنهارها وتنوعها العرقي.",
+    "src": "/assets/puzzles/8/soudan_du_sud.png"
+  },
+  {
+    "id": 168,
+    "title_fr": "Sri Lanka",
+    "title_en": "Sri Lanka",
+    "title_ar": "سريلانكا",
+    "description_fr": "Le Sri Lanka est une île d'Asie du Sud connue pour ses plages, plantations de thé et temples bouddhistes.",
+    "description_en": "Sri Lanka is a South Asian island known for its beaches, tea plantations, and Buddhist temples.",
+    "description_ar": "سريلانكا هي جزيرة في جنوب آسيا مشهورة بشواطئها ومزارع الشاي ومعابدها البوذية.",
+    "src": "/assets/puzzles/8/sri_lanka.png"
+  },
+  {
+    "id": 169,
+    "title_fr": "Suède",
+    "title_en": "Sweden",
+    "title_ar": "السويد",
+    "description_fr": "La Suède est un pays d'Europe du Nord connu pour ses forêts, lacs, design et innovation.",
+    "description_en": "Sweden is a Northern European country known for its forests, lakes, design, and innovation.",
+    "description_ar": "السويد هي دولة في شمال أوروبا مشهورة بغاباتها وبحيراتها وتصميمها وابتكاراتها.",
+    "src": "/assets/puzzles/8/suede.png"
+  },
+  {
+    "id": 170,
+    "title_fr": "Suisse",
+    "title_en": "Switzerland",
+    "title_ar": "سويسرا",
+    "description_fr": "La Suisse est un pays d'Europe centrale connu pour ses montagnes, chocolat, horlogerie et banques.",
+    "description_en": "Switzerland is a Central European country known for its mountains, chocolate, watchmaking, and banks.",
+    "description_ar": "سويسرا هي دولة في وسط أوروبا مشهورة بجبالها وشوكولاتتها وصناعة الساعات وبنوكها.",
+    "src": "/assets/puzzles/8/suisse.png"
+  },
+  {
+    "id": 171,
+    "title_fr": "Suriname",
+    "title_en": "Suriname",
+    "title_ar": "سورينام",
+    "description_fr": "Le Suriname est un pays d'Amérique du Sud connu pour sa forêt tropicale et sa diversité culturelle.",
+    "description_en": "Suriname is a South American country known for its tropical rainforest and cultural diversity.",
+    "description_ar": "سورينام هي دولة في أمريكا الجنوبية مشهورة بغاباتها الاستوائية وتنوعها الثقافي.",
+    "src": "/assets/puzzles/8/suriname.png"
+  },
+  {
+    "id": 172,
+    "title_fr": "Syrie",
+    "title_en": "Syria",
+    "title_ar": "سوريا",
+    "description_fr": "La Syrie est un pays du Moyen-Orient connu pour Damas, son histoire ancienne et ses sites archéologiques.",
+    "description_en": "Syria is a Middle Eastern country known for Damascus, its ancient history, and archaeological sites.",
+    "description_ar": "سوريا هي دولة في الشرق الأوسط مشهورة بدمشق وتاريخها القديم ومواقعها الأثرية.",
+    "src": "/assets/puzzles/8/syrie.png"
+  },
+  {
+    "id": 173,
+    "title_fr": "Tadjikistan",
+    "title_en": "Tajikistan",
+    "title_ar": "طاجيكستان",
+    "description_fr": "Le Tadjikistan est un pays d'Asie centrale connu pour ses montagnes et sa culture perse.",
+    "description_en": "Tajikistan is a Central Asian country known for its mountains and Persian culture.",
+    "description_ar": "طاجيكستان هي دولة في آسيا الوسطى مشهورة بجبالها وثقافتها الفارسية.",
+    "src": "/assets/puzzles/8/tadjikistan.png"
+  },
+  {
+    "id": 174,
+    "title_fr": "Tanzanie",
+    "title_en": "Tanzania",
+    "title_ar": "تنزانيا",
+    "description_fr": "La Tanzanie est un pays d'Afrique de l'Est connu pour le Kilimandjaro, les safaris et Zanzibar.",
+    "description_en": "Tanzania is an East African country known for Kilimanjaro, safaris, and Zanzibar.",
+    "description_ar": "تنزانيا هي دولة في شرق إفريقيا مشهورة بكليمنجارو وسفاري وزنجبار.",
+    "src": "/assets/puzzles/8/tanzanie.png"
+  },
+  {
+    "id": 175,
+    "title_fr": "Tchad",
+    "title_en": "Chad",
+    "title_ar": "تشاد",
+    "description_fr": "Le Tchad est un pays d'Afrique centrale connu pour le désert du Sahara et le lac Tchad.",
+    "description_en": "Chad is a Central African country known for the Sahara Desert and Lake Chad.",
+    "description_ar": "تشاد هي دولة في وسط إفريقيا مشهورة بصحراء السهارة وبحيرة تشاد.",
+    "src": "/assets/puzzles/8/tchad.png"
+  },
+  {
+    "id": 176,
+    "title_fr": "Thaïlande",
+    "title_en": "Thailand",
+    "title_ar": "تايلاند",
+    "description_fr": "La Thaïlande est un pays d'Asie du Sud-Est connu pour Bangkok, ses temples et plages.",
+    "description_en": "Thailand is a Southeast Asian country known for Bangkok, its temples, and beaches.",
+    "description_ar": "تايلاند هي دولة في جنوب شرق آسيا مشهورة ببنكوك ومعابدها وشواطئها.",
+    "src": "/assets/puzzles/8/thailande.png"
+  },
+  {
+    "id": 177,
+    "title_fr": "Timor oriental",
+    "title_en": "East Timor",
+    "title_ar": "تيمور الشرقية",
+    "description_fr": "Le Timor oriental est un petit pays d'Asie du Sud-Est connu pour ses plages et montagnes.",
+    "description_en": "East Timor is a small Southeast Asian country known for its beaches and mountains.",
+    "description_ar": "تيمور الشرقية هي دولة صغيرة في جنوب شرق آسيا مشهورة بشواطئها وجبالها.",
+    "src": "/assets/puzzles/8/timor_oriental.png"
+  },
+  {
+    "id": 178,
+    "title_fr": "Togo",
+    "title_en": "Togo",
+    "title_ar": "توغو",
+    "description_fr": "Le Togo est un pays d'Afrique de l'Ouest connu pour sa côte, marchés et diversité ethnique.",
+    "description_en": "Togo is a West African country known for its coast, markets, and ethnic diversity.",
+    "description_ar": "توغو هي دولة في غرب إفريقيا مشهورة بساحلها وأسواقها وتنوعها العرقي.",
+    "src": "/assets/puzzles/8/togo.png"
+  },
+  {
+    "id": 179,
+    "title_fr": "Tonga",
+    "title_en": "Tonga",
+    "title_ar": "تونغا",
+    "description_fr": "Tonga est un royaume insulaire du Pacifique connu pour ses plages et récifs coralliens.",
+    "description_en": "Tonga is a Pacific island kingdom known for its beaches and coral reefs.",
+    "description_ar": "تونغا هي مملكة جزرية في المحيط الهادئ مشهورة بشواطئها والشعاب المرجانية.",
+    "src": "/assets/puzzles/8/tonga.png"
+  },
+  {
+    "id": 180,
+    "title_fr": "Trinité-et-Tobago",
+    "title_en": "Trinidad and Tobago",
+    "title_ar": "ترينيداد وتوباغو",
+    "description_fr": "Trinité-et-Tobago est un pays insulaire des Caraïbes connu pour ses plages et carnaval.",
+    "description_en": "Trinidad and Tobago is a Caribbean island country known for its beaches and carnival.",
+    "description_ar": "ترينيداد وتوباغو هي دولة جزرية في الكاريبي مشهورة بشواطئها وكرنفالها.",
+    "src": "/assets/puzzles/8/trinite_tobago.png"
+  },
+  {
+    "id": 181,
+    "title_fr": "Tunisie",
+    "title_en": "Tunisia",
+    "title_ar": "تونس",
+    "description_fr": "La Tunisie est un pays d'Afrique du Nord connu pour ses plages, désert du Sahara et sites historiques.",
+    "description_en": "Tunisia is a North African country known for its beaches, Sahara Desert, and historical sites.",
+    "description_ar": "تونس هي دولة في شمال إفريقيا مشهورة بشواطئها وصحراء السهارة ومواقعها التاريخية.",
+    "src": "/assets/puzzles/8/tunisie.png"
+  },
+  {
+    "id": 182,
+    "title_fr": "Turkménistan",
+    "title_en": "Turkmenistan",
+    "title_ar": "تركمانستان",
+    "description_fr": "Le Turkménistan est un pays d'Asie centrale connu pour ses déserts et ses architectures anciennes.",
+    "description_en": "Turkmenistan is a Central Asian country known for its deserts and ancient architecture.",
+    "description_ar": "تركمانستان هي دولة في آسيا الوسطى مشهورة بصحاريها ومعمارها القديم.",
+    "src": "/assets/puzzles/8/turkmenistan.png"
+  },
+  {
+    "id": 183,
+    "title_fr": "Turquie",
+    "title_en": "Turkey",
+    "title_ar": "تركيا",
+    "description_fr": "La Turquie est un pays transcontinental entre l'Europe et l'Asie connu pour Istanbul, sa culture et histoire.",
+    "description_en": "Turkey is a transcontinental country between Europe and Asia known for Istanbul, its culture, and history.",
+    "description_ar": "تركيا هي دولة عابرة للقارات بين أوروبا وآسيا مشهورة بإسطنبول وثقافتها وتاريخها.",
+    "src": "/assets/puzzles/8/turquie.png"
+  },
+  {
+    "id": 184,
+    "title_fr": "Tuvalu",
+    "title_en": "Tuvalu",
+    "title_ar": "توفالو",
+    "description_fr": "Tuvalu est un petit pays insulaire du Pacifique connu pour ses plages et faible altitude.",
+    "description_en": "Tuvalu is a small Pacific island country known for its beaches and low elevation.",
+    "description_ar": "توفالو هي دولة جزرية صغيرة في المحيط الهادئ مشهورة بشواطئها وانخفاض ارتفاعها.",
+    "src": "/assets/puzzles/8/tuvalu.png"
+  },
+  {
+    "id": 185,
+    "title_fr": "Ukraine",
+    "title_en": "Ukraine",
+    "title_ar": "أوكرانيا",
+    "description_fr": "L'Ukraine est un pays d'Europe de l'Est connu pour Kiev, ses steppes et son patrimoine culturel.",
+    "description_en": "Ukraine is an Eastern European country known for Kyiv, its steppes, and cultural heritage.",
+    "description_ar": "أوكرانيا هي دولة في شرق أوروبا مشهورة بكييف وسهولها وتراثها الثقافي.",
+    "src": "/assets/puzzles/8/ukraine.png"
+  },
+  {
+    "id": 186,
+    "title_fr": "Uruguay",
+    "title_en": "Uruguay",
+    "title_ar": "أوروغواي",
+    "description_fr": "L'Uruguay est un pays d'Amérique du Sud connu pour ses plages, sa capitale Montevideo et sa culture du football.",
+    "description_en": "Uruguay is a South American country known for its beaches, capital Montevideo, and football culture.",
+    "description_ar": "أوروغواي هي دولة في أمريكا الجنوبية مشهورة بشواطئها وعاصمتها مونتيفيديو وثقافة كرة القدم.",
+    "src": "/assets/puzzles/8/uruguay.png"
+  },
+  {
+    "id": 187,
+    "title_fr": "Vanuatu",
+    "title_en": "Vanuatu",
+    "title_ar": "فانواتو",
+    "description_fr": "Vanuatu est un pays insulaire du Pacifique connu pour ses volcans, plages et culture mélanésienne.",
+    "description_en": "Vanuatu is a Pacific island country known for its volcanoes, beaches, and Melanesian culture.",
+    "description_ar": "فانواتو هي دولة جزرية في المحيط الهادئ مشهورة بجبالها النارية وشواطئها وثقافتها الميلانيزية.",
+    "src": "/assets/puzzles/8/vanuatu.png"
+  },
+  {
+    "id": 188,
+    "title_fr": "Vatican",
+    "title_en": "Vatican",
+    "title_ar": "الفاتيكان",
+    "description_fr": "Le Vatican est une cité-État enclavée à Rome, centre de l'Église catholique et résidence du pape.",
+    "description_en": "The Vatican is a city-state enclaved in Rome, center of the Catholic Church and residence of the Pope.",
+    "description_ar": "الفاتيكان هي دولة مدينة محاطة بروما، مركز الكنيسة الكاثوليكية ومقر البابا.",
+    "src": "/assets/puzzles/8/vatican.png"
+  },
+  {
+    "id": 189,
+    "title_fr": "Venezuela",
+    "title_en": "Venezuela",
+    "title_ar": "فنزويلا",
+    "description_fr": "Le Venezuela est un pays d'Amérique du Sud connu pour le mont Roraima, Angel Falls et sa biodiversité.",
+    "description_en": "Venezuela is a South American country known for Mount Roraima, Angel Falls, and its biodiversity.",
+    "description_ar": "فنزويلا هي دولة في أمريكا الجنوبية مشهورة بجبل رورايما وشلال أنجيل وتنوعها البيولوجي.",
+    "src": "/assets/puzzles/8/venezuela.png"
+  },
+  {
+    "id": 190,
+    "title_fr": "Vietnam",
+    "title_en": "Vietnam",
+    "title_ar": "فيتنام",
+    "description_fr": "Le Vietnam est un pays d'Asie du Sud-Est connu pour Hanoï, sa baie d'Halong et sa culture vietnamienne.",
+    "description_en": "Vietnam is a Southeast Asian country known for Hanoi, Halong Bay, and Vietnamese culture.",
+    "description_ar": "فيتنام هي دولة في جنوب شرق آسيا مشهورة بهانوي وخليج هالونغ وثقافتها الفيتنامية.",
+    "src": "/assets/puzzles/8/vietnam.png"
+  },
+  {
+    "id": 191,
+    "title_fr": "Yémen",
+    "title_en": "Yemen",
+    "title_ar": "اليمن",
+    "description_fr": "Le Yémen est un pays du Moyen-Orient connu pour ses montagnes, désert et architecture traditionnelle.",
+    "description_en": "Yemen is a Middle Eastern country known for its mountains, desert, and traditional architecture.",
+    "description_ar": "اليمن هي دولة في الشرق الأوسط مشهورة بجبالها وصحرائها ومعمارها التقليدي.",
+    "src": "/assets/puzzles/8/yemen.png"
+  },
+  {
+    "id": 192,
+    "title_fr": "Zambie",
+    "title_en": "Zambia",
+    "title_ar": "زامبيا",
+    "description_fr": "La Zambie est un pays d'Afrique australe connu pour les chutes Victoria et ses parcs nationaux.",
+    "description_en": "Zambia is a Southern African country known for Victoria Falls and its national parks.",
+    "description_ar": "زامبيا هي دولة في جنوب إفريقيا مشهورة بشلالات فيكتوريا وحدائقها الوطنية.",
+    "src": "/assets/puzzles/8/zambie.png"
+  },
+  {
+    "id": 193,
+    "title_fr": "Zimbabwe",
+    "title_en": "Zimbabwe",
+    "title_ar": "زمبابوي",
+    "description_fr": "Le Zimbabwe est un pays d'Afrique australe connu pour les chutes Victoria et son patrimoine culturel.",
+    "description_en": "Zimbabwe is a Southern African country known for Victoria Falls and its cultural heritage.",
+    "description_ar": "زمبابوي هي دولة في جنوب إفريقيا مشهورة بشلالات فيكتوريا وتراثها الثقافي.",
+    "src": "/assets/puzzles/8/zimbabwe.png"
+  }
+
+]
